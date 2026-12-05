@@ -1,0 +1,39 @@
+name: Telegram relay
+
+on:
+  schedule:
+    # Every 5 minutes. GitHub can delay scheduled runs; real delay is usually 5-15 min.
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      test_forward_from:
+        description: "Test: forward this chat's message (chat id)"
+        required: false
+      test_forward_id:
+        description: "Test: message id to forward"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-relay
+  cancel-in-progress: false
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Relay incoming Telegram media to all chats
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TEST_FORWARD_FROM: ${{ inputs.test_forward_from }}
+          TEST_FORWARD_ID: ${{ inputs.test_forward_id }}
+        run: python relay.py

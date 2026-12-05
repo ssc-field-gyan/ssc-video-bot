@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Telegram relay: forward videos/files sent to the bot to all configured chats.
+
+Runs in GitHub Actions on a schedule (every 5 minutes). There is no always-on
+server, so this polls Telegram getUpdates and forwards any new video/document
+messages that arrive from the allowed chat IDs to every configured chat.
+
+State (last processed update_id) is stored in this repo on the orphan branch
+`bot-state` via the GitHub contents API, so runs stay stateless.
+
+Env:
+  TELEGRAM_BOT_TOKEN  bot token (secret)
+  TELEGRAM_CHAT_ID    comma-separated allowed/target chat IDs (secret)
+  GITHUB_TOKEN        Actions token with contents: write (for state branch)
+  GITHUB_REPOSITORY   owner/repo (set automatically by Actions)
+  TEST_FORWARD_FROM / TEST_FORWARD_ID  optional: skip polling and forward this
+                      existing message to all chats (one-time test)
+"""
+import base64
+import json
+import os
+import sys
+import urllib.error
+import urllib.request
+
+BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
+CHATS = [c.strip() for c in os.environ.get("TELEGRAM_CHAT_ID", "").split(",") if c.strip()]
+GH_TOKEN = os.environ["GITHUB_TOKEN"]
+REPO = os.environ["GITHUB_REPOSITORY"]
+API = "https://api.github.com"
+TG = f"https://api.telegram.org/bot{BOT_TOKEN}"
+STATE_PATH = "state/offset.json"
+STATE_REF = "bot-state"
+
+
+def http(url, method="GET", headers=None, payload=None, timeout=60):
+    h = {"User-Agent": "ssc-relay"}
+    if headers:
+        h.update(headers)
+    data = json.dumps(payload).encode() if payload is not None else None
+    req = urllib.request.Request(url, data=data, method=method, headers=h)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        body = r.read().decode()
+        return r.status, json.loads(body) if body else {}
+
+
+def tg(method, params, timeout=60):
+    try:
+        status, body = http(f"{TG}/{method}", method="POST", payload=params, timeout=timeout)
+    except urllib.error.HTTPError as e:
+        try:
+            detail = e.read().decode()[:200]
+        except Exception:
+            detail = ""
+        raise RuntimeError(f"telegram {method} failed {e.code}: {detail}") from None
+    except urllib.error.URLError as e:
+        raise RuntimeError(f"telegram {method} network error: {e.reason}") from None
+    if not body.get("ok"):
+        raise RuntimeError(f"telegram {method} not ok: {str(body)[:200]}")
+    return body["result"]
+
+
+def gh_headers():
+    return {"Authorization": f"Bearer {GH_TOKEN}", "Accept": "application/vnd.github+json"}
+
+
+def load_offset():
+    try:
+        status, body = http(
+            f"{API}/repos/{REPO}/contents/{STATE_PATH}?ref={STATE_REF}",
+            headers=gh_headers(),
+        )
+        raw = base64.b64decode(body["content"]).decode()
+        return int(json.loads(raw).get("offset", 0)), body["sha"]
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return 0, None
+        raise RuntimeError(f"github state read failed {e.code}") from None
+
+
+def save_offset(offset, sha):
+    payload = {
+        "message": "bot-state: update telegram offset",
+        "content": base64.b64encode(json.dumps({"offset": offset}).encode()).decode(),
+        "branch": STATE_REF,
+    }
+    if sha:
+        payload["sha"] = sha
+    try:
+        http(f"{API}/repos/{REPO}/contents/{STATE_PATH}", method="PUT",
+             headers=gh_headers(), payload=payload)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"github state write failed {e.code}") from None
+
+
+def forward_all(from_chat_id, message_id):
+    sent = 0
+    for target in CHATS:
+        tg("forwardMessage", {
+            "chat_id": target,
+            "from_chat_id": from_chat_id,
+            "message_id": message_id,
+        })
+        sent += 1
+    return sent
+
+
+def main():
+    if not CHATS:
+        raise SystemExit("TELEGRAM_CHAT_ID is empty")
+
+    tf_from = os.environ.get("TEST_FORWARD_FROM", "").strip()
+    tf_id = os.environ.get("TEST_FORWARD_ID", "").strip()
+    if tf_from and tf_id:
+        n = forward_all(int(tf_from), int(tf_id))
+        print(json.dumps({"test_forward": True, "sent_to": n}))
+        return
+
+    allowed = set(CHATS)
+    offset, sha = load_offset()
+    params = {"timeout": 20, "allowed_updates": ["message"]}
+    if offset:
+        params["offset"] = offset + 1
+    updates = tg("getUpdates", params, timeout=40)
+
+    new_offset = offset
+    forwarded = skipped = 0
+    for u in updates:
+        new_offset = max(new_offset, int(u["update_id"]))
+        m = u.get("message") or {}
+        chat_id = str(m.get("chat", {}).get("id", ""))
+        has_media = ("video" in m) or ("document" in m)
+        if chat_id in allowed and has_media:
+            forwarded += forward_all(m["chat"]["id"], m["message_id"])
+        else:
+            skipped += 1
+
+    if new_offset != offset or sha is None:
+        save_offset(new_offset, sha)
+    print(json.dumps({
+        "updates": len(updates),
+        "forwarded": forwarded,
+        "skipped": skipped,
+        "offset": new_offset,
+    }))
+
+
+if __name__ == "__main__":
+    main()
