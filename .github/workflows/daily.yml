@@ -1,0 +1,64 @@
+name: Daily SSC video
+
+on:
+  schedule:
+    # 02:30 UTC = 08:00 Asia/Kolkata (GitHub can delay scheduled runs by a few minutes)
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+    inputs:
+      allow_draft:
+        description: "Test: draft (not yet approved) topic bhi chalao"
+        type: boolean
+        default: true
+      mark_used:
+        description: "Run ke baad topic ko used mark karo"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-video
+  cancel-in-progress: false
+
+jobs:
+  make-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      ALLOW_DRAFT: ${{ github.event_name == 'workflow_dispatch' && inputs.allow_draft && '1' || '0' }}
+      MARK_USED: ${{ github.event_name == 'schedule' && '1' || (inputs.mark_used && '1' || '0') }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System packages (ffmpeg, Hindi font, text shaping)
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ffmpeg fonts-noto-core libraqm0 libfribidi0 libharfbuzz0b
+          fc-list | grep -i "NotoSansDevanagari-Bold" | head -1
+
+      - name: Python packages
+        run: pip install -r requirements.txt
+
+      - name: Make and send video
+        run: python generate.py
+
+      - name: Save used topic
+        if: ${{ env.MARK_USED == '1' }}
+        run: |
+          if ! git diff --quiet topics.json; then
+            git config user.name "ssc-video-bot"
+            git config user.email "ssc-video-bot@users.noreply.github.com"
+            git add topics.json
+            git commit -m "Mark topic used"
+            git push
+          fi

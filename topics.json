@@ -1,0 +1,487 @@
+[
+ {
+  "id": "vacancy-forcewise",
+  "title": "SSC GD 2026: kis force me kitni vacancy",
+  "approved": false,
+  "used": false,
+  "uniform": "olive",
+  "scenes": [
+   {
+    "kind": "hook",
+    "label": "25,487 POST",
+    "text": "एसएससी जीडी 2026 में पच्चीस हज़ार से ज़्यादा पोस्ट! लेकिन सबसे ज़्यादा किस फोर्स में हैं?"
+   },
+   {
+    "kind": "twist",
+    "label": "",
+    "text": "लेकिन क्या आप जानते हैं, सभी फोर्स बराबर वैकेंसी नहीं निकालते। एक फोर्स में तो आधे से ज़्यादा पोस्ट हैं!"
+   },
+   {
+    "kind": "item",
+    "label": "BSF: 616",
+    "text": "सबसे पहले बीएसएफ। इसमें सिर्फ छह सौ सोलह पोस्ट हैं।"
+   },
+   {
+    "kind": "item",
+    "label": "ITBP: 1,293",
+    "text": "फिर आईटीबीपी। इसमें एक हज़ार दो सौ तिरानवे पोस्ट हैं।"
+   },
+   {
+    "kind": "item",
+    "label": "SSB: 1,764",
+    "text": "एसएसबी में एक हज़ार सात सौ चौंसठ पोस्ट हैं।"
+   },
+   {
+    "kind": "item",
+    "label": "ASSAM RIFLES: 1,706",
+    "text": "असम राइफल्स में एक हज़ार सात सौ छह पोस्ट हैं।"
+   },
+   {
+    "kind": "item",
+    "label": "CRPF: 5,490",
+    "text": "सीआरपीएफ में पाँच हज़ार चार सौ नब्बे पोस्ट हैं।"
+   },
+   {
+    "kind": "reveal",
+    "label": "CISF: 14,595",
+    "text": "और सबसे ऊपर सीआईएसएफ! चौदह हज़ार पाँच सौ पंचानवे पोस्ट। यानी आधे से ज़्यादा वैकेंसी अकेले सीआईएसएफ में।"
+   },
+   {
+    "kind": "outro",
+    "label": "",
+    "text": "आपका पहला चॉइस कौन सा फोर्स है? कमेंट में लिखिए। और ऐसी जानकारी के लिए एसएससी फील्ड ज्ञान को फॉलो कर लीजिए।"
+   }
+  ],
+  "captions": {
+   "instagram": "SSC GD 2026: kis force me kitni vacancy? CISF sabse aage 👀\nAapka pehla choice kaun sa force hai? Comment karo!\nFollow @ssc_field_gyan",
+   "facebook": "SSC GD 2026 me kul 25,487 tentative post. Force-wise vacancy dekhiye. Aapka choice kaun sa force hai? Comment me batayein.",
+   "youtube": "SSC GD 2026 Force-wise Vacancy | CISF, CRPF, BSF, ITBP, SSB #shorts"
+  },
+  "hashtags": [
+   "#SSCGD",
+   "#SSCGD2026",
+   "#CISF",
+   "#CRPF",
+   "#BSF",
+   "#ITBP",
+   "#SSB",
+   "#AssamRifles",
+   "#DefenceJobs",
+   "#SSCFieldGyan"
+  ],
+  "sources": [
+   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf (vacancy table; total 25,487 tentative)"
+  ],
+  "unverified": [
+   "Vacancy tentative hai, notice ke hisaab se badal sakti hai.",
+   "SSF me 23 post (script me nahi)."
+  ]
+ },
+ {
+  "id": "eligibility",
+  "title": "SSC GD ki age aur padhai",
+  "approved": false,
+  "used": false,
+  "uniform": "navy",
+  "scenes": [
+   {
+    "kind": "hook",
+    "label": "10TH PASS",
+    "text": "एसएससी जीडी के लिए सिर्फ दसवीं पास काफ़ी है! लेकिन एक गलती और फॉर्म रिजेक्ट।"
+   },
+   {
+    "kind": "twist",
+    "label": "",
+    "text": "लेकिन क्या आप जानते हैं, जीडी के लिए उम्र, पढ़ाई और डोमिसाइल, तीनों के अलग नियम हैं। एक-एक करके देखते हैं।"
+   },
+   {
+    "kind": "item",
+    "label": "AGE: 18-23",
+    "text": "पहला: उम्र अठारह से तेईस साल, एक जनवरी दो हज़ार छब्बीस के हिसाब से।"
+   },
+   {
+    "kind": "item",
+    "label": "MINIMUM: 10TH PASS",
+    "text": "दूसरा: दसवीं या मैट्रिक पास होना ज़रूरी है, कट-ऑफ तारीख तक।"
+   },
+   {
+    "kind": "item",
+    "label": "BHARAT KE NAGRIK",
+    "text": "तीसरा: आप भारत के नागरिक होने चाहिए।"
+   },
+   {
+    "kind": "item",
+    "label": "DOMICILE CERTIFICATE",
+    "text": "चौथा: वैकेंसी राज्य के हिसाब से होती है, इसलिए डोमिसाइल सर्टिफिकेट लगता है।"
+   },
+   {
+    "kind": "reveal",
+    "label": "MATRIC WALI DOB",
+    "text": "और सबसे ज़रूरी बात! उम्र वही मानी जाती है जो आपके मैट्रिक सर्टिफिकेट में लिखी है। बाद में बदलवाने की कोई रिक्वेस्ट नहीं चलती।"
+   },
+   {
+    "kind": "outro",
+    "label": "",
+    "text": "आपकी उम्र कितनी है? कमेंट में लिखिए। और एसएससी फील्ड ज्ञान को फॉलो कर लीजिए।"
+   }
+  ],
+  "captions": {
+   "instagram": "SSC GD ki age, padhai aur domicile ke niyam 📋\nAapki age kitni hai? Comment karo!\nFollow @ssc_field_gyan",
+   "facebook": "SSC GD 2026: umar 18-23, matric pass, domicile certificate. Matric certificate wali DOB hi maani jaati hai.",
+   "youtube": "SSC GD Eligibility 2026 | Age, Qualification, Domicile #shorts"
+  },
+  "hashtags": [
+   "#SSCGD",
+   "#SSCGD2026",
+   "#Eligibility",
+   "#DefenceJobs",
+   "#SSCFieldGyan"
+  ],
+  "sources": [
+   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf (sections 4, 5, 7, 3.3)"
+  ],
+  "unverified": [
+   "Ye 2026 notice ke niyam hain. Agli bharti ka notice aane par dobara check karna hoga.",
+   "Age relaxation (SC/ST/OBC/ESM) script me nahi."
+  ]
+ },
+ {
+  "id": "physical-test",
+  "title": "SSC GD physical: height, chest, race",
+  "approved": false,
+  "used": false,
+  "uniform": "olive",
+  "scenes": [
+   {
+    "kind": "hook",
+    "label": "5 KM / 24 MIN",
+    "text": "एसएससी जीडी में पाँच किलोमीटर सिर्फ चौबीस मिनट में! नहीं भागे तो बाहर।"
+   },
+   {
+    "kind": "twist",
+    "label": "",
+    "text": "लेकिन क्या आप जानते हैं, दौड़ के अलावा हाइट और चेस्ट का भी टेस्ट होता है। ये सब सिर्फ पास या फेल होता है।"
+   },
+   {
+    "kind": "item",
+    "label": "RACE: 5 KM, 24 MIN",
+    "text": "लड़कों के लिए दौड़: पाँच किलोमीटर, चौबीस मिनट।"
+   },
+   {
+    "kind": "item",
+    "label": "GIRLS: 1.6 KM, 8.5 MIN",
+    "text": "लड़कियों के लिए दौड़: एक पॉइंट छह किलोमीटर, साढ़े आठ मिनट।"
+   },
+   {
+    "kind": "item",
+    "label": "HEIGHT: 170 CM",
+    "text": "लड़कों की हाइट कम से कम एक सौ सत्तर सेंटीमीटर।"
+   },
+   {
+    "kind": "item",
+    "label": "CHEST: 80 + 5 CM",
+    "text": "सीना बिना फुलाए अस्सी सेंटीमीटर, और फुलाने पर कम से कम पाँच सेंटीमीटर ज़्यादा।"
+   },
+   {
+    "kind": "reveal",
+    "label": "ESM: RACE NAHI",
+    "text": "और एक अहम बात! एक्स-सर्विसमैन को दौड़ से छूट मिलती है, लेकिन उनका मेडिकल ज़रूरी है।"
+   },
+   {
+    "kind": "outro",
+    "label": "",
+    "text": "आपको कौन सा टेस्ट सबसे मुश्किल लगता है? कमेंट में लिखिए। और एसएससी फील्ड ज्ञान को फॉलो कर लीजिए।"
+   }
+  ],
+  "captions": {
+   "instagram": "SSC GD physical: 5 km 24 minute me! 🏃‍♂️\nKaun sa test sabse mushkil? Comment karo!\nFollow @ssc_field_gyan",
+   "facebook": "SSC GD PET/PST: ladkon ko 5 km 24 minute, height 170 cm, chest 80+5 cm. Aap kitne taiyaar hain?",
+   "youtube": "SSC GD Physical Test 2026 | Race, Height, Chest #shorts"
+  },
+  "hashtags": [
+   "#SSCGD",
+   "#PET",
+   "#PST",
+   "#PhysicalTest",
+   "#DefenceJobs",
+   "#SSCFieldGyan"
+  ],
+  "sources": [
+   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf (12.2-12.4: race timings, ESM)",
+   "https://cisf.mha.gov.in/cisf_dbim/recruitment/ (height 170/157, chest 80 +5)",
+   "https://www.mha.gov.in/files/inline-documents/RevisedSchemePII_060815.pdf (chest relaxation 78/77)"
+  ],
+  "unverified": [
+   "Height/chest SSC notice ke text me nahi mili; CISF aur MHA ke official page se li hai. Har force ke liye alag ho sakti hai, relaxation (ST, pahadi, NE) script me nahi.",
+   "Ladakh ke niyam script me nahi."
+  ]
+ },
+ {
+  "id": "medical",
+  "title": "SSC GD medical: aankh aur fitness",
+  "approved": false,
+  "used": false,
+  "uniform": "navy",
+  "scenes": [
+   {
+    "kind": "hook",
+    "label": "MEDICAL",
+    "text": "दौड़ निकाल ली, फिर भी मेडिकल में आउट! सबसे ज़्यादा लोग यहीं क्यों गिरते हैं?"
+   },
+   {
+    "kind": "twist",
+    "label": "",
+    "text": "लेकिन क्या आप जानते हैं, मेडिकल में कुछ चीज़ें पहले से पता होती हैं। आइए देखते हैं।"
+   },
+   {
+    "kind": "item",
+    "label": "NAZAR: 6/6",
+    "text": "दूर की नज़र छह बटा छह होनी चाहिए, बिना चश्मे के।"
+   },
+   {
+    "kind": "item",
+    "label": "COLOUR: CP III",
+    "text": "रंग पहचान का स्टैंडर्ड सीपी थ्री होता है।"
+   },
+   {
+    "kind": "item",
+    "label": "NO SQUINT / VARICOSE",
+    "text": "वैरिकोज़ वेन और भेंगापन, यानी स्क्विंट, नहीं होना चाहिए।"
+   },
+   {
+    "kind": "item",
+    "label": "PEHLE MEDICAL, FIR X-RAY",
+    "text": "पहले सामान्य मेडिकल होता है, उसके बाद ही एक्स-रे और लैब टेस्ट होते हैं।"
+   },
+   {
+    "kind": "reveal",
+    "label": "APPEAL: 15 DIN",
+    "text": "और एक राहत! अगर आप अनफिट हो गए, तो पंद्रह दिन के अंदर अपील कर सकते हैं।"
+   },
+   {
+    "kind": "outro",
+    "label": "",
+    "text": "आपको मेडिकल से डर लगता है? कमेंट में लिखिए। और एसएससी फील्ड ज्ञान को फॉलो कर लीजिए।"
+   }
+  ],
+  "captions": {
+   "instagram": "SSC GD medical: nazar 6/6, CP-III aur appeal ke 15 din 👁️\nAapko kis cheez ka dar hai? Comment karo!\nFollow @ssc_field_gyan",
+   "facebook": "SSC GD medical me kya dekha jaata hai? Nazar, rang pehchaan, squint. Unfit hone par 15 din me appeal.",
+   "youtube": "SSC GD Medical Standards | Eyesight, CP-III, Appeal #shorts"
+  },
+  "hashtags": [
+   "#SSCGD",
+   "#Medical",
+   "#DefenceJobs",
+   "#SSCFieldGyan"
+  ],
+  "sources": [
+   "https://cisf.mha.gov.in/cisf_dbim/recruitment/ (eyesight 6/6 without correction, CP III, varicose, squint)",
+   "https://www.mha.gov.in/files/inline-documents/RevisedSchemePII_060815.pdf (X-ray/lab only after initial fit, appeal within 15 days)"
+  ],
+  "unverified": [
+   "Nazar ka standard CISF ke page se hai; SSC GD 2026 notice ke text me medical standard nahi mila. BSF/CRPF/ITBP ke liye alag ho sakta hai, confirm nahi kiya.",
+   "Poori medical list nahi di."
+  ]
+ },
+ {
+  "id": "documents",
+  "title": "SSC GD documents jo saath rakhne hain",
+  "approved": false,
+  "used": false,
+  "uniform": "olive",
+  "scenes": [
+   {
+    "kind": "hook",
+    "label": "DOCUMENTS",
+    "text": "एक सर्टिफिकेट की कमी और सेलेक्शन कैंसिल! डॉक्यूमेंट वेरिफिकेशन में ये चीज़ें साथ रखिए।"
+   },
+   {
+    "kind": "twist",
+    "label": "",
+    "text": "लेकिन क्या आप जानते हैं, कुछ सर्टिफिकेट भर्ती की आखिरी तारीख़ तक के होने चाहिए। देखते हैं।"
+   },
+   {
+    "kind": "item",
+    "label": "MATRIC CERTIFICATE",
+    "text": "मैट्रिक सर्टिफिकेट। इसी से आपकी जन्मतिथि मानी जाती है।"
+   },
+   {
+    "kind": "item",
+    "label": "DOMICILE / PRC",
+    "text": "डोमिसाइल या परमानेंट रेसिडेंस सर्टिफिकेट, उस राज्य का जिसके लिए आपने फॉर्म भरा।"
+   },
+   {
+    "kind": "item",
+    "label": "CASTE CERTIFICATE",
+    "text": "जाति प्रमाण पत्र, अगर आप आरक्षण या छूट लेते हैं।"
+   },
+   {
+    "kind": "item",
+    "label": "INCOME & ASSET",
+    "text": "ईडब्ल्यूएस वालों के लिए इनकम और एसेट सर्टिफिकेट।"
+   },
+   {
+    "kind": "reveal",
+    "label": "NCC: C 5%, B 3%, A 2%",
+    "text": "और एनसीसी वालों के लिए बोनस! सी सर्टिफिकेट पर पाँच, बी पर तीन, ए पर दो प्रतिशत। लेकिन ओरिजिनल सर्टिफिकेट दिखाना पड़ेगा।"
+   },
+   {
+    "kind": "outro",
+    "label": "",
+    "text": "आपके पास कौन सा डॉक्यूमेंट तैयार है? कमेंट में लिखिए। और एसएससी फील्ड ज्ञान को फॉलो कर लीजिए।"
+   }
+  ],
+  "captions": {
+   "instagram": "SSC GD documents ki list 📄 NCC bonus: C 5%, B 3%, A 2%\nKaun sa document taiyaar hai? Comment karo!\nFollow @ssc_field_gyan",
+   "facebook": "SSC GD document verification: matric, domicile, caste, EWS income-asset, NCC. Original saath rakhiye.",
+   "youtube": "SSC GD Documents List 2026 | Domicile, Caste, NCC Bonus #shorts"
+  },
+  "hashtags": [
+   "#SSCGD",
+   "#Documents",
+   "#NCC",
+   "#DefenceJobs",
+   "#SSCFieldGyan"
+  ],
+  "sources": [
+   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf (sections 3.3, 5, 6, 7, 7.5)"
+  ],
+  "unverified": [
+   "Poori document list force dwara DME/DV ke samay batayi jaati hai. Ye sirf notice me aaye main documents hain.",
+   "ESM, PwBD aur anya certificate script me nahi."
+  ]
+ },
+ {
+  "id": "exam-pattern",
+  "title": "SSC GD written exam pattern",
+  "approved": false,
+  "used": false,
+  "uniform": "navy",
+  "scenes": [
+   {
+    "kind": "hook",
+    "label": "60 MINUTE",
+    "text": "एसएससी जीडी का पेपर सिर्फ साठ मिनट का! लेकिन एक गलत जवाब पर नंबर कट जाते हैं।"
+   },
+   {
+    "kind": "twist",
+    "label": "",
+    "text": "लेकिन क्या आप जानते हैं, पेपर चार हिस्सों में होता है और हर हिस्सा बराबर नंबर का है।"
+   },
+   {
+    "kind": "item",
+    "label": "REASONING: 20 Q",
+    "text": "पहला हिस्सा: रीज़निंग। बीस सवाल, चालीस नंबर।"
+   },
+   {
+    "kind": "item",
+    "label": "GK: 20 Q",
+    "text": "दूसरा हिस्सा: जीके और जनरल अवेयरनेस। बीस सवाल, चालीस नंबर।"
+   },
+   {
+    "kind": "item",
+    "label": "MATHS: 20 Q",
+    "text": "तीसरा हिस्सा: मैथ्स। बीस सवाल, चालीस नंबर।"
+   },
+   {
+    "kind": "item",
+    "label": "HINDI / ENGLISH: 20 Q",
+    "text": "चौथा हिस्सा: हिंदी या इंग्लिश। बीस सवाल, चालीस नंबर।"
+   },
+   {
+    "kind": "reveal",
+    "label": "GALAT = -0.25",
+    "text": "और सबसे ज़रूरी बात! हर गलत जवाब पर एक चौथाई नंबर कट जाता है। अंदाज़े से मत दागिए।"
+   },
+   {
+    "kind": "outro",
+    "label": "",
+    "text": "आपका सबसे कमज़ोर सब्जेक्ट कौन सा है? कमेंट में लिखिए। और एसएससी फील्ड ज्ञान को फॉलो कर लीजिए।"
+   }
+  ],
+  "captions": {
+   "instagram": "SSC GD paper: 80 sawal, 60 minute, galat par -0.25 ✍️\nSabse kamzor subject? Comment karo!\nFollow @ssc_field_gyan",
+   "facebook": "SSC GD exam pattern: 4 part, 20-20 sawal, 60 minute, negative marking 0.25.",
+   "youtube": "SSC GD Exam Pattern 2026 | 80 Questions, 60 Minutes #shorts"
+  },
+  "hashtags": [
+   "#SSCGD",
+   "#ExamPattern",
+   "#NegativeMarking",
+   "#SSCFieldGyan"
+  ],
+  "sources": [
+   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf (section 12.1, parts A-D, 60 min, 0.25 negative)"
+  ],
+  "unverified": [
+   "Table me har part ke 40 number likhe hain; total 160 number notice table se nikaala, alag se likha nahi mila (script me total nahi bola)."
+  ]
+ },
+ {
+  "id": "selection-process",
+  "title": "SSC GD selection ke stage",
+  "approved": false,
+  "used": false,
+  "uniform": "olive",
+  "scenes": [
+   {
+    "kind": "hook",
+    "label": "KITNE STAGE?",
+    "text": "एसएससी जीडी में पेपर निकालना काफ़ी नहीं! सेलेक्शन तक कितने स्टेज पार करने पड़ते हैं?"
+   },
+   {
+    "kind": "twist",
+    "label": "",
+    "text": "लेकिन क्या आप जानते हैं, फोर्स का काम सिर्फ फॉर्म से शुरू नहीं होता। एक-एक स्टेज देखिए।"
+   },
+   {
+    "kind": "item",
+    "label": "1. CBE",
+    "text": "पहला स्टेज: कंप्यूटर बेस्ड एग्ज़ाम, जो एसएससी लेती है।"
+   },
+   {
+    "kind": "item",
+    "label": "2. PET / PST",
+    "text": "दूसरा: पीईटी और पीएसटी, यानी दौड़, हाइट और चेस्ट, जो फोर्स करवाती है।"
+   },
+   {
+    "kind": "item",
+    "label": "3. DETAILED MEDICAL",
+    "text": "तीसरा: डिटेल्ड मेडिकल एग्ज़ाम।"
+   },
+   {
+    "kind": "item",
+    "label": "4. DOCUMENT VERIFICATION",
+    "text": "चौथा: डॉक्यूमेंट वेरिफिकेशन, जहाँ ओरिजिनल सर्टिफिकेट दिखाने पड़ते हैं।"
+   },
+   {
+    "kind": "reveal",
+    "label": "ESM: PET NAHI",
+    "text": "और एक बात। एक्स-सर्विसमैन को दौड़ से छूट है, और ज़्यादातर सर्टिफिकेट असली दिखाने ज़रूरी हैं।"
+   },
+   {
+    "kind": "outro",
+    "label": "",
+    "text": "आप अभी किस स्टेज में हैं? कमेंट में लिखिए। और एसएससी फील्ड ज्ञान को फॉलो कर लीजिए।"
+   }
+  ],
+  "captions": {
+   "instagram": "SSC GD selection ke 4 stage: CBE, PET/PST, medical, DV 🎯\nAap kis stage me ho? Comment karo!\nFollow @ssc_field_gyan",
+   "facebook": "SSC GD 2026 selection process: CBE, PET/PST, DME, document verification.",
+   "youtube": "SSC GD Selection Process 2026 | CBE, PET, Medical, DV #shorts"
+  },
+  "hashtags": [
+   "#SSCGD",
+   "#SelectionProcess",
+   "#DefenceJobs",
+   "#SSCFieldGyan"
+  ],
+  "sources": [
+   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf (sections 1.4, 12.2, 12.3)"
+  ],
+  "unverified": [
+   "Notice ke mutabiq pehle CBE hota hai, phir PET/PST (purani scheme me PET pehle tha). Script notice ke hisaab se hai."
+  ]
+ }
+]
