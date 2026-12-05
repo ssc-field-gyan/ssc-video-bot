@@ -35,6 +35,8 @@ STATE_REF = "bot-state"
 
 def http(url, method="GET", headers=None, payload=None, timeout=60):
     h = {"User-Agent": "ssc-relay"}
+    if payload is not None:
+        h["Content-Type"] = "application/json"
     if headers:
         h.update(headers)
     data = json.dumps(payload).encode() if payload is not None else None
