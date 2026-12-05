@@ -19,7 +19,8 @@ import numpy as np
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
-W, H, FPS = 1080, 1920, 30
+_PREVIEW = os.environ.get("PREVIEW") == "1"
+W, H, FPS = (540, 960, 15) if _PREVIEW else (1080, 1920, 30)
 SR = 24000
 OUT = Path("out")
 OUT.mkdir(exist_ok=True)
@@ -352,12 +353,12 @@ def draw_label(img, text, t_since):
     d.text((10 + bw / 2, 10 + bh / 2), text, font=f, fill=(25, 25, 40, 255), anchor="mm")
     sc = max(0.05, p)
     layer = layer.resize((max(1, int(layer.width * sc)), max(1, int(layer.height * sc))), Image.BILINEAR)
-    img.alpha_composite(layer, (W // 2 - layer.width // 2, 330 - layer.height // 2))
+    img.alpha_composite(layer, (540 - layer.width // 2, 330 - layer.height // 2))
 
 
 def draw_watermark(d):
     f = latin_font(54)
-    d.text((W // 2, 110), "SSC FIELD GYAN", font=f, fill=(255, 255, 255, 235), anchor="mm",
+    d.text((540, 110), "SSC FIELD GYAN", font=f, fill=(255, 255, 255, 235), anchor="mm",
            stroke_width=5, stroke_fill=(0, 0, 0, 200))
 
 
@@ -373,7 +374,7 @@ def chunk_words(words, n=4):
     return chunks
 
 
-def draw_caption(d, words, chunks, t):
+def draw_caption(frame, words, chunks, t):
     # current word = last word whose start <= t
     cur = -1
     for i, w in enumerate(words):
@@ -382,6 +383,13 @@ def draw_caption(d, words, chunks, t):
     if cur < 0 or t > words[-1]["end"] + 0.4:
         return
     chunk = next(c for c in chunks if cur in c)
+    cs = words[chunk[0]]["start"]
+    a = min(1.0, max(0.0, (t - cs) / 0.16))
+    dy = int((1 - a) * 34)
+    layer = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    # dark strip behind captions for readability
+    d.rectangle([0, 1500, 1080, 1780], fill=(0, 0, 0, int(96 * a)))
     f = font(84)
     gap = f.getlength(" ")
     lines, line, lw = [], [], 0
@@ -395,13 +403,89 @@ def draw_caption(d, words, chunks, t):
     lines.append((line, lw))
     y = 1560
     for ln, lw in lines:
-        x = W / 2 - lw / 2
+        x = 540 - lw / 2
         for i in ln:
-            col = (255, 224, 40, 255) if i == cur else (255, 255, 255, 255)
+            col = (255, 224, 40, int(255 * a)) if i == cur else (255, 255, 255, int(255 * a))
             d.text((x, y), words[i]["word"], font=f, fill=col, anchor="lm",
-                   stroke_width=8, stroke_fill=(0, 0, 0, 255))
+                   stroke_width=8, stroke_fill=(0, 0, 0, int(255 * a)))
             x += f.getlength(words[i]["word"]) + gap
         y += 120
+    frame.alpha_composite(layer, (0, dy))
+
+
+
+# ---------------------------------------------------------------- AI scene images
+def gen_scene_image(sc, i, topic):
+    """Gemini image model se cinematic 9:16 scene frame; fail ho to None (fallback: PIL bg)."""
+    if not GKEY:
+        return None
+    try:
+        from google import genai
+        from google.genai import types as gt
+        client = genai.Client(api_key=GKEY, http_options={"api_version": "v1beta"})
+        label = (sc.get("label") or "").upper()
+        force_bg = ""
+        for key, desc in [("BSF", "Indian Border Security Force soldiers patrolling a desert border fence at sunset, Thar desert dunes"),
+                          ("ITBP", "Indo-Tibetan Border Police soldiers on a snowy Himalayan mountain patrol, prayer flags, high peaks"),
+                          ("SSB", "Indian Sashastra Seema Bal soldiers patrolling a lush green forest river border post"),
+                          ("ASSAM", "Indian Assam Rifles soldiers patrolling misty green northeast India hills with bamboo forest"),
+                          ("CRPF", "Indian CRPF commandos training on an obstacle course ground, olive green uniforms"),
+                          ("CISF", "Indian CISF security personnel guarding a modern airport terminal, glass facade, reflective floor")]:
+            if key in label:
+                force_bg = desc
+                break
+        scene_desc = {
+            "hook": "grand parade ground of Indian paramilitary forces, rows of soldiers marching in ceremonial uniform, Indian tricolor flags waving, epic wide low-angle shot, golden hour",
+            "twist": "line of Indian paramilitary soldiers of different forces standing side by side, dramatic rim lighting, dark smoky background, cinematic",
+            "item": "Indian paramilitary soldiers on duty, cinematic dramatic shot",
+            "reveal": "heroic low-angle shot of an Indian CISF security officer in front of a modern airport glass terminal at golden hour, lens flare",
+            "outro": "large Indian tricolor flag waving at dawn, silhouettes of saluting soldiers, emotional cinematic wide shot",
+        }
+        base = scene_desc.get(sc.get("kind", "item"), scene_desc["item"])
+        prompt = ("Ultra detailed cinematic 3D render, dramatic volumetric lighting, film still quality, "
+                  "vertical 9:16 portrait composition. Scene: " + (force_bg or base) +
+                  ". Absolutely no text, no words, no letters, no numbers, no watermark, no logo.")
+        last = ""
+        for model in ["gemini-2.5-flash-image", "gemini-2.0-flash-preview-image-generation"]:
+            try:
+                cfg = None
+                try:
+                    cfg = gt.GenerateContentConfig(response_modalities=["IMAGE"],
+                                                   image_config=gt.ImageConfig(aspect_ratio="9:16"))
+                except Exception:
+                    cfg = gt.GenerateContentConfig(response_modalities=["IMAGE"])
+                r = client.models.generate_content(model=model, contents=[prompt], config=cfg)
+                for part in r.candidates[0].content.parts:
+                    data = getattr(getattr(part, "inline_data", None), "data", None)
+                    if data:
+                        img = Image.open(io.BytesIO(data)).convert("RGB")
+                        tr = W / H
+                        w0, h0 = img.size
+                        if w0 / h0 > tr:
+                            nw = int(h0 * tr); x0 = (w0 - nw) // 2
+                            img = img.crop((x0, 0, x0 + nw, h0))
+                        else:
+                            nh = int(w0 / tr); y0 = (h0 - nh) // 2
+                            img = img.crop((0, y0, w0, y0 + nh))
+                        img = img.resize((W, H), Image.LANCZOS)
+                        img.save(OUT / f"scene_{i}.png")
+                        return img
+            except Exception as e:  # noqa
+                last = scrub(f"{type(e).__name__}: {e}")
+                print(f"img scene {i} {model} fail: {last[:160]}")
+                time.sleep(5)
+        return None
+    except Exception as e:  # noqa
+        print("img gen init fail:", scrub(str(e))[:160])
+        return None
+
+
+def vignette_layer():
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    cx, cy = W / 2, H / 2
+    dist = np.sqrt(((x - cx) / (W / 2)) ** 2 + ((y - cy) / (H / 2)) ** 2)
+    a = np.clip((dist - 0.75) / 0.55, 0, 1) * 110
+    return Image.fromarray(a.astype(np.uint8), "L")
 
 
 # ---------------------------------------------------------------- build
@@ -484,8 +568,12 @@ def build(topic):
     rnd_seed = hash(topic["id"]) % 1000
     bgs, chunks_all = [], []
     for i, sc in enumerate(scenes):
-        bgs.append(iso_bg(PALETTES[(i + rnd_seed) % len(PALETTES)], 100 + i).convert("RGB"))
+        img = gen_scene_image(sc, i, topic)
+        if img is None:
+            img = iso_bg(PALETTES[(i + rnd_seed) % len(PALETTES)], 100 + i).convert("RGB").resize((W, H), Image.LANCZOS)
+        bgs.append(img)
         chunks_all.append(chunk_words(timeline[i]["words"]))
+    vig = vignette_layer()
     # amplitude envelope per scene for mouth
     envs = []
     for v in voices:
@@ -508,27 +596,38 @@ def build(topic):
         tl = timeline[si]
         ts = t - tl["start"]
         prog = ts / tl["dur"]
-        # camera: zoom + pan
+        # camera: slow zoom + pan (Ken Burns)
         bg = bgs[si]
-        zoom = 1.0 + 0.12 * prog if si % 2 == 0 else 1.12 - 0.12 * prog
-        cw, ch = W / zoom * 1.0, H / zoom * 1.0
-        pan = (prog - 0.5) * 140 * (1 if si % 2 else -1)
+        zoom = 1.02 + 0.14 * prog if si % 2 == 0 else 1.16 - 0.14 * prog
+        cw, ch = W / zoom, H / zoom
+        pan = (prog - 0.5) * 60 * (1 if si % 2 else -1)
         cx0 = bg.width / 2 - cw / 2 + pan
         cy0 = bg.height / 2 - ch / 2
         frame = bg.crop((int(cx0), int(cy0), int(cx0 + cw), int(cy0 + ch))).resize((W, H), Image.BILINEAR).convert("RGBA")
-        d = ImageDraw.Draw(frame, "RGBA")
+        # crossfade from previous scene
+        if si > 0 and ts < 0.4:
+            pbg = bgs[si - 1]
+            pzoom = 1.16 if (si - 1) % 2 == 0 else 1.02
+            pcw, pch = W / pzoom, H / pzoom
+            pframe = pbg.crop((int(pbg.width / 2 - pcw / 2), int(pbg.height / 2 - pch / 2),
+                               int(pbg.width / 2 + pcw / 2), int(pbg.height / 2 + pch / 2))).resize((W, H), Image.BILINEAR).convert("RGBA")
+            frame = Image.blend(pframe, frame, ts / 0.4)
+        # vignette (dark edges) + film grain
+        dark = Image.new("RGB", (W, H), (0, 0, 0))
+        frame = Image.composite(dark, frame.convert("RGB"), vig).convert("RGBA")
+        # overlays on a full-res layer so PREVIEW scaling stays correct
+        ov = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+        d = ImageDraw.Draw(ov, "RGBA")
         sc = scenes[si]
-        # character
-        ei = int(max(0, t - tl["voice_at"]) * FPS)
-        amp = float(envs[si][ei]) if 0 <= ei < len(envs[si]) else 0.0
-        slide = 1 - ease_back(ts / 0.5) if ts < 0.5 else 0
-        ccx = W / 2 + (-W * 0.6 * slide if si % 2 == 0 else W * 0.6 * slide)
-        draw_character(d, ccx, 880, 1.4, t, amp, topic.get("uniform", "olive"),
-                       wave_arm=sc["kind"] in ("hook", "outro", "reveal"))
-        draw_label(frame, sc.get("label", ""), ts - 0.3)
+        d.rectangle([0, 0, int(1080 * min(1.0, t / total)), 10], fill=(255, 153, 51, 230))
+        draw_label(ov, sc.get("label", ""), ts - 0.3)
         draw_watermark(d)
-        draw_caption(d, tl["words"], chunks_all[si], t)
-        ff.stdin.write(frame.convert("RGB").tobytes())
+        draw_caption(ov, tl["words"], chunks_all[si], t)
+        frame.alpha_composite(ov.resize((W, H), Image.BILINEAR))
+        arr = np.asarray(frame.convert("RGB"), dtype=np.int16)
+        noise = np.random.randint(-6, 7, arr.shape[:2], dtype=np.int16)[:, :, None]
+        arr = np.clip(arr + noise, 0, 255).astype(np.uint8)
+        ff.stdin.write(arr.tobytes())
         if fr % 300 == 0:
             print(f"frame {fr}/{nframes}")
     ff.stdin.close()
