@@ -597,6 +597,8 @@ if __name__ == "__main__":
     try:
         main()
     except Exception as e:  # noqa
+        import traceback
+        traceback.print_exc()
         msg = scrub(f"❌ Video system fail: {type(e).__name__}: {e}")[:900]
         print(msg)
         try:
