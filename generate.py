@@ -497,7 +497,7 @@ def build(topic):
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24",
          "-pix_fmt", "yuv420p", str(video_tmp)], stdin=subprocess.PIPE)
-    nframes = int(os.environ.get("MAX_FRAMES", "0") or total * FPS)
+    nframes = int(os.environ.get("MAX_FRAMES") or 0) or int(total * FPS)
     si = 0
     for fr in range(nframes):
         t = fr / FPS
