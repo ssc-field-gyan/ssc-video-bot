@@ -25,7 +25,7 @@ OUT = Path("out")
 OUT.mkdir(exist_ok=True)
 
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
-CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
+CHATS = [c.strip() for c in os.environ.get("TELEGRAM_CHAT_ID", "").split(",") if c.strip()]
 GKEY = os.environ.get("GEMINI_API_KEY", "")
 ALLOW_DRAFT = os.environ.get("ALLOW_DRAFT", "0") == "1"
 MARK_USED = os.environ.get("MARK_USED", "0") == "1"
@@ -76,28 +76,30 @@ def scrub(s):
 
 # ---------------------------------------------------------------- Telegram
 def tg_message(text):
-    if SKIP_TG or not TOKEN or not CHAT:
+    if SKIP_TG or not TOKEN or not CHATS:
         print("[telegram skipped]", scrub(text)[:200])
         return
-    for i in range(0, len(text), 3800):
-        r = requests.post(
-            f"https://api.telegram.org/bot{TOKEN}/sendMessage",
-            data={"chat_id": CHAT, "text": text[i:i + 3800]}, timeout=60)
-        if not r.ok:
-            print("telegram message failed", r.status_code)
+    for chat in CHATS:
+        for i in range(0, len(text), 3800):
+            r = requests.post(
+                f"https://api.telegram.org/bot{TOKEN}/sendMessage",
+                data={"chat_id": chat, "text": text[i:i + 3800]}, timeout=60)
+            if not r.ok:
+                print("telegram message failed", r.status_code)
 
 
 def tg_document(path, caption):
-    if SKIP_TG or not TOKEN or not CHAT:
+    if SKIP_TG or not TOKEN or not CHATS:
         print("[telegram skipped] document", path)
         return
-    with open(path, "rb") as f:
+    blob = open(path, "rb").read()
+    for chat in CHATS:
         r = requests.post(
             f"https://api.telegram.org/bot{TOKEN}/sendDocument",
-            data={"chat_id": CHAT, "caption": caption[:1000]},
-            files={"document": (os.path.basename(path), f, "video/mp4")}, timeout=600)
-    if not r.ok:
-        raise RuntimeError(f"Telegram sendDocument fail {r.status_code}: {scrub(r.text)[:200]}")
+            data={"chat_id": chat, "caption": caption[:1000]},
+            files={"document": (os.path.basename(path), blob, "video/mp4")}, timeout=600)
+        if not r.ok:
+            raise RuntimeError(f"Telegram sendDocument fail {r.status_code}: {scrub(r.text)[:200]}")
 
 
 # ---------------------------------------------------------------- topics

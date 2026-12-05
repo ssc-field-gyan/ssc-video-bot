@@ -9,7 +9,7 @@ Roz subah 8:00 IST (GitHub Actions) ek video banta hai aur Telegram par Document
 - `requirements.txt`
 
 ## Secrets (Settings -> Secrets and variables -> Actions)
-TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, GEMINI_API_KEY
+TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (comma-separated for multiple chats), GEMINI_API_KEY
 
 ## Test
 Actions -> "Daily SSC video" -> Run workflow.
