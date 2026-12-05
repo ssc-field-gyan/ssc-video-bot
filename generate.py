@@ -446,7 +446,34 @@ def gen_scene_image(sc, i, topic):
                   "vertical 9:16 portrait composition. Scene: " + (force_bg or base) +
                   ". Absolutely no text, no words, no letters, no numbers, no watermark, no logo.")
         last = ""
-        for model in ["gemini-2.5-flash-image", "gemini-2.0-flash-preview-image-generation"]:
+        # pehle free pollinations image API try karo
+        try:
+            import urllib.parse
+            url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt[:700]) +
+                   "?width=768&height=1344&nologo=true&seed=" + str(1000 + i))
+            for attempt in range(3):
+                try:
+                    rr = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=90)
+                    if rr.ok and rr.headers.get("content-type", "").startswith("image") and len(rr.content) > 20000:
+                        img = Image.open(io.BytesIO(rr.content)).convert("RGB")
+                        tr = W / H
+                        w0, h0 = img.size
+                        if w0 / h0 > tr:
+                            nw = int(h0 * tr); x0 = (w0 - nw) // 2
+                            img = img.crop((x0, 0, x0 + nw, h0))
+                        else:
+                            nh = int(w0 / tr); y0 = (h0 - nh) // 2
+                            img = img.crop((0, y0, w0, y0 + nh))
+                        img = img.resize((W, H), Image.LANCZOS)
+                        img.save(OUT / f"scene_{i}.png")
+                        return img
+                    print(f"img scene {i} pollinations attempt {attempt + 1}: {rr.status_code}")
+                except Exception as e:  # noqa
+                    print(f"img scene {i} pollinations attempt {attempt + 1} err: {type(e).__name__}")
+                time.sleep(12)
+        except Exception as e:  # noqa
+            print("pollinations init fail:", scrub(str(e))[:120])
+        for model in ["gemini-2.0-flash-exp-image-generation", "gemini-2.5-flash-image"]:
             try:
                 cfg = None
                 try:
