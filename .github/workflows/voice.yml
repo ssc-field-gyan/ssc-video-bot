@@ -1,0 +1,37 @@
+name: Voice maker
+
+on:
+  workflow_dispatch:
+    inputs:
+      request:
+        description: "Request JSON path on branch voice-req (e.g. voice/raju.json)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-req
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
+      - name: Generate voice
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python main/voice.py "${{ inputs.request }}"
+      - name: Publish to branch voice-out
+        run: |
+          git config user.name "voice-bot"; git config user.email "bot@users.noreply.github.com"
+          git checkout --orphan voice-out
+          git rm -rf -q . 2>/dev/null || true
+          git add -f voice-out
+          git commit -q -m "voice: ${{ inputs.request }}"
+          git push -f origin voice-out
