@@ -107,6 +107,59 @@ def forward_all(from_chat_id, message_id):
     return sent
 
 
+OUTBOX_REF = "outbox"
+OUTBOX_DIR = "outbox"
+
+
+def send_video_all(name, data):
+    """Upload an mp4 (bytes) to every configured chat via multipart sendVideo."""
+    import uuid
+    for target in CHATS:
+        b = uuid.uuid4().hex
+        caption = os.path.splitext(name)[0]
+        parts = []
+        for k, v in (("chat_id", target), ("caption", caption), ("supports_streaming", "true")):
+            parts.append(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+        parts.append(f'--{b}\r\nContent-Disposition: form-data; name="video"; filename="video.mp4"\r\nContent-Type: video/mp4\r\n\r\n'.encode())
+        body = b"".join(parts) + data + f"\r\n--{b}--\r\n".encode()
+        req = urllib.request.Request(f"{TG}/sendVideo", data=body, method="POST",
+                                     headers={"Content-Type": f"multipart/form-data; boundary={b}",
+                                              "User-Agent": "ssc-relay"})
+        with urllib.request.urlopen(req, timeout=180) as r:
+            if not json.loads(r.read().decode()).get("ok"):
+                raise RuntimeError("sendVideo not ok")
+
+
+def process_outbox():
+    """Send every .mp4 found in branch `outbox`/outbox/ to all chats, then delete it.
+
+    Lets Claude (or anyone with push access) drop a finished video into the
+    `outbox` branch and have it delivered within ~5 minutes.
+    """
+    try:
+        status, items = http(f"{API}/repos/{REPO}/contents/{OUTBOX_DIR}?ref={OUTBOX_REF}",
+                             headers=gh_headers())
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            print(f"outbox list failed {e.code}")
+        return 0
+    sent = 0
+    for it in items:
+        if it.get("type") != "file" or not it["name"].lower().endswith(".mp4"):
+            continue
+        try:
+            raw = urllib.request.Request(it["download_url"], headers={"User-Agent": "ssc-relay"})
+            with urllib.request.urlopen(raw, timeout=120) as r:
+                data = r.read()
+            send_video_all(it["name"], data)
+            http(f"{API}/repos/{REPO}/contents/{it['path']}", method="DELETE", headers=gh_headers(),
+                 payload={"message": f"outbox: sent {it['name']}", "sha": it["sha"], "branch": OUTBOX_REF})
+            sent += 1
+        except Exception as e:  # never break the relay because of the outbox
+            print(f"outbox send failed for {it['name']}: {e}")
+    return sent
+
+
 def main():
     if not CHATS:
         raise SystemExit("TELEGRAM_CHAT_ID is empty")
@@ -117,6 +170,11 @@ def main():
         n = forward_all(int(tf_from), int(tf_id))
         print(json.dumps({"test_forward": True, "sent_to": n}))
         return
+
+    try:
+        print(json.dumps({"outbox_sent": process_outbox()}))
+    except Exception as e:
+        print(f"outbox error: {e}")
 
     allowed = set(CHATS)
     offset, sha = load_offset()
