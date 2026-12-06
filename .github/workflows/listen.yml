@@ -1,0 +1,41 @@
+name: Listen (transcribe audio/video)
+
+on:
+  workflow_dispatch:
+    inputs:
+      path:
+        description: "File path on branch check-in (e.g. check/voice.wav or check/video.mp4)"
+        required: true
+      language:
+        description: "Language code"
+        default: "hi"
+
+permissions:
+  contents: write
+
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: check-in
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install faster-whisper
+      - name: Transcribe
+        run: python main/transcribe.py "${{ inputs.path }}" "${{ inputs.language }}"
+      - name: Publish to branch check-out
+        run: |
+          git config user.name "listen-bot"; git config user.email "bot@users.noreply.github.com"
+          git checkout --orphan check-out
+          git rm -rf -q . 2>/dev/null || true
+          git add -f check-out
+          git commit -q -m "transcript: ${{ inputs.path }}"
+          git push -f origin check-out
