@@ -21,6 +21,7 @@ import json
 import os
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 
 BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
@@ -111,14 +112,14 @@ OUTBOX_REF = "outbox"
 OUTBOX_DIR = "outbox"
 
 
-def send_video_all(name, data):
+def send_video_all(name, data, caption=""):
     """Upload an mp4 (bytes) to every configured chat via multipart sendVideo."""
     import uuid
     for target in CHATS:
         b = uuid.uuid4().hex
-        caption = os.path.splitext(name)[0]
+        cap = caption if caption and len(caption) <= 1024 else os.path.splitext(name)[0].replace("_", " ")
         parts = []
-        for k, v in (("chat_id", target), ("caption", caption), ("supports_streaming", "true")):
+        for k, v in (("chat_id", target), ("caption", cap), ("supports_streaming", "true")):
             parts.append(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
         parts.append(f'--{b}\r\nContent-Disposition: form-data; name="video"; filename="video.mp4"\r\nContent-Type: video/mp4\r\n\r\n'.encode())
         body = b"".join(parts) + data + f"\r\n--{b}--\r\n".encode()
@@ -128,6 +129,8 @@ def send_video_all(name, data):
         with urllib.request.urlopen(req, timeout=180) as r:
             if not json.loads(r.read().decode()).get("ok"):
                 raise RuntimeError("sendVideo not ok")
+        if caption and len(caption) > 1024:  # Telegram caption limit: send full text separately
+            tg("sendMessage", {"chat_id": target, "text": caption[:4000]})
 
 
 def process_outbox():
@@ -144,16 +147,23 @@ def process_outbox():
             print(f"outbox list failed {e.code}")
         return 0
     sent = 0
+    txt = {os.path.splitext(i["name"])[0]: i for i in items if i.get("type") == "file" and i["name"].lower().endswith(".txt")}
     for it in items:
         if it.get("type") != "file" or not it["name"].lower().endswith(".mp4"):
             continue
         try:
+            cap_item = txt.get(os.path.splitext(it["name"])[0])
+            caption = ""
+            if cap_item:
+                with urllib.request.urlopen(urllib.request.Request(cap_item["download_url"], headers={"User-Agent": "ssc-relay"}), timeout=60) as r:
+                    caption = r.read().decode("utf-8").strip()
             raw = urllib.request.Request(it["download_url"], headers={"User-Agent": "ssc-relay"})
             with urllib.request.urlopen(raw, timeout=120) as r:
                 data = r.read()
-            send_video_all(it["name"], data)
-            http(f"{API}/repos/{REPO}/contents/{it['path']}", method="DELETE", headers=gh_headers(),
-                 payload={"message": f"outbox: sent {it['name']}", "sha": it["sha"], "branch": OUTBOX_REF})
+            send_video_all(it["name"], data, caption)
+            for f in [it] + ([cap_item] if cap_item else []):
+                http(f"{API}/repos/{REPO}/contents/{urllib.parse.quote(f['path'])}", method="DELETE", headers=gh_headers(),
+                     payload={"message": f"outbox: sent {f['name']}", "sha": f["sha"], "branch": OUTBOX_REF})
             sent += 1
         except Exception as e:  # never break the relay because of the outbox
             print(f"outbox send failed for {it['name']}: {e}")
