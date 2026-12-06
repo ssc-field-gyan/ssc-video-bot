@@ -9,6 +9,9 @@ on:
       language:
         description: "Language code"
         default: "hi"
+      model:
+        description: "Whisper model: small, medium or large-v3 (best for Hindi, slower)"
+        default: "large-v3"
 
 permissions:
   contents: write
@@ -16,7 +19,7 @@ permissions:
 jobs:
   listen:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,7 +33,7 @@ jobs:
           python-version: "3.11"
       - run: pip install faster-whisper
       - name: Transcribe
-        run: python main/transcribe.py "${{ inputs.path }}" "${{ inputs.language }}"
+        run: python main/transcribe.py "${{ inputs.path }}" "${{ inputs.language }}" "${{ inputs.model }}"
       - name: Publish to branch check-out
         run: |
           git config user.name "listen-bot"; git config user.email "bot@users.noreply.github.com"
