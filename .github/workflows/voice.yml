@@ -22,11 +22,18 @@ jobs:
         with:
           ref: main
           path: main
-      - name: Generate voice
+      - name: Generate or fetch voice
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: python main/voice.py "${{ inputs.request }}"
+        run: |
+          URL=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('url',''))" "${{ inputs.request }}")
+          if [ -n "$URL" ]; then
+            NAME=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['name'])" "${{ inputs.request }}")
+            mkdir -p voice-out && curl -sSL --fail -o "voice-out/$NAME.mp3" "$URL" && ls -la voice-out
+          else
+            python main/voice.py "${{ inputs.request }}"
+          fi
       - name: Publish to branch voice-out
         run: |
           git config user.name "voice-bot"; git config user.email "bot@users.noreply.github.com"
