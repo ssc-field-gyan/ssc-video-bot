@@ -1,0 +1,20 @@
+name: Words
+on:
+  push:
+    branches: [fetch-audio]
+permissions:
+  contents: write
+jobs:
+  w:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install faster-whisper
+      - run: python t.py
+      - run: |
+          cd o && git init -q -b words-out && git config user.name bot && git config user.email bot@users.noreply.github.com && git add -f nsgw.json && git commit -q -m w
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" words-out
