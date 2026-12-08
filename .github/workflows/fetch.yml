@@ -1,0 +1,16 @@
+name: Fetch audio
+on:
+  push:
+    branches: [fetch-audio]
+permissions:
+  contents: write
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir out
+          curl -sSL --fail -o out/lw.mp3 "$(cat url.txt)"
+          cd out && git init -q -b voice-out && git config user.name bot && git config user.email bot@users.noreply.github.com && git add -f lw.mp3 && git commit -q -m lw
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" voice-out
