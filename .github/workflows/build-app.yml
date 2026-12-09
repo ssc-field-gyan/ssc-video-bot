@@ -1,0 +1,31 @@
+name: Build Gyan Field Live APK
+on:
+  push:
+    branches: [gf-app]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check public stats file
+        run: |
+          curl -sSL -m 30 "https://drive.google.com/uc?export=download&id=12b-rCdi5d_PyzkoXH1V5HocjcQMUfiEw" -o stats.json || true
+          head -c 300 stats.json; echo
+          python3 -c "import json;d=json.load(open('stats.json'));print('OK channels',len(d['youtube']['channels']),'pages',len(d['pages']),'updated',d['updated'])"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - name: Build APK
+        working-directory: app-android
+        run: gradle --no-daemon assembleDebug
+      - name: Rename
+        run: cp app-android/app/build/outputs/apk/debug/app-debug.apk GyanFieldLive.apk && ls -la GyanFieldLive.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GyanFieldLive-apk
+          path: GyanFieldLive.apk
