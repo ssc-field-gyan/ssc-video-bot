@@ -197,7 +197,8 @@
       "param vir chakra",
       "shershaah"
      ],
-     "status": "sent_for_approval"
+     "status": "change_requested",
+     "change": "Bullet animation wrong (msg 39/40) -> 3D tracers fixed, re-rendering v2/v3"
     },
     "11": {
      "slug": "jaswant-singh-rawat",
@@ -211,10 +212,10 @@
       "nuranang"
      ],
      "status": "change_requested",
-     "change": "Machine gun animation wrong (msg 25) -> fixed, re-rendering"
+     "change": "Bullet animation wrong (msg 39/40) -> 3D tracers fixed, re-rendering v2/v3"
     }
    },
-   "last_update_id": 35,
+   "last_update_id": 40,
    "skipped": [],
    "note": "Owner said: decide topics yourself, 10 videos/day. Today 9 (7 skipped: Yogendra just covered). Build order = picked order."
   }
