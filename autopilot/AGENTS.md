@@ -37,6 +37,16 @@ Slots (IST, the worker's hourly runs): 08:07, 09:07, 11:07, 12:07, 13:07, 16:07,
 for their date. The schedule lives in state.json `schedule_<date>`; a slot is posted only if the owner approved that video ("OK n" or "OK all"
 for that schedule). Always post the latest version (v2/v3) of a video. Record ids, mark posted, tell owner on Telegram.
 
+## TELEGRAM "post" REQUESTS (owner 2026-12-09 21:18): owner sends a photo/video on Telegram with caption starting "post"
+Every worker run: `tools/tg_inbox.sh` (GitHub Action downloads the media with the bot token secret GF_STUDIO_BOT_TOKEN, hosts it on
+post-media, lists items with status "new" in inbox.json on branch tg-inbox). Text-only "post ..." messages come via the Zapier read action.
+For each new item (the message itself is the owner's approval, post right away):
+1. Write a Hindi caption (2–4 lines from the owner's note + what the media shows; Understand Video/Document via Gemini if needed) + 5–8 hashtags.
+2. Instagram ×3: photo → media (image_url) + publish; video → REELS. ALSO a story: POST /{ig}/media media_type=STORIES (image_url or video_url) then media_publish.
+3. Facebook ×4: photo → facebook_pages_create_page_photo; video → create_page_video. (Facebook stories: no tool available — say so once.)
+4. YouTube ×5 only for vertical videos ≤ 3 min (as a Short). Photos/text never go to YouTube.
+5. Reply in the same Telegram chat with all links/failures; mark the item "posted" in inbox.json (commit to branch tg-inbox).
+
 ## Job A — morning topics (06:35 IST)
 1. Read `memory/topics_done.md`, `memory/learnings.md`, `memory/performance.md`.
 2. Research what is working now (vidIQ plan has only 150 credits/MONTH: spend ≤ 5 credits/day = one call, check `vidiq_balance` first; Hindi Shorts are not indexed in vidIQ outliers — use long-form `language: hi` outliers or English keyword research):
