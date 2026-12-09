@@ -7,7 +7,7 @@ const STORY=[
  {
   "tpl": "sea_lineup",
   "o": {
-   "sign": "मरीन कमांडो • 1987"
+   "sign": "मरीन कमांडो"
   }
  },
  {
@@ -20,7 +20,7 @@ const STORY=[
  {
   "tpl": "underwater",
   "o": {
-   "sign": "गोताखोरी • समंदर से हमला"
+   "sign": "गोताखोरी"
   }
  },
  {

@@ -55,7 +55,7 @@ const mvcMedal = (t) => {
 };
 // medal backdrop matches the story: o.ground = 'desert' | 'plains' | 'snow' (default)
 const medalGround = (o) => { if (o.ground === 'desert') { box(0, -0.2, 0, 120, 0.4, 120, '#d6b27a'); } else if (o.ground === 'plains') { box(0, -0.2, 0, 120, 0.4, 120, '#7f9a5a'); } else { snowG(0, 0, 70, 60, '#e5edf5'); ridge(0); } };
-const SIGN_SCALE = 0.72; // owner 2026-12-09: text was too big
+const SIGN_SCALE = 0.6; // owner 2026-12-09: text was too big
 const popSign = (u, t0, x, y, z, w, h, lines, bg = '#14141c', fg = '#ffd54f', o = { border: '#ffd54f' }) => {
   if (u < t0) return; const p = back((u - t0) / 0.45) * SIGN_SCALE; push(M(T(x, y, z), S(p, p, p))); sign(0, 0, 0, w, h, lines, bg, fg, o); pop();
 };
@@ -110,7 +110,7 @@ const TPL = {
   cta_salute: { bg: ['#2b3660', '#f2b48a'], camf(u) { const s = ease(u); return { e: [-3 + s * 6, 6.5, 26], c: [0, 6.5, 0] }; },
     fn(u, t, d, o) { snowG(0, 0, 80, 80, '#f3f7fb'); sunT(6, 6, -46, '#ffd0a0'); ridge(2);
       for (let i = 0; i < 5; i++) para({ x: -5 + i * 2.5, z: 3 + (i % 2), ry: 0, s: 1.35, t: t + i, pose: u < 0.8 + i * 0.2 ? 'hold' : 'salute', kit: o.kit || 'white', seed: i * 1.9 });
-      flagAt(-2.1, 14, -2, t, 4.2, 2.8); popSign(u, 0.6, 0, 9, 0, 8, 1.7, [o.cta || 'अगली कहानी?'], '#b71c1c', '#ffffff', {}); } },
+      flagAt(-7, 11, -4, t, 3.6, 2.4); popSign(u, 0.6, 0, 9, 0, 8, 1.7, [o.cta || 'अगली कहानी?'], '#b71c1c', '#ffffff', {}); } },
 };
 // gun nest whose gun can be taken away
 function mgNestEmpty(x, z, t, gunThere) {
@@ -256,7 +256,7 @@ Object.assign(TPL, {
   cta_plains: { bg: ['#2b3660', '#f2b48a'], camf(u) { const s = ease(u); return { e: [-3 + s * 6, 6.5, 26], c: [0, 6.5, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); lawnG('#8aa45e'); sunT(6, 6, -46, '#ffd0a0'); for (let i = 0; i < 9; i++) tree(-26 + i * 6.5, -16, 1.5, t);
       for (let i = 0; i < 5; i++) para({ x: -5 + i * 2.5, z: 3 + (i % 2), ry: 0, s: 1.35, t: t + i, pose: q < 0.15 + i * 0.04 ? 'hold' : 'salute', kit: o.kit || 'olive', seed: i * 1.9 });
-      flagAt(-2.1, 14, -2, t, 4.2, 2.8); popSign(u, 0.6, 0, 9, 0, 8, 1.7, [o.cta || 'अगली कहानी?'], '#b71c1c', '#ffffff', {}); } },
+      flagAt(-7, 11, -4, t, 3.6, 2.4); popSign(u, 0.6, 0, 9, 0, 8, 1.7, [o.cta || 'अगली कहानी?'], '#b71c1c', '#ffffff', {}); } },
 });
 
 // ---------- frontier fort props (Saragarhi and other forts) ----------
@@ -415,7 +415,14 @@ Object.assign(TPL, {
 });
 
 // ---------- naval special forces ----------
-function diver(x, y, z, t, ry = 0) { push(M(T(x, y, z), RY(ry), RX(1.45))); para({ s: 0.9, t, pose: 'crawl', kit: 'olive', seed: x * 3 }); pop(); box(x, y + 0.25, z - 0.3, 0.5, 0.35, 0.9, '#d4af37'); }
+// scuba diver swimming along local +z (black wetsuit, air tank, mask, kicking fins)
+function diver(x, y, z, t, ry = 0) { const k = Math.sin(t * 6 + x);
+  push(M(T(x, y + Math.sin(t * 1.5 + x) * 0.1, z), RY(ry)));
+  box(0, 0, 0, 0.55, 0.35, 1.3, '#15171c'); draw(G.cyl, M(T(0, 0.3, -0.05), RX(Math.PI / 2), S(0.32, 0.9, 0.32)), '#d4d9de');
+  ball(0, 0.05, 0.85, 0.42, 0.4, 0.42, '#15171c'); box(0, 0.08, 1.05, 0.34, 0.16, 0.06, '#7fd0ff', { emis: 0.4 });
+  for (const sd of [-1, 1]) { push(M(T(sd * 0.32, 0, 0.45), RX(-0.3))); box(0, 0, 0.35, 0.14, 0.14, 0.7, '#15171c'); pop(); }
+  for (const sd of [-1, 1]) { push(M(T(sd * 0.14, 0, -0.65), RX(sd * k * 0.35))); box(0, 0, -0.45, 0.16, 0.16, 0.9, '#15171c'); box(0, -0.02, -1.05, 0.32, 0.04, 0.45, '#ffb300'); pop(); }
+  pop(); }
 function bigShip(x, z, ry = 0, c = '#7d858f') { push(M(T(x, 0, z), RY(ry))); box(0, 1.4, 0, 5, 2.8, 22, c); box(0, 3.6, -5, 4, 1.8, 6, '#c9ced4'); box(0, 5, -5, 2.4, 1.2, 3, '#aab1b8'); cyl(0, 6.2, -6, 0.3, 2.4, '#555'); pop(); }
 function hotel(x, z, t, burn = 0) { box(x, 7, z, 12, 14, 6, '#c9a27a'); for (let r = 0; r < 6; r++) for (let c = 0; c < 5; c++) { const lit = ((r * 7 + c * 3) % 5) < 2; box(x - 4.8 + c * 2.4, 1.5 + r * 2.2, z + 3.02, 1.2, 1.1, 0.04, lit ? '#ffd27a' : '#2a2a34', { emis: lit ? 0.8 : 0, noShadow: 1 }); }
   draw(G.cone, M(T(x, 15.5, z), S(5, 3, 5)), '#a0522d'); if (burn) { fire(x - 3, 9, z + 3, t, 1.4 * burn); fire(x + 2, 12.5, z + 3, t + 1, 1.1 * burn); } }
@@ -426,9 +433,9 @@ Object.assign(TPL, {
       if (o.sign) popSign(u, 0.6, 0, 4.6, 3, 5.2, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   underwater: { bg: ['#06304f', '#0d6a8a'], camf(u) { const s = ease(u); return { e: [8 - s * 10, 2, 10], c: [-s * 4, 1, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); box(0, -2, 0, 120, 0.4, 120, '#c8b98a'); for (let i = 0; i < 10; i++) cone(-20 + i * 4.5, -1.5, -8 - (i % 3) * 2, 0.4, 2 + (i % 3), '#2f8a5a');
-      for (let i = 0; i < 4; i++) diver(6 - i * 3 - q * 8, 1 + (i % 2) * 0.8, -1 + (i % 2) * 1.5, t + i, -Math.PI / 2);
+      for (let i = 0; i < 4; i++) diver(6 - i * 3 - q * 8, 1.2 + (i % 2) * 0.9, -1 + (i % 2) * 1.5, t + i, -Math.PI / 2);
       for (let i = 0; i < 30; i++) { const p = ((t * 0.5 + i * 0.033) % 1); ball(-10 + ((i * 3.7) % 20), -1 + p * 8, -2 + (i % 5), 0.12, 0.12, 0.12, '#bfe8ff', { noShadow: 1, emis: 0.6, alpha: 0.7 * (1 - p) }); }
-      if (o.sign) popSign(u, 0.6, -q * 4, 3.2, 3, 7, 1.4, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+      if (o.sign) popSign(u, 0.6, -q * 4, 4.2, -3, 6, 1.3, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   ship_board: { bg: ['#4f86c8', '#e9d6b0'], camf(u) { const s = ease(u); return { e: [14 - s * 4, 7, 20 - s * 4], c: [0, 2.6, -2] }; },
     fn(u, t, d, o) { const q = clamp(u / d); sea('#2c6aa3'); bigShip(0, -4, 0, '#6d6a62'); boat(7, 4, -0.6, 0.6, t);
       for (let i = 0; i < 3; i++) { const cl = clamp(q * 1.6 - i * 0.2); para({ x: 2.6, y: 0.2 + cl * 2.6, z: -2 + i * 2, ry: -Math.PI / 2, s: 0.95, t: t + i, pose: cl < 1 ? 'climb' : 'hold', kit: 'olive', seed: 90 + i }); }
