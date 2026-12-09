@@ -31,6 +31,12 @@ BACKLOG RULE (owner, 2026-12-09 19:36): target is 10 videos sent EVERY day. If a
 the next runs (after the limit resets) must continue the unfinished videos first, then the current day's. Never drop a day's
 videos silently; carry them over in state.json and tell the owner on Telegram how many are pending.
 
+## POSTING SCHEDULE (owner 2026-12-09 21:07): videos made on day D are posted on day D+1 at fixed slots
+Slots (IST, the worker's hourly runs): 08:07, 09:07, 11:07, 12:07, 13:07, 16:07, 17:07, 19:07, 20:07, 21:07 — one video per slot to all
+5 YouTube + 3 Instagram + 4 Facebook. Strongest videos go to 12:07 and 19:07–20:07 (India peak for Shorts/Reels). Anniversary videos are held
+for their date. The schedule lives in state.json `schedule_<date>`; a slot is posted only if the owner approved that video ("OK n" or "OK all"
+for that schedule). Always post the latest version (v2/v3) of a video. Record ids, mark posted, tell owner on Telegram.
+
 ## Job A — morning topics (06:35 IST)
 1. Read `memory/topics_done.md`, `memory/learnings.md`, `memory/performance.md`.
 2. Research what is working now (vidIQ plan has only 150 credits/MONTH: spend ≤ 5 credits/day = one call, check `vidiq_balance` first; Hindi Shorts are not indexed in vidIQ outliers — use long-form `language: hi` outliers or English keyword research):

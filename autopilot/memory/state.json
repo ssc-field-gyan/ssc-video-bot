@@ -220,5 +220,78 @@
    "note": "Owner said: decide topics yourself, 10 videos/day. Today 9 (7 skipped: Yogendra just covered). Build order = picked order."
   }
  },
- "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm."
+ "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
+ "schedule_2026-12-10": {
+  "status": "proposed (needs owner OK)",
+  "slots": [
+   {
+    "time": "08:07",
+    "n": "5",
+    "topic": "Rezang La 1962",
+    "file": "Rezang_La_1962_v2.mp4"
+   },
+   {
+    "time": "09:07",
+    "n": "8",
+    "topic": "Para SF selection",
+    "file": "Para_SF_Selection.mp4"
+   },
+   {
+    "time": "11:07",
+    "n": "4",
+    "topic": "Saragarhi 1897",
+    "file": "Saragarhi_1897_v2.mp4"
+   },
+   {
+    "time": "12:07",
+    "n": "2",
+    "topic": "1971 Vijay Diwas",
+    "file": "Vijay_Diwas_1971.mp4"
+   },
+   {
+    "time": "13:07",
+    "n": "6",
+    "topic": "Siachen / Bana Singh",
+    "file": "Operation_Rajiv_Siachen.mp4"
+   },
+   {
+    "time": "16:07",
+    "n": "1",
+    "topic": "Longewala 1971",
+    "file": "Longewala_1971_v2.mp4"
+   },
+   {
+    "time": "17:07",
+    "n": "9",
+    "topic": "MARCOS",
+    "file": "MARCOS_v2.mp4"
+   },
+   {
+    "time": "19:07",
+    "n": "7",
+    "topic": "Vikram Batra",
+    "file": "Vikram_Batra_v2.mp4"
+   },
+   {
+    "time": "20:07",
+    "n": "11",
+    "topic": "Jaswant Singh Rawat",
+    "file": "Jaswant_Singh_Rawat_v3.mp4"
+   },
+   {
+    "time": "21:07",
+    "n": "10",
+    "topic": "Operation Polo 1948",
+    "file": "Operation_Polo_1948.mp4"
+   }
+  ],
+  "hold": [
+   {
+    "n": "3",
+    "topic": "Sansad hamla 2001",
+    "post_on": "2026-12-13 12:07 (anniversary)",
+    "file": "Parliament_Attack_2001_v2.mp4"
+   }
+  ]
+ }
 }
