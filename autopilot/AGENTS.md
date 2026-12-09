@@ -123,3 +123,6 @@ Update state.json and push after every video (so a crash never loses work).
 ## Self-improvement (every run, 2 minutes)
 - Once a day (Job A), pull views for videos posted 1–7 days ago and update performance.md; write one learning line if a pattern shows.
 - When the owner complains or praises something on Telegram, write it in learnings.md and act on it next time.
+
+## YOUTUBE THROTTLE (open issue, 2026-12-10)
+Zapier MCP `youtube_upload_video` returns "throttled without retry" on every channel (retried 00:46 IST: main + 2.0). FB/IG work. Next try: build a durable Zapier workflow (zapier:build-workflows) with a YouTube Upload Video step fed by a video URL + title/description, run it via run_workflow, and see if that path is not throttled. Pending YT uploads: Saragarhi_1897_v2 (state.json posts[0]) plus every scheduled video. Report result to owner on Telegram.
