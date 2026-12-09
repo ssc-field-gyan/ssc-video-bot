@@ -1,0 +1,2 @@
+- https://en.wikipedia.org/wiki/Battle_of_Rezang_La (18 Nov 1962; Chushul sector, Ladakh, ~16,000 ft; C Coy 13 Kumaon, 120 men, Ahir soldiers; Maj Shaitan Singh PVC posthumous; 114 of 120 killed; memorial at Chushul 1963)
+- https://en.wikipedia.org/wiki/Shaitan_Singh (moved between platoon posts encouraging men under fire)

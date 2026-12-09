@@ -1,0 +1,1 @@
+- https://en.wikipedia.org/wiki/Para_(Special_Forces) (volunteers of any rank; 3-month/90-day probation; probationers stripped of rank; high attrition; Basic Parachute Course at PTS Agra; maroon beret; Balidan badge; 29 Sep 2016 LoC strike by 4 and 9 Para SF teams)

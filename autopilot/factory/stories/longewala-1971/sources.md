@@ -1,0 +1,2 @@
+- https://en.wikipedia.org/wiki/Battle_of_Longewala (4–7 Dec 1971; A Coy 23 Punjab, ~120 men, Maj Kuldip Singh Chandpuri; 2,000–3,000 troops, ~40–45 tanks; RCL knocked out first two tanks; wire and burning tanks stalled attack; IAF Hunters at dawn; 20+ tanks destroyed or abandoned; Chandpuri MVC)
+- https://www.tribuneindia.com/news/features/maj-chandpuri-the-longewala-maha-vir-309946

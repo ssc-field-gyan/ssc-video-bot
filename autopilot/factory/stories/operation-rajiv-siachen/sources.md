@@ -1,0 +1,2 @@
+- https://en.wikipedia.org/wiki/Operation_Rajiv (23–26 June 1987; Quaid Post ~6,553 m / 21,500 ft; 8 JAK LI; 2Lt Rajiv Pande's patrol killed 29 May on the ice wall; Bana Singh's team took a longer route in a blizzard; rifles jammed; grenade into bunker and shut door; bayonet fighting; post renamed Bana Top; Bana Singh PVC)
+- https://en.wikipedia.org/wiki/Bana_Singh

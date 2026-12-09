@@ -61,8 +61,8 @@
      "status": "sent_for_approval",
      "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Vijay_Diwas_1971.mp4",
      "telegram_msgs": [
-      9,
-      10
+      13,
+      14
      ],
      "yt_title": "History of War: 13 दिन में कैसे बना बांग्लादेश | 1971 Vijay Diwas #shorts",
      "description": "3 से 16 दिसंबर 1971: सिर्फ़ 13 दिन की जंग, ढाका में आत्मसमर्पण और बांग्लादेश का जन्म। हर 16 दिसंबर को भारत विजय दिवस मनाता है।\nSources: Wikipedia (Indo-Pakistani war of 1971, Operation Trident), Business Standard, The Tribune\n#VijayDiwas #1971War #IndianArmy #HistoryOfWar #Bangladesh #Shorts #GyanField",
@@ -74,10 +74,39 @@
       "battles",
       "operation trident",
       "bangladesh liberation war"
-     ]
+     ],
+     "note": "re-rendered with smaller fonts (owner feedback msg 12)"
+    },
+    "3": {
+     "slug": "parliament-attack-2001",
+     "status": "rendering"
+    },
+    "4": {
+     "slug": "saragarhi-1897",
+     "status": "rendering"
+    },
+    "1": {
+     "slug": "longewala-1971",
+     "status": "rendering"
+    },
+    "5": {
+     "slug": "rezang-la-1962",
+     "status": "rendering"
+    },
+    "6": {
+     "slug": "operation-rajiv-siachen",
+     "status": "rendering"
+    },
+    "8": {
+     "slug": "para-sf-selection",
+     "status": "rendering"
+    },
+    "9": {
+     "slug": "marcos",
+     "status": "rendering"
     }
    },
-   "last_update_id": 5,
+   "last_update_id": 12,
    "skipped": [
     7
    ],

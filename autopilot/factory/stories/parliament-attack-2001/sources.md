@@ -1,0 +1,3 @@
+- https://en.wikipedia.org/wiki/2001_Indian_Parliament_attack (13 Dec 2001; 5 JeM militants; car with Home Ministry & Parliament labels; Kamlesh Kumari raised alarm and was shot; 6 Delhi Police + 2 PSS + 1 gardener killed)
+- https://en.wikipedia.org/wiki/Kamlesh_Kumari_Yadav (CRPF constable, posthumous Ashoka Chakra)
+- https://www.tribuneindia.com/news/anniversary/attack-that-shook-india

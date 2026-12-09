@@ -14,3 +14,6 @@
 | 7 | 2026-12-09 | (internal) Name signs screen ke bahar kat gaye | All signs inside 9:16 frame; stack vertically if 3+ signs. |
 | 8 | 2026-12-09 | (internal) 193 MB video, GitHub 100 MB limit | make_video.sh caps bitrate (crf 23, maxrate 6M); check size < 90 MB before hosting. |
 | 9 | 2026-12-09 | (internal) purani awaaz aa gayi (stale voice-out ref) | After fetch_voice, compare duration with previous video; if identical, refetch. |
+| 10 | 2026-12-09 | "Font dono me bohot bara hai video me" (Jaswant + 1971) | Text sizes reduced: header 38px, HUD label 38px (64px box), captions 36px, 3D signs ×0.72 (SIGN_SCALE). Never go bigger than these; keep signs short (≤ 3 words per line). |
+| 11 | 2026-12-09 | (internal) HUD label upar ke naam-board se takra raha tha | A scene that shows its own name/label signs gets NO top HUD label (omit `hud` in story.json). |
+| 12 | 2026-12-09 | Screenshot: Kamlesh Kumari (mahila constable) aadmi jaisi dikhi; naam-board par label chadha | Women characters: `female: true` (long hair + bun), never a male figure; check gender of every named person in stills. |

@@ -1,0 +1,3 @@
+- https://en.wikipedia.org/wiki/Battle_of_Saragarhi (12 Sep 1897; 21 soldiers of 36th Sikhs under Havildar Ishar Singh; signal post between Fort Lockhart and Fort Gulistan; 10,000–14,000 Afridi and Orakzai tribesmen; all 21 posthumously awarded Indian Order of Merit; Saragarhi Day 12 Sep)
+- https://www.tribuneindia.com/news/anniversary/when-21-sikh-soldiers-took-on-10000-afghan-tribesmen
+- https://business-standard.com/article/specials/the-21-sikhs-of-saragarhi-114091101117_1.html

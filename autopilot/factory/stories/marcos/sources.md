@@ -1,0 +1,1 @@
+- https://en.wikipedia.org/wiki/MARCOS (formed Feb 1987 as IMSF; ~80% screened out in initial test; 80–85% fail to fully qualify; sea, air, land; Operation Cactus 1988 boarding of MV Progress Light; 26/11 Taj and Trident; nickname "Dadhiwala Fauj")
