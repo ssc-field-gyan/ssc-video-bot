@@ -6,3 +6,4 @@
 - Soldiers must look alive (breathing, sway, walk cycles), never robotic; check crawling/fallen poses in stills.
 - Text signs must stay inside the 9:16 frame: check stills before full render.
 - No official emblems (Ashoka emblem), no real photos of people, no copyrighted images.
+- 2026-12-09 vidIQ: 'param vir chakra' search <750/month (Shorts are feed-driven, so still OK for emotion); 'indian army' 5.8 lakh/month, 'army training' 3.9 lakh, 'indian defence' 2.5 lakh (+45%), 'para sf' 1 lakh, 'indian army training' +92%, 'join indian army' +97%. Hindi long-form outliers: operation history (Operation Rajiv 1174x, Operation Polo 42x), Cariappa story 45x, new-weapon/drone news.

@@ -19,13 +19,18 @@ Config / IDs: `config.json`.
 
 ## Job A — morning ideas (07:00 IST)
 1. Read `memory/topics_done.md`, `memory/learnings.md`, `memory/performance.md`.
-2. Research what is working now (spend ≤ 25 vidIQ credits/day; check `vidiq_balance` first):
+2. Research what is working now (vidIQ plan has only 150 credits/MONTH: spend ≤ 5 credits/day = one call, check `vidiq_balance` first; Hindi Shorts are not indexed in vidIQ outliers — use long-form `language: hi` outliers or English keyword research):
    - `vidiq_outliers` / `vidiq_keyword_research` for: kargil war, param vir chakra, indian army story, crpf, bsf,
      nsg commando, operation, 1971 war, 1962 war, siachen, surgical strike, ITBP, CISF etc. (rotate 2–3 per day).
    - WebSearch for anniversaries this week ("on this day Indian Army", gallantry award citations, operation anniversaries).
    - Our own channel stats (YouTube API via Zapier `youtube_make_api_get_request`, connection = main).
 3. Write 20 ideas. Each: number, Hindi/Hinglish title, one-line hook, why it may work (data point), and a tag
-   [PVC]/[Op]/[CAPF]/[1971]/[Kargil]/[Anniv]. Mix: ~8 Param Vir/Maha Vir stories, ~6 operations, ~3 CAPF, ~3 anniversary/trending.
+   [PVC]/[Op]/[CAPF]/[1971]/[Kargil]/[Anniv].
+   Category mix (from vidIQ data 2026-12-09, adjust with our own performance.md):
+   operation stories (Polo, Meghdoot, Cactus, Rajiv, Trident…) ~30% · special-forces training/selection (Para SF, NSG, MARCOS, Garud) ~20%
+   (searches: "para sf" ~1 lakh/month, "army training" ~3.9 lakh, "indian army training" +92%) · gallantry hero stories (PVC/MVC/Ashok) ~20%
+   (low search, good emotion/shares) · defence power/new weapons explainers ~10–15% ("indian defence" +45%) · CAPF/joining forces ~10%
+   ("join indian army" +97%) · anniversary of the day ~10%. Avoid India–Pakistan "breaking" style claims and anything unverified.
    Skip anything in topics_done.
 4. Send to Telegram (`telegram_send_message`, chat_id from config, plain text; split if > 3500 chars).
    End with: `Reply karo: 5 number (jaise "2, 5, 9, 14, 17"). Video banke yahi aayega.`
