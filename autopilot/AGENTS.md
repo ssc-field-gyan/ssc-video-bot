@@ -27,6 +27,9 @@ The owner no longer picks topics. Every day the autopilot itself chooses the 10 
 makes all 10 videos and sends each to Telegram for approval. Owner replies "OK <n>" (post), "Change <n>: ..." or "Skip <n>".
 So: Job A writes 10 topics (not 20) and sets picked = all 10 immediately; Job B builds them (oldest first) and handles OK/Change/Skip.
 Owner may still send numbers/"all" — treat as extra priority, never required.
+BACKLOG RULE (owner, 2026-12-09 19:36): target is 10 videos sent EVERY day. If a run stopped early (usage limit, error),
+the next runs (after the limit resets) must continue the unfinished videos first, then the current day's. Never drop a day's
+videos silently; carry them over in state.json and tell the owner on Telegram how many are pending.
 
 ## Job A — morning topics (06:35 IST)
 1. Read `memory/topics_done.md`, `memory/learnings.md`, `memory/performance.md`.
