@@ -222,7 +222,7 @@
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
  "schedule_2026-12-10": {
-  "status": "proposed (needs owner OK)",
+  "status": "APPROVED by owner (Claude chat 2026-12-10 00:09 IST: \"Kal bina bole tum apne time pe post karna\")",
   "slots": [
    {
     "time": "08:07",

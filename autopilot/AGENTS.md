@@ -35,7 +35,8 @@ videos silently; carry them over in state.json and tell the owner on Telegram ho
 Slots (IST, the worker's hourly runs): 08:07, 09:07, 11:07, 12:07, 13:07, 16:07, 17:07, 19:07, 20:07, 21:07 — one video per slot to all
 5 YouTube + 3 Instagram + 4 Facebook. Strongest videos go to 12:07 and 19:07–20:07 (India peak for Shorts/Reels). Anniversary videos are held
 for their date. The schedule lives in state.json `schedule_<date>`; a slot is posted only if the owner approved that video ("OK n" or "OK all"
-for that schedule). Always post the latest version (v2/v3) of a video. Record ids, mark posted, tell owner on Telegram.
+for that schedule) or approved the whole schedule (status starts with APPROVED). Owner 2026-12-10: approve each day's schedule himself is NOT required anymore —
+he said "bina bole apne time pe post karna"; still never post a video he asked to change/skip until the fixed version is ready. Always post the latest version (v2/v3) of a video. Record ids, mark posted, tell owner on Telegram.
 
 ## TELEGRAM "post" REQUESTS (owner 2026-12-09 21:18): owner sends a photo/video on Telegram with caption starting "post"
 Every worker run: `tools/tg_inbox.sh` (GitHub Action downloads the media with the bot token secret GF_STUDIO_BOT_TOKEN, hosts it on
