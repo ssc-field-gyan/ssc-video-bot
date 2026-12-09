@@ -3,7 +3,7 @@ const WH='#e6edf3',WP='#c3ced8';
 // white-camo mountain commando: balaclava, helmet, goggles, pack, rifle
 const soldier=o=>{const{x=0,y=0,z=0,ry=0,s=1,t=0,pose='idle',foe=false,kit='white'}=o;
  const sd=(o.seed!=null?o.seed:x*1.7+z*.9),vr=k=>Math.sin(sd*12.9+k*78.2);
- const C=foe?{u:'#4f5238',u2:'#3d402b',skin:'#c68b5e',hel:'#41462f',mask:'#c68b5e',gear:'#2f3125'}:kit=='olive'?{u:'#66713f',u2:'#4f5831',skin:'#9a6644',hel:'#55603a',mask:'#9a6644',gear:'#4a4030'}:{u:'#dde5ec',u2:'#a7b5c3',skin:'#8d5a3b',hel:'#eef3f7',mask:'#17171c',gear:'#4a5563'};
+ const C=foe?{u:'#4c5a6e',u2:'#39465a',skin:'#c68b5e',hel:'#36404f',mask:'#c68b5e',gear:'#262c36'}:kit=='olive'?{u:'#66713f',u2:'#4f5831',skin:'#9a6644',hel:'#55603a',mask:'#9a6644',gear:'#4a4030'}:{u:'#dde5ec',u2:'#a7b5c3',skin:'#8d5a3b',hel:'#eef3f7',mask:'#17171c',gear:'#4a5563'};
  const bare=foe||kit=='olive';
  const walk=pose=='walk',run=pose=='run'||walk,climb=pose=='climb',crawl=pose=='crawl',hold=pose=='hold',idle=pose=='idle',sal=pose=='salute';
  const tt=t+sd;const ph=tt*(walk?6:run?10.5:climb?3.2:crawl?3.6:1.6);

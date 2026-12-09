@@ -6,10 +6,10 @@ const sandbag = (x, z, w = 6, h = 1.1, c = '#8b7d5a') => {
   for (let i = 0; i < Math.round(w / 0.9); i++) for (let r = 0; r < 2; r++)
     draw(G.ball, M(T(x - w / 2 + 0.45 + i * 0.9 + (r % 2) * 0.45, 0.28 + r * 0.42, z), S(0.95, 0.5, 0.6)), r ? '#9a8c66' : c);
 };
-const mgGun = (x, y, z, ry = 0, s = 1) => {
-  push(M(T(x, y, z), RY(ry), S(s, s, s)));
-  for (const k of [-1, 1]) draw(G.box, M(T(k * 0.25, 0.3, 0.15), RX(k * 0.0), RZ(k * 0.4), S(0.06, 0.7, 0.06)), '#1a1a1d');
-  draw(G.box, M(T(0, 0.3, -0.35), RX(0.5), S(0.06, 0.7, 0.06)), '#1a1a1d');
+const mgGun = (x, y, z, ry = 0, s = 1, legs = true, rx = 0) => {
+  push(M(T(x, y, z), RY(ry), RX(rx), S(s, s, s)));
+  if (legs) for (const k of [-1, 1]) draw(G.box, M(T(k * 0.25, 0.3, 0.15), RX(k * 0.0), RZ(k * 0.4), S(0.06, 0.7, 0.06)), '#1a1a1d');
+  if (legs) draw(G.box, M(T(0, 0.3, -0.35), RX(0.5), S(0.06, 0.7, 0.06)), '#1a1a1d');
   box(0, 0.68, 0.1, 0.22, 0.22, 0.7, '#222226'); box(0, 0.7, 0.9, 0.09, 0.09, 1.1, '#151518'); box(0, 0.82, 0.05, 0.12, 0.1, 0.35, '#2b2b30');
   pop();
 };
@@ -94,13 +94,13 @@ const TPL = {
     fn(u, t, d, o) { nightGround(); starsT(t); ridge(1); const grabAt = o.grabAt || 4.3; const seized = u > grabAt;
       mgNestEmpty(0, -9, t, !seized);
       push(M(T(-6, 0, 4), RY(-2.6))); para({ s: 1.15, t, pose: 'hold', kit: o.kit || 'white', seed: 2 }); pop(); if (u < grabAt + 0.5) { flash(-5.4, 1.9, 3.2, t + 0.5, 1.2); for (let i = 0; i < 3; i++) { const p = ((t * 3 + i * 0.33) % 1); tracer(-5.4, 1.9, 3.0, -0.5, 1.2, -8.5, p, 1.4); } }
-      const mv = clamp(u / grabAt); if (seized) { for (let i = 0; i < 2; i++) para({ x: -1.2 + i * 2.4, z: -6.5, ry: Math.PI * 0, s: 1.15, t: t + i, pose: 'hold', kit: o.kit || 'white', seed: i * 5 }); } else for (let i = 0; i < 2; i++) { const z = 6 - mv * 12.5, x = -1.1 + i * 2.2; push(M(T(x, 0.42, z), RY(Math.PI), RX(1.5708))); para({ s: 1.1, t: t * 1.3 + i, pose: 'crawl', kit: o.kit || 'white', seed: i * 5 }); pop(); }
+      const mv = clamp(u / grabAt); if (seized) { const back = ease((u - grabAt) / 1.5) * 3; for (let i = 0; i < 2; i++) para({ x: -0.75 + i * 1.5, z: -6.8 + back, ry: 0, s: 1.15, t: t + i, pose: 'walk', kit: o.kit || 'white', seed: i * 5 }); } else for (let i = 0; i < 2; i++) { const z = 6 - mv * 12.5, x = -1.1 + i * 2.2; push(M(T(x, 0.42, z), RY(Math.PI), RX(1.5708))); para({ s: 1.1, t: t * 1.3 + i, pose: 'crawl', kit: o.kit || 'white', seed: i * 5 }); pop(); }
       for (let i = 0; i < 2; i++) { const f = clamp((u - grabAt + 0.6) / 0.6); push(M(T(-0.9 + i * 1.8, 0.2 * f, -10.4), RZ((i ? 1 : -1) * 1.5 * f))); foe({ s: 1.1, t: 0, pose: f > 0 ? 'idle' : 'hold' }); pop(); }
-      if (seized) { const l = ease((u - grabAt) / 0.8); mgGun(0, 0.6 + l * 1.3, -6.2, Math.PI, 1.0); } } },
+      if (seized) { const l = ease((u - grabAt) / 0.6), back = ease((u - grabAt) / 1.5) * 3; mgGun(0, 0.55 + l * 0.75, -6.0 + back, Math.PI / 2, 1.3, l < 0.3); } } },
   // wounded hero carries the captured gun back; two fallen comrades remembered
   carry_back: { bg: ['#0b0f1e', '#3a4561'], camf(u) { const s = ease(u); return { e: [5 - s * 3, 2.8, 10 - s * 1], c: [0, 2, -2] }; },
     fn(u, t, d, o) { nightGround('#8ea2bb'); starsT(t); ridge(2); const z = -6 + u * 1.3;
-      push(M(T(0, 0, z), RY(0))); para({ s: 1.3, t: t * 0.8, pose: 'walk', kit: o.kit || 'white', seed: 4 }); mgGun(0.45, 2.55, -0.1, Math.PI / 2, 0.8); pop();
+      push(M(T(0, 0, z), RY(0))); para({ s: 1.3, t: t * 0.8, pose: 'walk', kit: o.kit || 'white', seed: 4 }); mgGun(0.42, 2.05, 0.1, Math.PI, 1.1, false, -0.35); pop();
       if (u > 0.4) { helmetGrave(-3.2, -9); helmetGrave(3.2, -9.5); }
       for (let i = 0; i < 26; i++) { const p = ((t * 0.3 + i * 0.137) % 1); ball(-9 + ((i * 3.3) % 18), 8 - p * 8, -8 + (i % 7) * 2.2, 0.12, 0.12, 0.12, '#ffffff', { noShadow: 1, emis: 1, alpha: 0.8 }); } } },
   medal_mvc: { bg: ['#10142a', '#b7835a'], camf(u) { const s = ease(u); return { e: [0, 6.5, 26 - s * 6], c: [0, 6, 0] }; },
@@ -117,7 +117,7 @@ function mgNestEmpty(x, z, t, gunThere) {
   push(T(x, 0, z));
   draw(G.cyl, M(T(0, 0.05, 0), S(5.2, 0.1, 5.2)), '#7c7356');
   for (let i = 0; i < 9; i++) { const a = -0.9 + i * 0.23; draw(G.ball, M(T(Math.sin(a) * 2.2, 0.35, Math.cos(a) * 2.2), RY(a), S(0.95, 0.55, 0.6)), i % 2 ? '#9a8c66' : '#8b7d5a'); }
-  if (gunThere) { mgGun(0, 0.55, 0.9, 0, 1.1); flash(0, 1.3, 2.3, t, 1.5); for (let i = 0; i < 4; i++) { const p = ((t * 2.5 + i * 0.25) % 1); tracer(0, 1.3, 2.3, -6 + i * 2, 1.4, 12, p, 1.6); } }
+  if (gunThere) { mgGun(0, 0.55, 0.9, 0, 1.5); flash(0, 1.3, 2.3, t, 1.5); for (let i = 0; i < 4; i++) { const p = ((t * 2.5 + i * 0.25) % 1); tracer(0, 1.3, 2.3, -6 + i * 2, 1.4, 12, p, 1.6); } }
   pop();
 }
 

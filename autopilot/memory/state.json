@@ -209,10 +209,11 @@
       "indian army",
       "nuranang"
      ],
-     "status": "rendering"
+     "status": "change_requested",
+     "change": "Machine gun animation wrong (msg 25) -> fixed, re-rendering"
     }
    },
-   "last_update_id": 12,
+   "last_update_id": 25,
    "skipped": [],
    "note": "Owner said: decide topics yourself, 10 videos/day. Today 9 (7 skipped: Yogendra just covered). Build order = picked order."
   }
