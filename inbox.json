@@ -9,5 +9,15 @@
   "status": "test_skipped",
   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/tg_7942459919_52.jpg",
   "note": "owner test photo (screenshot) - not posted"
+ },
+ {
+  "chat_id": "7942459919",
+  "msg_id": 62,
+  "kind": "video",
+  "caption": "Post",
+  "file": "tg_7942459919_62.mp4",
+  "date": 1796832872,
+  "status": "new",
+  "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/tg_7942459919_62.mp4"
  }
 ]
