@@ -1,0 +1,22 @@
+name: Telegram inbox (post requests)
+on:
+  push:
+    branches: [tg-inbox-run]
+permissions:
+  contents: write
+concurrency:
+  group: tg-inbox
+  cancel-in-progress: false
+jobs:
+  inbox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch photo/video "post" messages from Telegram and publish files
+        env:
+          BOT: ${{ secrets.GF_STUDIO_BOT_TOKEN }}
+          OWNERS: "7942459919,1178537259"
+          GH: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: python3 inbox.py
