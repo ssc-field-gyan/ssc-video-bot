@@ -67,7 +67,7 @@ const TPL = {
       for (let i = 0; i < 24; i++) { const p = ((t * 0.4 + i * 0.137) % 1); ball(-14 + ((i * 5.3) % 28), 10 - p * 10, -6 + (i % 9) * 1.6, 0.13, 0.13, 0.13, '#ffffff', { noShadow: 1, emis: 1, alpha: 0.8 }); } } },
   // location: snowy plateau with a glowing pin and place signs
   location: { bg: ['#0a1230', '#3a4b72'], camf(u) { const s = ease(u); return { e: [Math.sin(s * 0.8 - 0.4) * 22, 12 - s * 5, 26 - s * 6], c: [0, 3.4, -2] }; },
-    fn(u, t, d, o) { snowG(0, 0, 90, 90, '#cbd7e6'); starsT(t); ridge(1); mtn(-12, -10, 9, 6, 2, 0.4); mtn(13, -8, 8, 6, 3, 1.3);
+    fn(u, t, d, o) { if (o.plains) { box(0, -0.2, 0, 120, 0.4, 120, '#7f9a5a'); for (let i = 0; i < 10; i++) tree(-24 + i * 5.3, -14 - (i % 3) * 4, 1.3, t); } else { snowG(0, 0, 90, 90, '#cbd7e6'); starsT(t); ridge(1); mtn(-12, -10, 9, 6, 2, 0.4); mtn(13, -8, 8, 6, 3, 1.3); }
       const drop = clamp((u - 0.3) / 0.6), py = 8 - ease(drop) * 8;
       draw(G.cone, M(T(0, py + 0.9, 0), RX(Math.PI), S(0.9, 1.8, 0.9)), '#e53935', { emis: 0.5 }); ball(0, py + 2.1, 0, 1.2, 1.2, 1.2, '#e53935', { emis: 0.5 }); ball(0, py + 2.1, 0.5, 0.5, 0.5, 0.2, '#ffffff', { emis: 1 });
       if (drop >= 1) { const r = 1 + ((t * 0.8) % 1) * 3; draw(G.cyl, M(T(0, 0.05, 0), S(r, 0.05, r)), '#ff8a80', { emis: 1, noShadow: 1, alpha: 1 - ((t * 0.8) % 1) }); }
@@ -118,3 +118,84 @@ function mgNestEmpty(x, z, t, gunThere) {
   pop();
 }
 
+
+// ---------- generic war-machine props (added for 1971 and later stories) ----------
+const flatG = (c = '#7f9a5a') => box(0, -0.2, 0, 120, 0.4, 120, c);
+// low-poly tank facing +z; turret yaw ty, gun recoil r (0..1)
+function tank(x, z, ry = 0, s = 1, c = '#5d6b3a', ty = 0, r = 0, t = 0) {
+  push(M(T(x, 0, z), RY(ry), S(s, s, s)));
+  box(0, 0.55, 0, 2.6, 0.7, 4.2, c); box(0, 0.35, 0, 3.0, 0.45, 4.0, '#2f3324');
+  for (const k of [-1, 1]) for (let i = 0; i < 5; i++) cyl(k * 1.3, 0.35, -1.6 + i * 0.8, 0.32, 0.35, '#1d1f18');
+  push(M(T(0, 1.15, -0.2), RY(ty))); box(0, 0, 0, 1.8, 0.6, 2.0, c); ball(0, 0.3, -0.2, 0.8, 0.4, 0.8, c);
+  push(M(T(0, 0.05, 1.0 - r * 0.4), RX(Math.PI / 2))); cyl(0, 1.3, 0, 0.12, 2.6, '#3b4128'); pop(); pop();
+  pop();
+}
+// low-poly jet flying along +x at (x,y,z); bank b
+function jet(x, y, z, ry = 0, s = 1, c = '#8a96a3', b = 0) {
+  push(M(T(x, y, z), RY(ry), RX(b), S(s, s, s)));
+  draw(G.box, M(S(0.6, 0.6, 4.2)), c); draw(G.cone, M(T(0, 0, 2.6), RX(Math.PI / 2), S(0.6, 1.2, 0.6)), c);
+  box(0, 0, -0.2, 4.6, 0.1, 1.3, c); box(0, 0.7, -1.8, 0.1, 1.2, 0.8, c); box(0, 0.1, -1.9, 1.8, 0.08, 0.6, c);
+  ball(0, 0.35, 1.0, 0.4, 0.3, 0.9, '#9fd3ff', { emis: 0.4 }); ball(0, 0, -2.2, 0.35, 0.35, 0.35, '#ffb347', { emis: 1, noShadow: 1 });
+  pop();
+}
+// small missile boat facing +z
+function boat(x, z, ry = 0, s = 1, t = 0) {
+  push(M(T(x, Math.sin(t * 2 + x) * 0.08, z), RY(ry), RZ(Math.sin(t * 1.6 + z) * 0.03), S(s, s, s)));
+  box(0, 0.4, 0, 1.8, 0.8, 6, '#9aa4ae'); draw(G.cone, M(T(0, 0.4, 3.4), RX(Math.PI / 2), S(1.8, 1.4, 0.8)), '#9aa4ae');
+  box(0, 1.2, -0.5, 1.2, 0.8, 2, '#c3cbd3'); cyl(0, 2.1, -0.5, 0.06, 1.2, '#556');
+  for (const k of [-1, 1]) { push(M(T(k * 0.6, 1.0, -2.2), RX(-0.25))); box(0, 0, 0, 0.35, 0.35, 1.4, '#6b7580'); pop(); }
+  pop();
+}
+const sea = (c = '#1d3e66') => box(0, -0.3, 0, 140, 0.4, 140, c);
+function fire(x, y, z, t, s = 1) { for (let i = 0; i < 5; i++) { const p = ((t * 1.3 + i / 5) % 1); ball(x + Math.sin(i * 7 + t * 3) * 0.4 * s, y + p * 2.2 * s, z, (1.2 - p) * s, (1.4 - p) * s, (1.2 - p) * s, p < 0.5 ? '#ffb02e' : '#ff5a1f', { emis: 1, noShadow: 1, alpha: 1 - p }); } smoke(x, y + 1.5 * s, z, t, 5, s * 0.8); }
+function building(x, z, w, h, d, c = '#c9b79a') { box(x, h / 2, z, w, h, d, c); for (let i = 1; i < h / 1.4; i++) box(x, i * 1.4, z + d / 2 + 0.01, w * 0.8, 0.35, 0.02, '#3d3a35', { noShadow: 1 }); }
+function cityBlock(cx, cz, seed = 1) { for (let i = 0; i < 14; i++) { const a = i * 2.39 + seed, r = 2 + (i % 4) * 1.6; building(cx + Math.cos(a) * r, cz + Math.sin(a) * r, 1.4 + (i % 3) * 0.5, 1.5 + ((i * 7) % 5), 1.4 + (i % 2) * 0.6, ['#cdb89a', '#b9a58a', '#d8c9ad', '#a99478'][i % 4]); } }
+// bangladesh flag texture (green field, red disc)
+const bdFlagTex = () => makeTex('flagbd', 300, 180, (x, Wd, Hd) => { x.fillStyle = '#006a4e'; x.fillRect(0, 0, Wd, Hd); x.fillStyle = '#f42a41'; x.beginPath(); x.arc(Wd * 0.45, Hd / 2, Hd * 0.3, 0, 7); x.fill(); });
+function flagTexAt(x, y, z, t, tex, w = 3.6, h = 2.2) { cyl(x, y - 3, z, 0.09, 6.4, '#cfd6dc'); ball(x, y + 0.3, z, 0.3, 0.3, 0.3, '#d4af37'); push(M(T(x + w / 2, y - h / 2 - 0.15, z + 0.02), RY(Math.sin(t * 4) * 0.18))); draw(G.quad, M(S(w, h, 1)), '#ffffff', { tex, emis: 0.9, noShadow: 1 }); pop(); }
+
+Object.assign(TPL, {
+  // airfield at dusk, enemy jets strike, explosions on runway
+  air_raid: { bg: ['#1b1f3a', '#e0905a'], camf(u) { const s = ease(u); return { e: [14 - s * 6, 6 + s * 2, 22 - s * 4], c: [0, 2, -4] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#8b8a62'); sunT(-18, 5, -50, '#ffb070'); box(0, 0.02, -4, 6, 0.05, 40, '#3e3f44'); for (let i = 0; i < 8; i++) box(0, 0.06, -20 + i * 5, 0.3, 0.02, 2, '#e6e6e6', { noShadow: 1 });
+      building(-8, -6, 4, 3, 5, '#a3a08a'); building(-8, 2, 4, 3, 5, '#a3a08a'); box(-8, 3.6, -6, 4.4, 0.4, 5.4, '#6b6a5c');
+      for (let i = 0; i < 3; i++) { const p = clamp((q * 1.4 - i * 0.18)); jet(-30 + p * 60, 7 - i * 0.6, -6 + i * 3, Math.PI / 2, 0.9, '#7c8692', -0.1); }
+      for (let i = 0; i < 4; i++) { const hit = 0.4 + i * 0.12; if (q > hit) fire(-3 + i * 3, 0, -10 + i * 4, t + i, 1.1 + (i % 2) * 0.4); }
+      if (o.hud2) popSign(u, 0.8, 0, 9.5, -6, 8, 1.4, [o.hud2], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+  // night sea strike: missile boats fire at a burning harbour
+  naval_strike: { bg: ['#030612', '#1b2a4a'], camf(u) { const s = ease(u); return { e: [-10 + s * 6, 5, 18 - s * 3], c: [2, 1.5, -10] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); sea(); starsT(t); for (let i = 0; i < 3; i++) boat(-6 + i * 4, 6 - i * 2, Math.PI, 0.8, t + i);
+      box(6, 0.6, -26, 40, 1.4, 8, '#3b3a3f'); for (let i = 0; i < 6; i++) { building(-6 + i * 5, -27, 2.4, 2 + (i % 3), 2.4, '#4c4a50'); cyl(-4 + i * 5, 1.6, -23, 1, 1.8, '#5a5860'); }
+      for (let i = 0; i < 3; i++) { const p = ((q * 2.5 + i * 0.3) % 1); tracer(-6 + i * 4, 1.4, 4 - i * 2, 4 + i * 4, 2, -22, p, 2.2); }
+      for (let i = 0; i < 4; i++) if (q > 0.3 + i * 0.12) fire(-4 + i * 5, 1.5, -23, t + i, 1.6); } },
+  // tanks + infantry advancing across green plains
+  tank_advance: { bg: ['#4a6a8a', '#d9c08a'], camf(u) { const s = ease(u); return { e: [14 - s * 14, 7, 21], c: [-s * 4, 1.2, -3] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#6f8c4a'); sunT(16, 10, -50, '#ffe0a0'); for (let i = 0; i < 12; i++) tree(-30 + i * 5.5, -24 - (i % 3) * 3, 1.2, t);
+      for (let i = 0; i < 3; i++) tank(-8 + i * 7 - q * 6, -4 + (i % 2) * 3, -Math.PI / 2, 0.9, '#5d6b3a', 0, ((t * 0.7 + i * 0.3) % 1) < 0.1 ? 1 : 0, t);
+      for (let i = 0; i < 6; i++) para({ x: -6 + i * 2.6 - q * 6, z: 3 + (i % 2), ry: -Math.PI / 2, s: 1, t: t + i, pose: 'run', kit: 'olive', seed: i * 2.3 });
+      for (let i = 0; i < 3; i++) if (((t * 0.7 + i * 0.3) % 1) < 0.12) flash(-8 + i * 7 - q * 6 - 3.4, 1.2, -4 + (i % 2) * 3, t, 1.6); } },
+  // city encircled: arrows of troops converging
+  city_encircle: { bg: ['#38507a', '#e2b37a'], camf(u) { const s = ease(u); return { e: [Math.sin(s * 1.0 + 0.3) * 30, 20 - s * 4, Math.cos(s * 1.0 + 0.3) * 30], c: [0, 1, 0] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#7d9656'); cityBlock(0, 0, 2); const r = 16 - ease(q) * 6;
+      for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; tank(Math.cos(a) * r, Math.sin(a) * r, -a - Math.PI / 2, 0.7, '#5d6b3a', 0, 0, t); }
+      for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4 + 0.4; draw(G.cone, M(T(Math.cos(a) * (r - 2.5), 0.3, Math.sin(a) * (r - 2.5)), RY(-a + Math.PI / 2), RX(Math.PI / 2), S(0.9, 2, 0.3)), '#e53935', { emis: 0.6 }); }
+      if (o.place) popSign(u, 0.8, 0, 5.5, 0, 5, 1.5, [o.place], '#b71c1c', '#ffffff', {}); } },
+  // surrender signing at a table under a tent
+  surrender: { bg: ['#4b5a78', '#e6c48e'], camf(u) { const s = ease(u); return { e: [6 - s * 4, 5.5 - s * 0.8, 15 - s * 3], c: [0, 1.8, -1] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#8a9a6a'); box(0, 0.9, 0, 4.4, 0.12, 1.8, '#6b4a2b'); for (const k of [-1, 1]) for (const j of [-1, 1]) box(k * 2, 0.45, j * 0.8, 0.12, 0.9, 0.12, '#4e3520');
+      box(0, 0.98, 0, 1.2, 0.02, 0.8, '#f4efe2', { noShadow: 1 }); box(0.3, 1.0, 0.1, 0.5, 0.02, 0.08, '#222');
+      person({ x: -1.1, z: -1.4, s: 1, t, pose: 'sit', khaki: true }); person({ x: 1.1, z: -1.4, s: 1, t: t + 1, pose: 'sit', shirt: '#7a7655', pant: '#5d5a40', cap: false, khaki: false });
+      for (let i = 0; i < 6; i++) person({ x: -5 + i * 2, z: -4.5, s: 1, t: t + i, pose: 'idle', khaki: true });
+      flagAt(-4, 6.5, -6, t, 3, 2); if (o.paper) popSign(u, o.paperAt || 2, 0, 3.3, 1.2, 3.6, 0.8, [o.paper], '#f4efe2', '#14141c', { border: '#14141c' }); } },
+  // long columns of prisoners walking, guarded
+  pow_march: { bg: ['#55658a', '#e7c79a'], camf(u) { const s = ease(u); return { e: [16, 7 - s * 2, 14 - s * 4], c: [0, 1.2, -2] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#8c9a68'); box(0, 0.01, -2, 70, 0.04, 5, '#a68f6a');
+      for (let r = 0; r < 3; r++) for (let i = 0; i < 14; i++) { const x = -26 + i * 3 + ((t * 0.9) % 3); foe({ x, z: -3.4 + r * 1.4, ry: Math.PI / 2, s: 0.9, t: t + i + r, pose: 'walk', seed: i * 3 + r }); }
+      for (let i = 0; i < 5; i++) para({ x: -20 + i * 10 + ((t * 0.9) % 3), z: 1.6, ry: Math.PI / 2, s: 1, t: t + i, pose: 'walk', kit: 'olive', seed: 40 + i });
+      if (o.count) popSign(u, 0.6, 0, 5, -2, 6.5, 1.5, [o.count], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+  // new nation: flag rises with sunrise
+  new_flag: { bg: ['#ffb070', '#ffe3b5'], camf(u) { const s = ease(u); return { e: [0, 4 + s * 2, 16 - s * 3], c: [0, 4.5, 0] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#79a24f'); sunT(0, 4 + q * 4, -50, '#ffcf80'); const rise = ease(q / 0.6); flagTexAt(-1.8, 3 + rise * 4, 0, t, bdFlagTex());
+      for (let i = 0; i < 7; i++) person({ x: -6 + i * 2, z: 3, s: 1, t: t + i, pose: q > 0.5 ? 'cheer' : 'idle', shirt: ['#2e7dd1', '#c62828', '#2e7d32', '#f9a825'][i % 4] });
+      if (o.label) popSign(u, 1.2, 0, 10.5, -1, 6.5, 1.6, [o.label], '#006a4e', '#ffffff', {}); } },
+});

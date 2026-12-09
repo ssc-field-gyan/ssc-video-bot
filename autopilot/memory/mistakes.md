@@ -1,0 +1,16 @@
+# GALTI REGISTER — read this FIRST in every run, before writing any script or scene.
+# Every complaint from the owner (Telegram "Change n: ..." / "Style: ..." or the Claude chat) becomes one rule here,
+# with date, what went wrong, and the rule that prevents it. Before sending any video, go through EVERY rule below
+# and check the stills/frames against it. Never delete a rule; if it is replaced, mark it "(replaced by #x)".
+
+| # | date | galti (owner ne kya bola) | rule (aage se kya karna hai) |
+|---|---|---|---|
+| 1 | 2026-12 | Soldiers robot jaise lag rahe the | Use the `soldier()` model with breathing/sway/walk; never stiff box people for soldiers. |
+| 2 | 2026-12 | Soldier pahad me ghus gaya, camera galat | Check every scene's still: no body inside terrain, camera never inside objects. |
+| 3 | 2026-12 | Crawl karta soldier ulta (upside down) dikha | Crawl pose = RY(PI) then RX(PI/2); check in still. |
+| 4 | 2026-12 | Gemini/Flow AI clips par views nahi | Never use AI video clips; only our 3D factory. |
+| 5 | 2026-12 | HeyGen 2D me "mazza nahi aa raha" | No flat 2D explainers. |
+| 6 | 2026-12-09 | Jaswant video "flat aur galat" laga | Every scene must SHOW what its line SAYS; use camera movement + action (fire, smoke, tracers); vignette/grade on. |
+| 7 | 2026-12-09 | (internal) Name signs screen ke bahar kat gaye | All signs inside 9:16 frame; stack vertically if 3+ signs. |
+| 8 | 2026-12-09 | (internal) 193 MB video, GitHub 100 MB limit | make_video.sh caps bitrate (crf 23, maxrate 6M); check size < 90 MB before hosting. |
+| 9 | 2026-12-09 | (internal) purani awaaz aa gayi (stale voice-out ref) | After fetch_voice, compare duration with previous video; if identical, refetch. |

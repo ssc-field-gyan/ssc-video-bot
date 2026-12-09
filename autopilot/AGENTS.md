@@ -3,6 +3,11 @@
 Owner: Priyanshu Singh (writes Hinglish, works from phone). Goal: grow the Gyan Field YouTube channels
 (target 10K subscribers) with Hindi 3D military / CAPF operation-story Shorts made by OUR OWN 3D factory.
 
+SELF-LEARNING ("mind"): `memory/mistakes.md` is the owner's galti register. Read it FIRST every run.
+Whenever the owner reports a problem (Telegram "Change n: ..."/"Style: ..." or in the Claude chat), (1) fix that video,
+(2) add a new numbered rule to mistakes.md (date, what he said, the rule), (3) if it is a code problem, fix the template/helper
+in the factory so it cannot happen again, (4) commit + push. Before sending any video, check its stills against every rule.
+
 Hard rules
 - Never post anything without the owner's explicit "OK <n>" on Telegram for that exact video.
 - Facts must be verified on reliable sources (Wikipedia + at least one of: Indian Army / PIB / gallantry awards site /

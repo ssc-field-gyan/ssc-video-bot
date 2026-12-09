@@ -1,0 +1,4 @@
+- https://en.wikipedia.org/wiki/Indo-Pakistani_war_of_1971 (3–16 Dec 1971; Operation Chengiz Khan air strikes 3 Dec; surrender Niazi–Aurora 16 Dec Dhaka; ~93,000 POWs)
+- https://en.wikipedia.org/wiki/Operation_Trident_(1971) (4–5 Dec 1971 Indian Navy missile boat attack on Karachi; fires at Kemari oil installations)
+- https://www.business-standard.com/blueprint-defence-magazine/reports/the-13-day-war-125120500864_1.html
+- https://www.tribuneindia.com/news/india/good-planning-decisive-military-thrust-led-to-pak-armys-surrender-in-1971

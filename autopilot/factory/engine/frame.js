@@ -15,7 +15,7 @@ function frame(t){
  // cinematic finish: vignette, light grade and film grain so the low-poly frame looks less flat
  x2.save();x2.globalCompositeOperation='soft-light';const gg=x2.createLinearGradient(0,0,0,H);gg.addColorStop(0,'rgba(255,170,90,.16)');gg.addColorStop(.55,'rgba(128,128,128,0)');gg.addColorStop(1,'rgba(40,70,140,.18)');x2.fillStyle=gg;x2.fillRect(0,0,W,H);x2.restore();
  const vg=x2.createRadialGradient(W/2,H*.45,H*.22,W/2,H*.45,H*.78);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.55)');x2.fillStyle=vg;x2.fillRect(0,0,W,H);
- if(!window.GRAIN){GRAIN=document.createElement('canvas');GRAIN.width=GRAIN.height=256;const gx=GRAIN.getContext('2d'),im=gx.createImageData(256,256);for(let i=0;i<im.data.length;i+=4){const v=Math.random()*255|0;im.data[i]=im.data[i+1]=im.data[i+2]=v;im.data[i+3]=22}gx.putImageData(im,0,0)}
+ if(!window.GRAIN){GRAIN=document.createElement('canvas');GRAIN.width=GRAIN.height=256;const gx=GRAIN.getContext('2d'),im=gx.createImageData(256,256);for(let i=0;i<im.data.length;i+=4){const v=Math.random()*255|0;im.data[i]=im.data[i+1]=im.data[i+2]=v;im.data[i+3]=12}gx.putImageData(im,0,0)}
  x2.save();x2.globalCompositeOperation='overlay';x2.fillStyle=x2.createPattern(GRAIN,'repeat');const go=(t*30*97)%256;x2.translate(-go,-(go*1.7)%256);x2.fillRect(0,0,W+256,H+256);x2.restore();
  x2.textAlign='center';x2.textBaseline='middle';
  x2.fillStyle='#b71c1c';x2.beginPath();x2.roundRect(290,92,500,86,18);x2.fill();x2.fillStyle='#fff';x2.font='700 46px Pop';x2.fillText('Gyan Field',540,138);
