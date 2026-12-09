@@ -17,14 +17,20 @@ Commit + push at the end of every run (`git add -A autopilot && git commit -m "a
 State for each day: `memory/state.json` → `days["YYYY-MM-DD"] = {ideas:[...], picked:[n...], videos:{n:{slug,status,url,...}}, last_update_id}`.
 Config / IDs: `config.json`.
 
-## Job A — morning ideas (07:00 IST)
+## OWNER DECISION 2026-12-09: 10 videos per day, topics chosen by US
+The owner no longer picks topics. Every day the autopilot itself chooses the 10 best topics (data-driven, mix below),
+makes all 10 videos and sends each to Telegram for approval. Owner replies "OK <n>" (post), "Change <n>: ..." or "Skip <n>".
+So: Job A writes 10 topics (not 20) and sets picked = all 10 immediately; Job B builds them (oldest first) and handles OK/Change/Skip.
+Owner may still send numbers/"all" — treat as extra priority, never required.
+
+## Job A — morning topics (06:35 IST)
 1. Read `memory/topics_done.md`, `memory/learnings.md`, `memory/performance.md`.
 2. Research what is working now (vidIQ plan has only 150 credits/MONTH: spend ≤ 5 credits/day = one call, check `vidiq_balance` first; Hindi Shorts are not indexed in vidIQ outliers — use long-form `language: hi` outliers or English keyword research):
    - `vidiq_outliers` / `vidiq_keyword_research` for: kargil war, param vir chakra, indian army story, crpf, bsf,
      nsg commando, operation, 1971 war, 1962 war, siachen, surgical strike, ITBP, CISF etc. (rotate 2–3 per day).
    - WebSearch for anniversaries this week ("on this day Indian Army", gallantry award citations, operation anniversaries).
    - Our own channel stats (YouTube API via Zapier `youtube_make_api_get_request`, connection = main).
-3. Write 20 ideas. Each: number, Hindi/Hinglish title, one-line hook, why it may work (data point), and a tag
+3. Write 10 topics (ranked by expected performance, give each a 0–100 'viral chance' estimate and say it is an estimate). Each: number, Hindi/Hinglish title, one-line hook, why it may work (data point), and a tag
    [PVC]/[Op]/[CAPF]/[1971]/[Kargil]/[Anniv].
    Category mix (from vidIQ data 2026-12-09, adjust with our own performance.md):
    operation stories (Polo, Meghdoot, Cactus, Rajiv, Trident…) ~30% · special-forces training/selection (Para SF, NSG, MARCOS, Garud) ~20%
@@ -33,7 +39,8 @@ Config / IDs: `config.json`.
    ("join indian army" +97%) · anniversary of the day ~10%. Avoid India–Pakistan "breaking" style claims and anything unverified.
    Skip anything in topics_done.
 4. Send to Telegram (`telegram_send_message`, chat_id from config, plain text; split if > 3500 chars).
-   End with: `Reply karo: 5 number (jaise "2, 5, 9, 14, 17"). Video banke yahi aayega.`
+   End with: `Ye 10 video aaj ban kar ek-ek karke yahi aayenge. "OK n" = post, "Change n: ..." = badlav, "Skip n" = chhod do.`
+   Then start building videos right away in this same run (as many as fit), continuing in Job B runs.
 5. Save ideas in state.json under today; record the highest Telegram message id seen (`last_update_id`) so later runs only read new replies.
 
 ## Job B — worker (runs several times a day)
@@ -45,7 +52,7 @@ Only messages from chat_id 7942459919 count. Parse each new message:
 - "Change <n>: <text>" → apply the change, re-render, send again.
 - "Skip <n>" / "cancel <n>" → mark skipped.
 - Anything else → short helpful reply.
-Then make every picked video that is not built yet (max 5 per run, oldest first), sending each to Telegram as soon as it is ready.
+Then make every picked video that is not built yet (as many as fit in the run, priority order), sending each to Telegram as soon as it is ready.
 Update state.json and push after every video (so a crash never loses work).
 
 ### Making one video (target 45–60 s)
