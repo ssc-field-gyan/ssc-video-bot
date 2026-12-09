@@ -1,1 +1,53 @@
-{"days": {}}
+{
+ "days": {
+  "2026-12-09": {
+   "ideas": [
+    {
+     "n": 1,
+     "title": "Battle of Longewala 1971: 120 jawan vs Pakistani tanks"
+    },
+    {
+     "n": 2,
+     "title": "History of War: 13 din me kaise bana Bangladesh (1971), Vijay Diwas"
+    },
+    {
+     "n": 3,
+     "title": "Soldier: 19 saal ka Param Vir, Yogendra Singh Yadav"
+    },
+    {
+     "n": 4,
+     "title": "Battle of Saragarhi: 21 Sikh vs hazaaron"
+    },
+    {
+     "n": 5,
+     "title": "Battle of Rezang La 1962: 120 jawanon ka aakhri morcha"
+    },
+    {
+     "n": 6,
+     "title": "Military: duniya ki sabse oonchi jung, Siachen"
+    },
+    {
+     "n": 7,
+     "title": "Special Forces: Para SF ki sabse kathin selection"
+    },
+    {
+     "n": 8,
+     "title": "Special Forces: MARCOS, paani ke andar ke commando"
+    },
+    {
+     "n": 9,
+     "title": "Military History: Operation Polo 1948, 108 ghante me Hyderabad"
+    },
+    {
+     "n": 10,
+     "title": "Army: 13 December 2001, Sansad par hamla aur jawanon ki bahaduri"
+    }
+   ],
+   "ideas_msg_id": 6,
+   "picked": [],
+   "videos": {},
+   "last_update_id": 5
+  }
+ },
+ "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm."
+}
