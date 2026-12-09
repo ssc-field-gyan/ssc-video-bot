@@ -392,17 +392,17 @@ Object.assign(TPL, {
   lineup: { bg: ['#6a8fc0', '#e8d3a8'], camf(u) { const s = ease(u); return { e: [-8 + s * 16, 4, 14], c: [0, 1.8, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); flatG('#8a9a62'); for (let i = 0; i < 10; i++) tree(-30 + i * 6.5, -18, 1.4, t);
       for (let i = 0; i < 9; i++) para({ x: -10 + i * 2.5, z: 0, ry: 0, s: 1, t: t + i, pose: 'idle', kit: 'olive', seed: i * 2.9 });
-      if (o.sign) popSign(u, 0.6, 0, 4.8, 1, 7, 1.4, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+      if (o.sign) popSign(u, 0.6, 0, 4.4, 2, 5.4, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   training_run: { bg: ['#ff9a5a', '#ffe0b0'], camf(u) { const s = ease(u); return { e: [12 - s * 6, 3.5, 10], c: [-s * 6, 1.6, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); flatG(o.beach ? '#e3cf9a' : '#a8925f'); if (o.beach) box(0, -0.1, -30, 160, 0.4, 50, '#2f6fa8'); sunT(-12, 4, -50, '#ffcf80'); box(0, 0.01, 0, 120, 0.04, 4, o.beach ? '#d8c28a' : '#8a7650');
       for (let i = 0; i < 7; i++) para({ x: 8 - i * 2.6 - q * 10, z: (i % 2) * 1.2 - 0.6, ry: -Math.PI / 2, s: 1, t: t * 1.1 + i, pose: 'run', kit: 'olive', seed: i * 3.7 });
       for (let i = 0; i < 12; i++) { const p = ((t * 0.5 + i / 12) % 1); ball(10 - p * 30, 0.3 + p * 0.8, (i % 3) - 1, 0.8 + p, 0.4 + p * 0.5, 0.8 + p, '#cbb488', { noShadow: 1, alpha: 0.5 * (1 - p) }); }
-      if (o.sign) popSign(u, 0.6, -q * 6, 4.8, 1, 7, 1.4, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+      if (o.sign) popSign(u, 0.6, -q * 6, 4.4, 2, 5.4, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   para_jump: { bg: ['#4f86c8', '#cfe3f5'], camf(u) { const s = ease(u); return { e: [14, 12 - s * 4, 22], c: [0, 10 - s * 4, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); flatG('#8fae62'); for (let i = 0; i < 4; i++) cloud(-12 + i * 9, 16 + (i % 2) * 2, -10, t);
       push(M(T(-20 + q * 40, 18, -6), RY(Math.PI / 2))); box(0, 0, 0, 2.2, 2.2, 12, '#6b7a5a'); box(0, 0, -0.5, 14, 0.3, 2.4, '#5d6b4e'); box(0, 1.6, -5.5, 0.3, 2.6, 1.8, '#5d6b4e'); pop();
       for (let i = 0; i < 5; i++) { const st = i * 0.12; if (q > st) chute(-14 + i * 6 + q * 2, 16 - (q - st) * 14, -4 + (i % 2) * 2, t + i); }
-      if (o.sign) popSign(u, 0.8, 3, 4.5, 8, 7.5, 1.4, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+      if (o.sign) popSign(u, 0.8, 5, 6.5, 6, 6, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   beret_badge: { bg: ['#2a1020', '#b7835a'], camf(u) { const s = ease(u); return { e: [0, 6.5, 24 - s * 5], c: [0, 6, 0] }; },
     fn(u, t, d, o) { flatG('#3c3a30'); push(M(T(0, 6, 0), RY(Math.sin(t * 0.8) * 0.35))); draw(G.quad, M(S(6.5, 6.5, 1)), '#ffffff', { tex: beretTex(), emis: 0.6, noShadow: 1 }); draw(G.quad, M(RY(Math.PI), S(6.5, 6.5, 1)), '#ffffff', { tex: beretTex(), emis: 0.6, noShadow: 1 }); pop();
       if (o.honour) popSign(u, o.honourAt || 0.8, 0, 2.4, 1.5, 8.5, 1.3, [o.honour], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
