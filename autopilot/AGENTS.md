@@ -43,7 +43,12 @@ Owner may still send numbers/"all" — treat as extra priority, never required.
    Then start building videos right away in this same run (as many as fit), continuing in Job B runs.
 5. Save ideas in state.json under today; record the highest Telegram message id seen (`last_update_id`) so later runs only read new replies.
 
-## Job B — worker (runs several times a day)
+## Job B — worker (runs every hour, 08:07–22:07 IST)
+Overlap guard: a build can take longer than an hour. At start, after `git pull`, read `memory/lock.json`.
+If it holds {"since": <ISO time>} younger than 100 minutes, another run is still building: only read Telegram,
+post videos that got "OK <n>", reply to messages, update last_update_id, push, and stop (do NOT build).
+Otherwise write {"since": now} to lock.json, commit + push (if the push is rejected, pull and re-check), build, and at the end
+write {} to lock.json, commit + push. Also the morning job takes the lock while it builds.
 Read new Telegram messages (`telegram_new_message` read action; it returns the recent updates; ignore ids ≤ last seen).
 Only messages from config.telegram.owner_chat_ids count (both confirmed by the owner). Send topic lists and video links to all owner chats; reply to commands in the chat they came from. Parse each new message:
 - Numbers like "2, 5, 9" or "2 5 9" → picked ideas for today (if today has no ideas, use the latest day that has).
