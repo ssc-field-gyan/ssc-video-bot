@@ -17,3 +17,4 @@
 | 10 | 2026-12-09 | "Font dono me bohot bara hai video me" (Jaswant + 1971) | Text sizes reduced: header 38px, HUD label 38px (64px box), captions 36px, 3D signs ×0.72 (SIGN_SCALE). Never go bigger than these; keep signs short (≤ 3 words per line). |
 | 11 | 2026-12-09 | (internal) HUD label upar ke naam-board se takra raha tha | A scene that shows its own name/label signs gets NO top HUD label (omit `hud` in story.json). |
 | 12 | 2026-12-09 | Screenshot: Kamlesh Kumari (mahila constable) aadmi jaisi dikhi; naam-board par label chadha | Women characters: `female: true` (long hair + bun), never a male figure; check gender of every named person in stills. |
+| 13 | 2026-12-09 | (internal) Registan ki kahani (Longewala) me medal scene ke peeche baraf ke pahad | Medal scenes take `ground: desert/plains/snow` matching the story's terrain. Background must match the place. |

@@ -53,6 +53,8 @@ const mvcMedal = (t) => {
   draw(G.quad, M(T(0, 0, -0.05), RY(Math.PI), S(6, 6, 1)), '#ffffff', { tex: mvcTex(1), emis: 0.6, noShadow: 1 });
   pop();
 };
+// medal backdrop matches the story: o.ground = 'desert' | 'plains' | 'snow' (default)
+const medalGround = (o) => { if (o.ground === 'desert') { box(0, -0.2, 0, 120, 0.4, 120, '#d6b27a'); } else if (o.ground === 'plains') { box(0, -0.2, 0, 120, 0.4, 120, '#7f9a5a'); } else { snowG(0, 0, 70, 60, '#e5edf5'); ridge(0); } };
 const SIGN_SCALE = 0.72; // owner 2026-12-09: text was too big
 const popSign = (u, t0, x, y, z, w, h, lines, bg = '#14141c', fg = '#ffd54f', o = { border: '#ffd54f' }) => {
   if (u < t0) return; const p = back((u - t0) / 0.45) * SIGN_SCALE; push(M(T(x, y, z), S(p, p, p))); sign(0, 0, 0, w, h, lines, bg, fg, o); pop();
@@ -102,7 +104,7 @@ const TPL = {
       if (u > 0.4) { helmetGrave(-3.2, -9); helmetGrave(3.2, -9.5); }
       for (let i = 0; i < 26; i++) { const p = ((t * 0.3 + i * 0.137) % 1); ball(-9 + ((i * 3.3) % 18), 8 - p * 8, -8 + (i % 7) * 2.2, 0.12, 0.12, 0.12, '#ffffff', { noShadow: 1, emis: 1, alpha: 0.8 }); } } },
   medal_mvc: { bg: ['#10142a', '#b7835a'], camf(u) { const s = ease(u); return { e: [0, 6.5, 26 - s * 6], c: [0, 6, 0] }; },
-    fn(u, t, d, o) { snowG(0, 0, 70, 60, '#e5edf5'); ridge(0); mvcMedal(t); if (o.honour) popSign(u, o.honourAt || 3.5, 0, 2.7, 1.5, 8.5, 1.3, [o.honour], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+    fn(u, t, d, o) { medalGround(o); mvcMedal(t); if (o.honour) popSign(u, o.honourAt || 3.5, 0, 2.7, 1.5, 8.5, 1.3, [o.honour], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   memorial: { bg: ['#2a2f5a', '#f2b48a'], camf(u) { const s = ease(u); const a = 0.4 - s * 0.6; return { e: [Math.sin(a) * 22, 4 + s * 3, Math.cos(a) * 22], c: [0, 3.5, 0] }; },
     fn(u, t, d, o) { snowG(0, 0, 80, 80, '#eef3f8'); sunT(10, 6, -44, '#ffd0a0'); ridge(3); memorialJ(0, -1, t, o.label); flagAt(-5.5, 9, -1.5, t, 3.6, 2.4); if (o.sign) popSign(u, 0.8, 0, 2.6, 4, 7.5, 1.3, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   cta_salute: { bg: ['#2b3660', '#f2b48a'], camf(u) { const s = ease(u); return { e: [-3 + s * 6, 6.5, 26], c: [0, 6.5, 0] }; },
@@ -357,7 +359,7 @@ Object.assign(TPL, {
       for (let i = 0; i < 4; i++) { const p = ((t * 2 + i * 0.25) % 1); tracer(-12 + i * 8, 2.5, -20, -6 + i * 4, 1, 2, p, 1.6); }
       if (o.name) popSign(u, 0.5, -q * 4, 4.4, 3, 4.8, 1.1, o.name, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   medal_pvc: { bg: ['#10142a', '#b7835a'], camf(u) { const s = ease(u); return { e: [0, 6.5, 26 - s * 6], c: [0, 6, 0] }; },
-    fn(u, t, d, o) { snowG(0, 0, 70, 60, '#e5edf5'); ridge(0); medal(t); if (o.honour) popSign(u, o.honourAt || 1.0, 0, 2.7, 1.5, 8.5, 1.3, [o.honour], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+    fn(u, t, d, o) { medalGround(o); medal(t); if (o.honour) popSign(u, o.honourAt || 1.0, 0, 2.7, 1.5, 8.5, 1.3, [o.honour], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
 });
 
 // ---------- glacier / high-altitude (Siachen, Operation Rajiv) ----------
