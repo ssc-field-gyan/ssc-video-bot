@@ -228,61 +228,71 @@
     "time": "08:07",
     "n": "5",
     "topic": "Rezang La 1962",
-    "file": "Rezang_La_1962_v2.mp4"
+    "file": "Rezang_La_1962_v2.mp4",
+    "ready": true
    },
    {
     "time": "09:07",
     "n": "8",
     "topic": "Para SF selection",
-    "file": "Para_SF_Selection.mp4"
+    "file": "Para_SF_Selection.mp4",
+    "ready": true
    },
    {
     "time": "11:07",
     "n": "4",
     "topic": "Saragarhi 1897",
-    "file": "Saragarhi_1897_v2.mp4"
+    "file": "Saragarhi_1897_v2.mp4",
+    "ready": true
    },
    {
     "time": "12:07",
     "n": "2",
     "topic": "1971 Vijay Diwas",
-    "file": "Vijay_Diwas_1971.mp4"
+    "file": "Vijay_Diwas_1971.mp4",
+    "ready": true
    },
    {
     "time": "13:07",
     "n": "6",
     "topic": "Siachen / Bana Singh",
-    "file": "Operation_Rajiv_Siachen.mp4"
+    "file": "Operation_Rajiv_Siachen.mp4",
+    "ready": true
    },
    {
     "time": "16:07",
     "n": "1",
     "topic": "Longewala 1971",
-    "file": "Longewala_1971_v2.mp4"
+    "file": "Longewala_1971_v2.mp4",
+    "ready": true
    },
    {
     "time": "17:07",
     "n": "9",
     "topic": "MARCOS",
-    "file": "MARCOS_v2.mp4"
+    "file": "MARCOS_v2.mp4",
+    "ready": true
    },
    {
     "time": "19:07",
     "n": "7",
     "topic": "Vikram Batra",
-    "file": "Vikram_Batra_v2.mp4"
+    "file": "Vikram_Batra_v2.mp4",
+    "ready": true
    },
    {
     "time": "20:07",
     "n": "11",
     "topic": "Jaswant Singh Rawat",
-    "file": "Jaswant_Singh_Rawat_v3.mp4"
+    "file": "Jaswant_Singh_Rawat_v3.mp4",
+    "ready": true
    },
    {
     "time": "21:07",
     "n": "10",
     "topic": "Operation Polo 1948",
-    "file": "Operation_Polo_1948.mp4"
+    "file": "Operation_Polo_1948.mp4",
+    "ready": true
    }
   ],
   "hold": [
@@ -292,6 +302,7 @@
     "post_on": "2026-12-13 12:07 (anniversary)",
     "file": "Parliament_Attack_2001_v2.mp4"
    }
-  ]
+  ],
+  "note": "All files rendered + hosted on post-media (full file for posting, *_tg.mp4 preview). Awaiting owner 'OK all'."
  }
 }
