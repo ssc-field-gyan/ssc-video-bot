@@ -57,7 +57,14 @@
         "name": "rwasscexams",
         "ig_user_id": "17841468705843588"
       }
-    ]
+    ],
+    "collab": {
+      "post_from_ig_user_id": "17841438693905011",
+      "collaborators": [
+        "gyan.field"
+      ],
+      "note": "owner approved 2026-12-10: gyan.field cannot be linked to a FB page, so every REEL/photo on gyanfieldofficial invites gyan.field as collaborator (owner accepts invite in the app). Not for stories."
+    }
   },
   "facebook": {
     "zapier_app": "FacebookV2CLIAPI",

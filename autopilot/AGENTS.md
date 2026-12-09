@@ -113,7 +113,7 @@ Update state.json and push after every video (so a crash never loses work).
 ### Posting (only after "OK <n>")
 - YouTube ×5 (config.youtube): `youtube_upload_video` with connection_id, video = public URL, title, description, tags,
   privacy_status public, made_for_kids false, category 22 or 27. Record each video id.
-- Instagram ×3: `instagram_for_business_make_api_mutating_request` POST `{graph}/{ig_user_id}/media`
+- Instagram ×3: (on gyanfieldofficial add querystring collaborators='["gyan.field"]' — see config.instagram.collab; tell owner to accept the invite) `instagram_for_business_make_api_mutating_request` POST `{graph}/{ig_user_id}/media`
   querystring {media_type: REELS, video_url, caption, share_to_feed: "true"}, fail_on_errors false → creation id
   (ask output_hint for the raw body as text — ids are big and lose precision as numbers). Poll GET `{graph}/{creation_id}?fields=status_code`
   until FINISHED (every ~20 s, ≤ 5 min), then POST `{graph}/{ig_user_id}/media_publish` querystring {creation_id}.
