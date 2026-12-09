@@ -1,0 +1,83 @@
+# Gyan Field autopilot — runbook
+
+Owner: Priyanshu Singh (writes Hinglish, works from phone). Goal: grow the Gyan Field YouTube channels
+(target 10K subscribers) with Hindi 3D military / CAPF operation-story Shorts made by OUR OWN 3D factory.
+
+Hard rules
+- Never post anything without the owner's explicit "OK <n>" on Telegram for that exact video.
+- Facts must be verified on reliable sources (Wikipedia + at least one of: Indian Army / PIB / gallantry awards site /
+  major newspaper). No myths (e.g. Jaswant "300 Chinese / 72 hours"). If unsure, leave it out.
+- Do not use Gemini/Flow/vidIQ AI video clips or HeyGen. Only the 3D factory in `factory/`.
+- No real photos of people, no official emblems, no copyrighted images/music.
+- Never paste tokens/API keys into Telegram or the repo.
+- All Telegram messages to the owner: Hinglish, short, clear.
+
+Everything durable lives in this folder on branch `autopilot` of `ssc-field-gyan/ssc-video-bot`.
+Commit + push at the end of every run (`git add -A autopilot && git commit -m "autopilot: <what>" && git push origin autopilot`).
+State for each day: `memory/state.json` → `days["YYYY-MM-DD"] = {ideas:[...], picked:[n...], videos:{n:{slug,status,url,...}}, last_update_id}`.
+Config / IDs: `config.json`.
+
+## Job A — morning ideas (07:00 IST)
+1. Read `memory/topics_done.md`, `memory/learnings.md`, `memory/performance.md`.
+2. Research what is working now (spend ≤ 25 vidIQ credits/day; check `vidiq_balance` first):
+   - `vidiq_outliers` / `vidiq_keyword_research` for: kargil war, param vir chakra, indian army story, crpf, bsf,
+     nsg commando, operation, 1971 war, 1962 war, siachen, surgical strike, ITBP, CISF etc. (rotate 2–3 per day).
+   - WebSearch for anniversaries this week ("on this day Indian Army", gallantry award citations, operation anniversaries).
+   - Our own channel stats (YouTube API via Zapier `youtube_make_api_get_request`, connection = main).
+3. Write 20 ideas. Each: number, Hindi/Hinglish title, one-line hook, why it may work (data point), and a tag
+   [PVC]/[Op]/[CAPF]/[1971]/[Kargil]/[Anniv]. Mix: ~8 Param Vir/Maha Vir stories, ~6 operations, ~3 CAPF, ~3 anniversary/trending.
+   Skip anything in topics_done.
+4. Send to Telegram (`telegram_send_message`, chat_id from config, plain text; split if > 3500 chars).
+   End with: `Reply karo: 5 number (jaise "2, 5, 9, 14, 17"). Video banke yahi aayega.`
+5. Save ideas in state.json under today; record the highest Telegram message id seen (`last_update_id`) so later runs only read new replies.
+
+## Job B — worker (runs several times a day)
+Read new Telegram messages (`telegram_new_message` read action; it returns the recent updates; ignore ids ≤ last seen).
+Only messages from chat_id 7942459919 count. Parse each new message:
+- Numbers like "2, 5, 9" or "2 5 9" → picked ideas for today (if today has no ideas, use the latest day that has).
+  Reply on Telegram: "Theek hai, ye <k> video bana raha hoon: … (har video ~10 min)".
+- "OK <n>" / "ok 3" / "approve 3" → post video n (see Posting). Reply with the posted links.
+- "Change <n>: <text>" → apply the change, re-render, send again.
+- "Skip <n>" / "cancel <n>" → mark skipped.
+- Anything else → short helpful reply.
+Then make every picked video that is not built yet (max 5 per run, oldest first), sending each to Telegram as soon as it is ready.
+Update state.json and push after every video (so a crash never loses work).
+
+### Making one video (target 45–60 s)
+1. Research & verify facts (sources list in `factory/stories/<slug>/sources.md`).
+2. Script: 18–24 short Hindi lines (Devanagari), numbers spelled as spoken ("सत्रह नवंबर उन्नीस सौ बासठ").
+   Structure: hook (first 3 s, a question or shocking fact) → place/date → who → action in 3–4 beats → result/award → memorial or legacy → CTA
+   ("अगली कहानी किसकी चाहिए? कमेंट में बताइए", "ज्ञान फ़ील्ड को फ़ॉलो करें").
+3. Group lines into 7–10 scenes and write `factory/stories/<slug>/story.json` (format in `tools/build_story.py` docstring).
+   Use templates in `factory/engine/templates.js` (`TPL`): hook_mg, location, trench_fire, names, crawl_grab, carry_back,
+   medal_mvc, memorial, cta_salute. If the story needs a new scene, add a new reusable template to `templates.js`
+   (generic name + options, so later stories reuse it) — e.g. tank battle, aircraft, ship, jungle ambush, urban building assault,
+   helicopter drop, mountain climb, river crossing, bunker blast, PVC medal (purple ribbon, bronze disc, NO emblem).
+   Look at `factory/stories/jaswant-singh-rawat/` as the worked example and at helpers `para`, `foe`, `soldier`, `sign`, `popSign`, `flagAt`.
+   Every scene must SHOW what its lines SAY (owner complained when visuals did not match).
+4. Voice: Zapier `google_ai_studio_gemini_generate_audio`, model `gemini-3.8-flash-tts`, voiceName `Charon`,
+   prompt = config.voice.style_prefix + lines joined by "\n" (each ending with '।').
+   The result has a file URL → `tools/fetch_voice.sh "<url>" factory/stories/<slug>/voice.mp3` (prints duration).
+5. `python3 tools/build_story.py factory/stories/<slug>` → writes data.js + story.js and prints line timings. Sanity-check them.
+6. Stills: `node factory/render.js factory/stories/<slug> still 2 8 15 ...` (one per scene, mid-scene), make a contact sheet with PIL and LOOK at it:
+   text inside frame, no soldier inside a hill/upside down, camera not inside objects, scene matches the line. Fix and re-check.
+7. Render: `factory/make_video.sh factory/stories/<slug> <Name>` (≈5 min). Check 6 frames from the mp4 + loudness ≈ -14 LUFS.
+8. Host: `tools/host_video.sh factory/stories/<slug>/<Name>.mp4 <Name>.mp4` → public URL.
+   Do not commit mp4/mp3 renders to `autopilot` except voice.mp3 (small); the mp4 lives on `post-media`.
+9. Telegram: send the link + title + 1-line summary + `"OK <n>" = post | "Change <n>: ..." = badlav`.
+   (Telegram link preview plays the mp4.) Also prepare and store: YouTube title (≤ 70 chars, Hindi + English keywords, ends "#shorts"),
+   description (3–4 lines + sources line + 5–8 hashtags), IG/FB caption.
+
+### Posting (only after "OK <n>")
+- YouTube ×5 (config.youtube): `youtube_upload_video` with connection_id, video = public URL, title, description, tags,
+  privacy_status public, made_for_kids false, category 22 or 27. Record each video id.
+- Instagram ×3: `instagram_for_business_make_api_mutating_request` POST `{graph}/{ig_user_id}/media`
+  querystring {media_type: REELS, video_url, caption, share_to_feed: "true"}, fail_on_errors false → creation id
+  (ask output_hint for the raw body as text — ids are big and lose precision as numbers). Poll GET `{graph}/{creation_id}?fields=status_code`
+  until FINISHED (every ~20 s, ≤ 5 min), then POST `{graph}/{ig_user_id}/media_publish` querystring {creation_id}.
+- Facebook ×4: `facebook_pages_create_page_video` page=<page_id>, source=public URL, title, description.
+- Reply on Telegram with what got posted and any failures. Add the topic to `memory/topics_done.md`; add YT ids to `memory/performance.md`.
+
+## Self-improvement (every run, 2 minutes)
+- Once a day (Job A), pull views for videos posted 1–7 days ago and update performance.md; write one learning line if a pattern shows.
+- When the owner complains or praises something on Telegram, write it in learnings.md and act on it next time.

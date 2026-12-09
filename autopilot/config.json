@@ -1,0 +1,28 @@
+{
+  "telegram": {"chat_id": "7942459919", "bot": "@gyanfield_priyanshu_bot", "connection_id": "02b120eb-5bcb-821c-a955-a6c33f17cf81"},
+  "timezone": "Asia/Kolkata",
+  "videos_per_day": 5,
+  "voice": {"zapier_app": "GoogleMakerSuiteCLIAPI", "action": "generate_audio", "model": "gemini-3.8-flash-tts", "voiceName": "Charon",
+            "style_prefix": "Read in Hindi like a gripping documentary narrator: serious, emotional, clear, medium-fast pace, short pause after every line.\n\n"},
+  "youtube": [
+    {"name": "Gyan Field (main)", "connection_id": "02ab3b40-4dcb-8e7f-b350-fb577f0e2a75"},
+    {"name": "Gyan Field 2.0", "connection_id": "020e001e-9412-8069-83e3-ba216257e86f"},
+    {"name": "Gyan Field 5.0", "connection_id": "025dcd26-09bd-8c7f-885e-949ddbe63cc5"},
+    {"name": "Gyan Field 19.0", "connection_id": "02fe302b-ec2e-832c-821a-babde5ddbe3f"},
+    {"name": "Gyan Field 20.0", "connection_id": "0208abae-c6c1-85ef-902b-0b11ff74fc62"}
+  ],
+  "instagram": {"zapier_app": "InstagramBusinessCLIAPI", "connection_id": "02ec2c0c-65bd-82d9-bbbe-5c06b28348bd", "graph": "https://graph.facebook.com/v21.0",
+    "accounts": [
+      {"name": "gyanfieldofficial", "ig_user_id": "17841438693905011"},
+      {"name": "gyan.field_2.0", "ig_user_id": "17841459373750665"},
+      {"name": "rwasscexams", "ig_user_id": "17841468705843588"}
+    ]},
+  "facebook": {"zapier_app": "FacebookV2CLIAPI", "connection_id": "0252982a-36f7-8ad3-b453-aad1527da861",
+    "pages": [
+      {"name": "Gyan Field Official", "page_id": "1533055376554455"},
+      {"name": "Gyan Field", "page_id": "1493295573863847"},
+      {"name": "Gyan Field facts", "page_id": "1393751717164816"},
+      {"name": "filed4hu", "page_id": "1473150802558434"}
+    ]},
+  "media_base_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/"
+}
