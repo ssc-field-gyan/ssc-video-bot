@@ -45,7 +45,7 @@ Owner may still send numbers/"all" — treat as extra priority, never required.
 
 ## Job B — worker (runs several times a day)
 Read new Telegram messages (`telegram_new_message` read action; it returns the recent updates; ignore ids ≤ last seen).
-Only messages from chat_id 7942459919 count. Parse each new message:
+Only messages from config.telegram.owner_chat_ids count (both confirmed by the owner). Send topic lists and video links to all owner chats; reply to commands in the chat they came from. Parse each new message:
 - Numbers like "2, 5, 9" or "2 5 9" → picked ideas for today (if today has no ideas, use the latest day that has).
   Reply on Telegram: "Theek hai, ye <k> video bana raha hoon: … (har video ~10 min)".
 - "OK <n>" / "ok 3" / "approve 3" → post video n (see Posting). Reply with the posted links.
