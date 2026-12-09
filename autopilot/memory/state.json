@@ -239,13 +239,6 @@
     "ready": true
    },
    {
-    "time": "11:07",
-    "n": "4",
-    "topic": "Saragarhi 1897",
-    "file": "Saragarhi_1897_v2.mp4",
-    "ready": true
-   },
-   {
     "time": "12:07",
     "n": "2",
     "topic": "1971 Vijay Diwas",
@@ -303,6 +296,29 @@
     "file": "Parliament_Attack_2001_v2.mp4"
    }
   ],
-  "note": "All files rendered + hosted on post-media (full file for posting, *_tg.mp4 preview). Awaiting owner 'OK all'."
- }
+  "note": "All files rendered + hosted on post-media (full file for posting, *_tg.mp4 preview). Awaiting owner 'OK all'. Saragarhi (4) already posted on IG+FB at 00:10 as owner's test; YouTube pending."
+ },
+ "posts": [
+  {
+   "date": "2026-12-10T00:10+05:30",
+   "what": "Saragarhi_1897_v2 (owner Telegram test msg 62)",
+   "instagram_reels": [
+    "https://www.instagram.com/reel/DgvOsZbsz8H/",
+    "https://www.instagram.com/reel/DgvOtahtG_k/",
+    "https://www.instagram.com/reel/DgvOvt5txDx/"
+   ],
+   "instagram_stories": [
+    "18082476275449694",
+    "17917633683484727",
+    "17954746812356823"
+   ],
+   "facebook_videos": {
+    "1533055376554455": "3005797223131660",
+    "1493295573863847": "1623649333145670",
+    "1393751717164816": "2155477851742080",
+    "1454275014443464": "3635167709971583"
+   },
+   "youtube": "THROTTLED - retry pending on 5 channels"
+  }
+ ]
 }

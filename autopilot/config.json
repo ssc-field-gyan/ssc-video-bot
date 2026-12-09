@@ -42,7 +42,7 @@
   ],
   "instagram": {
     "zapier_app": "InstagramBusinessCLIAPI",
-    "connection_id": "02ec2c0c-65bd-82d9-bbbe-5c06b28348bd",
+    "connection_id": "024dea4b-0ac2-8f50-9999-eb1657477b07",
     "graph": "https://graph.facebook.com/v21.0",
     "accounts": [
       {
@@ -61,7 +61,7 @@
   },
   "facebook": {
     "zapier_app": "FacebookV2CLIAPI",
-    "connection_id": "0252982a-36f7-8ad3-b453-aad1527da861",
+    "connection_id": "020b4378-4299-8165-a86f-d8f1d8c20e69",
     "pages": [
       {
         "name": "Gyan Field Official",
@@ -76,10 +76,14 @@
         "page_id": "1393751717164816"
       },
       {
-        "name": "filed4hu",
-        "page_id": "1473150802558434"
+        "name": "Gyan Fieldcff",
+        "page_id": "1454275014443464"
       }
     ]
   },
-  "media_base_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/"
+  "media_base_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/",
+  "notes": [
+    "2026-12-10: Meta sessions were invalidated on 2026-12-09; owner reconnected (IG #5, FB #7). If 'session has been invalidated' appears again, ask owner to reconnect via the Zapier connect-auth links.",
+    "YouTube upload_video can return 'This action has been throttled without retry.' — do uploads one at a time with gaps, retry later; YT read calls still work."
+  ]
 }
