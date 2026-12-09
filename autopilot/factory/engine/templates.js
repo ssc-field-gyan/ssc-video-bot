@@ -231,7 +231,7 @@ Object.assign(TPL, {
   car_gate: { bg: ['#7aa3d0', '#f0d9b0'], camf(u) { const s = ease(u); return { e: [9 - s * 3, 4, 12], c: [0, 1.2, -2] }; },
     fn(u, t, d, o) { const q = clamp(u / d); lawnG(); box(0, 0.02, 0, 7, 0.04, 60, '#4a4a4f'); gate(0, -6); roundHall(0, -26, 9, 4, t);
       car(0, 12 - ease(q) * 16, Math.PI, '#f2f2ee'); for (const k of [-1, 1]) person({ x: k * 5, z: -5, s: 1, t: t + k, pose: 'idle', khaki: true });
-      if (o.label && q > 0.45) popSign(u, d * 0.45, 0, 4.4, -2, 3.8, 1.0, [o.label], '#b71c1c', '#ffffff', {}); } },
+      if (o.label && q > 0.45) popSign(u, d * 0.45, 0, 3.0, 2, 3.8, 1.0, [o.label], '#b71c1c', '#ffffff', {}); } },
   alarm: { bg: ['#7aa3d0', '#f0d9b0'], camf(u) { const s = ease(u); return { e: [6 - s * 2, 3.6, 12 - s * 2], c: [0, 2, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); lawnG(); gate(0, -4); roundHall(0, -24, 9, 4, t);
       person({ x: 0, z: 0, s: 1.15, t, pose: q > 0.25 ? 'wave' : 'idle', khaki: true }); if (o.female) { const hy = 1.15 * 2.28; for (const k of [-1, 1]) ball(k * 0.33, hy - 0.25, -0.05, 0.22, 0.75, 0.3, '#1d1411'); ball(0, hy + 0.05, -0.38, 0.45, 0.45, 0.4, '#1d1411'); } for (let i = 0; i < 3; i++) sirenLight(-3 + i * 3, 3.6, -4, t + i);

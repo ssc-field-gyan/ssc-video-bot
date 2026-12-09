@@ -28,7 +28,7 @@
     },
     {
      "n": 7,
-     "title": "Yogendra Singh Yadav: 19 saal ka Param Vir"
+     "title": "Captain Vikram Batra: Yeh Dil Maange More (Yogendra ki jagah)"
     },
     {
      "n": 8,
@@ -41,6 +41,10 @@
     {
      "n": 10,
      "title": "Operation Polo 1948: 108 ghante me Hyderabad"
+    },
+    {
+     "n": 11,
+     "title": "Jaswant Singh Rawat (re-render, chhota font)"
     }
    ],
    "ideas_msg_id": 7,
@@ -79,37 +83,137 @@
     },
     "3": {
      "slug": "parliament-attack-2001",
-     "status": "rendering"
+     "status": "rendering",
+     "yt_title": "Army: 13 दिसंबर 2001 संसद हमला | कमलेश कुमारी की बहादुरी #shorts",
+     "description": "13 दिसंबर 2001 को संसद पर आतंकी हमला हुआ। CRPF की कांस्टेबल कमलेश कुमारी ने सबसे पहले अलार्म बजाया और मरणोपरांत अशोक चक्र पाया।\nSources: Wikipedia (2001 Indian Parliament attack, Kamlesh Kumari Yadav), The Tribune\n#ParliamentAttack #13December #CRPF #AshokChakra #IndianArmy #Shorts #GyanField",
+     "tags": [
+      "parliament attack 2001",
+      "kamlesh kumari",
+      "army",
+      "crpf",
+      "ashok chakra"
+     ]
     },
     "4": {
      "slug": "saragarhi-1897",
-     "status": "rendering"
+     "status": "rendering",
+     "yt_title": "Battle of Saragarhi: 21 सिख vs हज़ारों | सच्ची कहानी #shorts",
+     "description": "12 सितंबर 1897: 36वीं सिख के 21 जवान हवलदार ईशर सिंह की अगुवाई में आख़िरी साँस तक लड़े। सभी को इंडियन ऑर्डर ऑफ़ मेरिट।\nSources: Wikipedia (Battle of Saragarhi), The Tribune, Business Standard\n#Saragarhi #Battles #SikhRegiment #IndianArmy #MilitaryHistory #Shorts #GyanField",
+     "tags": [
+      "battle of saragarhi",
+      "battles",
+      "sikh regiment",
+      "military history",
+      "indian army"
+     ]
     },
     "1": {
      "slug": "longewala-1971",
-     "status": "rendering"
+     "status": "rendering",
+     "yt_title": "Battle of Longewala 1971: 120 जवान vs टैंक | Border की असली कहानी #shorts",
+     "description": "4-5 दिसंबर 1971: 23 पंजाब के करीब 120 जवान, मेजर कुलदीप सिंह चांदपुरी, और सुबह वायुसेना के हंटर विमान।\nSources: Wikipedia (Battle of Longewala), The Tribune\n#Longewala #1971War #Battles #IndianArmy #Border #Shorts #GyanField",
+     "tags": [
+      "battle of longewala",
+      "1971 war",
+      "battles",
+      "indian army",
+      "border movie"
+     ]
     },
     "5": {
      "slug": "rezang-la-1962",
-     "status": "rendering"
+     "status": "rendering",
+     "yt_title": "Battle of Rezang La 1962: 120 जवानों का आख़िरी मोर्चा #shorts",
+     "description": "18 नवंबर 1962: 13 कुमाऊँ की सी कंपनी, मेजर शैतान सिंह (परमवीर चक्र), 120 में से 114 शहीद।\nSources: Wikipedia (Battle of Rezang La, Shaitan Singh)\n#RezangLa #ShaitanSingh #13Kumaon #IndianArmy #Battles #Shorts #GyanField",
+     "tags": [
+      "rezang la",
+      "shaitan singh",
+      "battles",
+      "indian army",
+      "1962 war"
+     ]
     },
     "6": {
      "slug": "operation-rajiv-siachen",
-     "status": "rendering"
+     "status": "rendering",
+     "yt_title": "Military: सियाचिन की सबसे ऊँची जंग | बाना सिंह, ऑपरेशन राजीव #shorts",
+     "description": "1987: 21,000 फ़ीट से ऊँची क़ायद पोस्ट पर नायब सूबेदार बाना सिंह की टीम का हमला। चौकी का नाम बना बाना टॉप।\nSources: Wikipedia (Operation Rajiv, Bana Singh)\n#Siachen #BanaSingh #OperationRajiv #ParamVirChakra #Military #Shorts #GyanField",
+     "tags": [
+      "siachen",
+      "bana singh",
+      "operation rajiv",
+      "military",
+      "param vir chakra"
+     ]
     },
     "8": {
      "slug": "para-sf-selection",
-     "status": "rendering"
+     "status": "rendering",
+     "yt_title": "Special Forces: Para SF की 90 दिन की selection #shorts",
+     "description": "पैरा स्पेशल फ़ोर्सेज़: सिर्फ़ वॉलंटियर, रैंक हटाकर प्रोबेशन, आगरा में पैराशूट ट्रेनिंग, मरून बेरेट और बलिदान बैज।\nSources: Wikipedia (Para (Special Forces))\n#ParaSF #SpecialForces #ArmyTraining #IndianArmy #Commando #Shorts #GyanField",
+     "tags": [
+      "para sf",
+      "special forces",
+      "army training",
+      "indian army training",
+      "commando"
+     ]
     },
     "9": {
      "slug": "marcos",
+     "status": "rendering",
+     "yt_title": "Special Forces: MARCOS, पानी के अंदर के कमांडो #shorts",
+     "description": "भारतीय नौसेना के मरीन कमांडो: 1987 में बने, ऑपरेशन कैक्टस 1988, मुंबई 26/11।\nSources: Wikipedia (MARCOS)\n#MARCOS #IndianNavy #SpecialForces #Commando #Military #Shorts #GyanField",
+     "tags": [
+      "marcos",
+      "special forces",
+      "commando",
+      "indian navy",
+      "military"
+     ]
+    },
+    "10": {
+     "slug": "operation-polo-1948",
+     "yt_title": "Military History: ऑपरेशन पोलो 1948, हैदराबाद भारत में कैसे आया #shorts",
+     "description": "13 से 17 सितंबर 1948: करीब 108 घंटे में हैदराबाद रियासत भारत का हिस्सा बनी।\nSources: Wikipedia (Annexation of Hyderabad)\n#OperationPolo #Hyderabad #MilitaryHistory #IndianArmy #SardarPatel #Shorts #GyanField",
+     "tags": [
+      "operation polo",
+      "military history",
+      "hyderabad 1948",
+      "indian army",
+      "history of war"
+     ],
+     "status": "rendering"
+    },
+    "7": {
+     "slug": "vikram-batra",
+     "yt_title": "Soldier: कैप्टन विक्रम बत्रा, ये दिल माँगे मोर | Kargil #shorts",
+     "description": "कारगिल 1999: पॉइंट 5140 की जीत, पॉइंट 4875 पर बलिदान, बत्रा टॉप, परमवीर चक्र।\nSources: Wikipedia (Vikram Batra)\n#VikramBatra #Kargil #Shershaah #ParamVirChakra #Soldier #Shorts #GyanField",
+     "tags": [
+      "vikram batra",
+      "kargil war",
+      "soldier",
+      "param vir chakra",
+      "shershaah"
+     ],
+     "status": "rendering"
+    },
+    "11": {
+     "slug": "jaswant-singh-rawat",
+     "yt_title": "Soldier: जसवंत सिंह रावत और मशीनगन | नूरानांग 1962 #shorts",
+     "description": "17 नवंबर 1962, नूरानांग: 4 गढ़वाल राइफल्स के तीन जवान और छीनी गई मशीनगन। महावीर चक्र (मरणोपरांत)।\nSources: Wikipedia (Jaswant Singh Rawat, Battle of Nuranang)\n#JaswantSinghRawat #1962War #Soldier #IndianArmy #Shorts #GyanField",
+     "tags": [
+      "jaswant singh rawat",
+      "soldier",
+      "1962 war",
+      "indian army",
+      "nuranang"
+     ],
      "status": "rendering"
     }
    },
    "last_update_id": 12,
-   "skipped": [
-    7
-   ],
+   "skipped": [],
    "note": "Owner said: decide topics yourself, 10 videos/day. Today 9 (7 skipped: Yogendra just covered). Build order = picked order."
   }
  },
