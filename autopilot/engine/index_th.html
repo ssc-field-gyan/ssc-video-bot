@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf-8>
+<style>@font-face{font-family:Pop;font-weight:700;src:url(/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf)}@font-face{font-family:Pop;font-weight:500;src:url(/usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf)}</style><body>
+<script src=engine.js></script><script src=scenes.js></script><script src=mountains.js></script><script src=data_th.js></script><script src=story_th.js></script>
+<script>async function init(){await document.fonts.load('700 40px Pop','अa');await document.fonts.load('500 40px Pop','अa');initGeo();initMtn();initSM();G.fr=mesh(frustum(9,.5,.3));return gl.getParameter(gl.RENDERER)}
+function shot(t,q){frame(t);return out.toDataURL('image/jpeg',q||.93).slice(23)}</script>
