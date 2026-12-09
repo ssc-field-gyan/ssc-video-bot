@@ -423,7 +423,7 @@ Object.assign(TPL, {
   sea_lineup: { bg: ['#4f86c8', '#cfe3f5'], camf(u) { const s = ease(u); return { e: [-6 + s * 12, 4.5, 15], c: [0, 2, -2] }; },
     fn(u, t, d, o) { sea('#2c6aa3'); box(0, 0.3, 0, 30, 0.6, 6, '#8a8f96'); bigShip(0, -18, Math.PI / 2, '#7d858f');
       for (let i = 0; i < 7; i++) para({ x: -8 + i * 2.7, y: 0.6, z: 0.5, ry: 0, s: 1, t: t + i, pose: 'idle', kit: 'olive', seed: 80 + i * 1.3 });
-      if (o.sign) popSign(u, 0.6, 0, 5.4, 1, 7, 1.4, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+      if (o.sign) popSign(u, 0.6, 0, 4.6, 3, 5.2, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   underwater: { bg: ['#06304f', '#0d6a8a'], camf(u) { const s = ease(u); return { e: [8 - s * 10, 2, 10], c: [-s * 4, 1, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); box(0, -2, 0, 120, 0.4, 120, '#c8b98a'); for (let i = 0; i < 10; i++) cone(-20 + i * 4.5, -1.5, -8 - (i % 3) * 2, 0.4, 2 + (i % 3), '#2f8a5a');
       for (let i = 0; i < 4; i++) diver(6 - i * 3 - q * 8, 1 + (i % 2) * 0.8, -1 + (i % 2) * 1.5, t + i, -Math.PI / 2);
