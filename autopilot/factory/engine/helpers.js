@@ -47,8 +47,10 @@ const starsT=t=>{for(let i=0;i<40;i++)ball(-30+((i*37)%60),16+(i*13)%22,-45,.25,
 const moonT=(x,y,z)=>ball(x,y,z,8,8,8,'#f4f1d8',{noShadow:1,emis:1});
 const sunT=(x,y,z,c='#ffd27a')=>ball(x,y,z,9,9,9,c,{noShadow:1,emis:1});
 const ridge=(seed=0)=>{mtn(-22,-40,26,12,1+seed,.3);mtn(22,-44,30,13,2+seed,1.1);mtn(0,-52,34,16,3+seed,.6)};
-const tracer=(x1,y1,z1,x2,y2,z2,p,len=1.8)=>{const x=x1+(x2-x1)*p,y=y1+(y2-y1)*p;const ang=Math.atan2(y2-y1,x2-x1);draw(G.box,M(T(x,y,z1+(z2-z1)*p),RZ(ang),S(len,.09,.09)),'#ffb347',{emis:1,noShadow:1})};
-const flash=(x,y,z,t,s=1)=>{const f=.5+.5*Math.sin(t*38+x);if(f>.35)ball(x,y,z,.55*s*f+.2,.55*s*f+.2,.55*s*f+.2,'#ffe28a',{emis:1,noShadow:1})};
+const tracer=(x1,y1,z1,x2,y2,z2,p,len=1.8)=>{const dx=x2-x1,dy=y2-y1,dz=z2-z1,L=Math.hypot(dx,dy,dz)||1;const l=Math.min(len*.55,L*.25);const x=x1+dx*p,y=y1+dy*p,z=z1+dz*p;
+ const yaw=Math.atan2(dx,dz),pit=-Math.atan2(dy,Math.hypot(dx,dz));draw(G.box,M(T(x,y,z),RY(yaw),RX(pit),S(.06,.06,l)),'#ffcf6a',{emis:1,noShadow:1});
+ draw(G.ball,M(T(x+dx/L*l*.5,y+dy/L*l*.5,z+dz/L*l*.5),S(.11,.11,.11)),'#fff3c0',{emis:1,noShadow:1})};
+const flash=(x,y,z,t,s=1)=>{const f=.5+.5*Math.sin(t*38+x*7);if(f>.55){const r=(.18+.22*f)*s;ball(x,y,z,r,r,r,'#fff1b0',{emis:1,noShadow:1});for(const k of[0,1.05,2.1])draw(G.box,M(T(x,y,z),RY(k),S(r*2.6,.05*s,.05*s)),'#ffd27a',{emis:1,noShadow:1})}};
 const bunker=(x,y,z,w=5,h=2.6,d=3.2,ry=0)=>{push(M(T(x,y,z),RY(ry)));box(0,h/2,0,w,h,d,'#868b94');box(0,h+.12,0,w+.2,.28,d+.2,'#f3f7fb');box(0,h*.62,d/2+.03,w*.62,.34,.08,'#0a0a10');pop()};
 // stepped Tiger Hill peak, flat summit at y=28
 const tiger=(t,flare)=>{const k=G.fr;
