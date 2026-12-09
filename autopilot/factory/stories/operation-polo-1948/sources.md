@@ -1,0 +1,1 @@
+- https://en.wikipedia.org/wiki/Annexation_of_Hyderabad (Operation Polo; entered 4 a.m. 13 Sep 1948; Nizam Mir Osman Ali Khan announced ceasefire 5 p.m. 17 Sep; Hyderabad army surrendered 18 Sep; Razakars under Qasim Razvi; Sardar Patel's hard line; ~108 hours from start to ceasefire)

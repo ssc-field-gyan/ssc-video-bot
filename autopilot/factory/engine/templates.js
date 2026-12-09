@@ -196,9 +196,9 @@ Object.assign(TPL, {
       if (o.count) popSign(u, 0.6, 0, 5, -2, 6.5, 1.5, [o.count], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   // new nation: flag rises with sunrise
   new_flag: { bg: ['#ffb070', '#ffe3b5'], camf(u) { const s = ease(u); return { e: [0, 4 + s * 2, 16 - s * 3], c: [0, 4.5, 0] }; },
-    fn(u, t, d, o) { const q = clamp(u / d); flatG('#79a24f'); sunT(0, 4 + q * 4, -50, '#ffcf80'); const rise = ease(q / 0.6); flagTexAt(-1.8, 3 + rise * 4, 0, t, bdFlagTex());
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#79a24f'); sunT(0, 4 + q * 4, -50, '#ffcf80'); const rise = ease(q / 0.6); if (o.india) flagAt(-1.8, 3 + rise * 4, 0, t, 3.6, 2.4); else flagTexAt(-1.8, 3 + rise * 4, 0, t, bdFlagTex());
       for (let i = 0; i < 7; i++) person({ x: -6 + i * 2, z: 3, s: 1, t: t + i, pose: q > 0.5 ? 'cheer' : 'idle', shirt: ['#2e7dd1', '#c62828', '#2e7d32', '#f9a825'][i % 4] });
-      if (o.label) popSign(u, 1.2, 0, 10.5, -1, 6.5, 1.6, [o.label], '#006a4e', '#ffffff', {}); } },
+      if (o.label) popSign(u, 1.2, 0, 1.6, 1, 6, 1.3, [o.label], o.india ? '#b71c1c' : '#006a4e', '#ffffff', {}); } },
 });
 
 // ---------- city / security props (Parliament 2001 and other urban stories) ----------
@@ -435,4 +435,12 @@ Object.assign(TPL, {
     fn(u, t, d, o) { const q = clamp(u / d); flatG('#2a2a30'); starsT(t); hotel(0, -8, t, 1); box(0, 0.02, 4, 60, 0.04, 6, '#3a3a40');
       for (let i = 0; i < 6; i++) para({ x: -7 + i * 2.6 + q * 2, z: 4 - q * 5, ry: Math.PI, s: 1, t: t + i, pose: 'walk', kit: 'olive', seed: 100 + i });
       for (let i = 0; i < 3; i++) sirenLight(-10 + i * 3, 1.2, 8, t + i); if (o.sign) popSign(u, 0.6, 0, 3.6, 6, 7, 1.4, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+});
+
+Object.assign(TPL, {
+  militia: { bg: ['#3a2a30', '#c98a5a'], camf(u) { const s = ease(u); return { e: [12 - s * 6, 6, 18 - s * 3], c: [0, 1.5, -3] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#8f8a5a'); for (let i = 0; i < 5; i++) hut(-10 + i * 5, -8 - (i % 2) * 3, '#d9b98a', i * 0.4);
+      for (let i = 0; i < 3; i++) if (q > 0.2 + i * 0.2) fire(-10 + i * 10, 2.4, -8, t + i, 1.2);
+      for (let i = 0; i < 10; i++) foe({ x: -9 + i * 2, z: -2 + (i % 3), ry: Math.PI * 0.1 * (i % 3), s: 0.95, t: t + i, pose: i % 2 ? 'hold' : 'run', seed: 120 + i });
+      if (o.sign) popSign(u, 0.6, 4, 4.6, 3, 6.5, 1.4, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
 });

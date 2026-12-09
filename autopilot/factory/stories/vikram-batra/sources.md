@@ -1,0 +1,1 @@
+- https://en.wikipedia.org/wiki/Vikram_Batra (13 JAK Rif; code name Sher Shah; Point 5140 assault 20 June 1999, 0435 signal "Yeh dil mange more"; killed 7 July 1999 at Point 4875 while dragging a wounded soldier to safety; age 24; posthumous PVC; Point 4875 renamed Batra Top)
