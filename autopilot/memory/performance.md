@@ -4,3 +4,4 @@
 | 2026-12-09 | Tiger Hill | 9zRHLaqp010 | 402 (at ~16 h) | 11 likes; main channel total 735 views, 2 subs, 5 videos |
 | 2026-12-10 | Para SF selection | c0lOfOb89X4 | - | posted 09:15 via vidIQ |
 | 2026-12-10 | Vijay Diwas 1971 | lSd7BopqiCQ | - | posted 12:20 via vidIQ |
+| 2026-12-10 12:45 | snapshot | - | - | gyan.field IG plays: Delhi Police 51.8K, BSF vs ITBP 8K, Para SF 3K, Agniveervayu 2.8K, SSC GD docs 2.7K, Vijay Diwas 1.4K, CRPF vs BSF 1K, Rezang 534, UP SI 523, Longewala 374, Meghdoot 362. YT main views: NSG 619, Tiger Hill 435, Meghdoot 291, Para SF 205 (9h), UP SI 32, Rezang 24, Longewala 5 |

@@ -57,11 +57,25 @@ For each new item (the message itself is the owner's approval, post right away):
    - Our own channel stats (YouTube API via Zapier `youtube_make_api_get_request`, connection = main).
 3. Write 10 topics (ranked by expected performance, give each a 0–100 'viral chance' estimate and say it is an estimate). Each: number, Hindi/Hinglish title, one-line hook, why it may work (data point), and a tag
    [PVC]/[Op]/[CAPF]/[1971]/[Kargil]/[Anniv].
-   Category mix (from vidIQ data 2026-12-09, adjust with our own performance.md):
-   operation stories (Polo, Meghdoot, Cactus, Rajiv, Trident…) ~30% · special-forces training/selection (Para SF, NSG, MARCOS, Garud) ~20%
-   (searches: "para sf" ~1 lakh/month, "army training" ~3.9 lakh, "indian army training" +92%) · gallantry hero stories (PVC/MVC/Ashok) ~20%
-   (low search, good emotion/shares) · defence power/new weapons explainers ~10–15% ("indian defence" +45%) · CAPF/joining forces ~10%
-   ("join indian army" +97%) · anniversary of the day ~10%. Avoid India–Pakistan "breaking" style claims and anything unverified.
+   CONTENT STRATEGY v2 (owner asked 2026-12-10 12:43 "sb content dekho, strategy update karo, kal se topic waise change karo").
+   Data 2026-12-10 (plays/views by 12:45 IST; small sample, recheck weekly):
+   - gyan.field IG (biggest): Delhi Police constable kaise bane 51.8K · BSF vs ITBP 8K · Para SF selection 3K · Agniveervayu 2.8K ·
+     SSC GD documents 2.7K · Vijay Diwas 1.4K · CRPF vs BSF 1K · UP SI 523 · Rezang La 534 · Longewala 374 · Meghdoot 362 · 1971 (new) 75.
+   - YouTube main: NSG 26/11 619 · Tiger Hill 435 · Meghdoot 291 · Para SF 205 (in 9 h) · Rezang La 24 · Longewala 5.
+   - gyanfieldofficial IG likes: Para SF 193 · Saragarhi 26 · rest ≤ 9.
+   => "Kaise bane / joining / force comparison" content wins by 5–100×; special forces training is #2; old battle histories are weakest.
+   NEW DAILY MIX (10 videos):
+   - 4 × JOINING GUIDE: "<post> kaise bane" — Delhi Police, SSC GD (BSF/CRPF/CISF/ITBP/SSB/AR), Agniveer (Army/Navy/Air), CAPF AC, NDA, CDS,
+     Railway RPF, state police SI/constable, Territorial Army, MNS etc. Format: numbered 1–5 points (age, padhai, exam, physical, salary/training),
+     ALL facts from the current official notice (cite notice + para in description). Hook: "12वीं के बाद …" / "<force> में जाना है?".
+   - 2 × FORCE COMPARISON: "X vs Y" (BSF vs ITBP, CRPF vs CISF, Army vs CAPF salary, NSG vs Para SF, Navy vs Air Force Agniveer) — official sites only.
+   - 2 × SPECIAL FORCES / TRAINING: Para SF, NSG, MARCOS, Garud, CoBRA, Ghatak, SPG selection & life (verified).
+   - 1 × MODERN OPERATION / HERO (post-1980: 26/11 NSG, Kargil heroes, Meghdoot, surgical strike, Balakot, Op Sindoor-type only if verified).
+   - 1 × ANNIVERSARY of the day (any era) — only this slot may be an old battle history.
+   Every caption ends with a comment question ("कौन सी फ़ोर्स? कमेंट करो"). Length 45–90 s. Strongest (joining guides) go to 12:07 and 19:07–20:07 and
+   the 3 YouTube slots. Recruitment numbers (posts, dates, fees, age) change — re-verify on the official site the same day; never guess.
+   Visuals for joining guides: our 3D factory with a uniformed character of that force (generic uniform, no emblems), numbered HUD cards per point,
+   a building/ground matching the force (border post, academy, police station). Build new templates if needed; no real photos or logos.
    Skip anything in topics_done.
 4. Send to Telegram (`telegram_send_message`, chat_id from config, plain text; split if > 3500 chars).
    End with: `Ye 10 video aaj ban kar ek-ek karke yahi aayenge. "OK n" = post, "Change n: ..." = badlav, "Skip n" = chhod do.`

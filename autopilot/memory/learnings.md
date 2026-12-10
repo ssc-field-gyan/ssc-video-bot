@@ -10,3 +10,5 @@
 - 2026-12-10: Gemini TTS (free) allows ~10 requests/day per project. Errors name gemini-3.8-flash-tts even if another model is asked. With 10 videos/day there is no spare: do not test or retry voices.
 - 2026-12-10: TTS sometimes READS THE ENGLISH STYLE PREFIX ALOUD at the start (3 of 7 voices). After every fetch run understand_audio (model gemini-3.5-flash-lite) and cut the intro with ffmpeg -ss before build_story.py. It also proves the line timings.
 - 2026-12-10: make_video.sh single-pass loudnorm gave -17 LUFS; now compressor + loudnorm (measured -15.9).
+
+- 2026-12-10 STRATEGY v2: joining-guide ("kaise bane") and force-comparison reels get 5–100× the plays of old battle histories (gyan.field: Delhi Police 51.8K, BSF vs ITBP 8K vs Longewala 374). Special forces training is second best. Old battles only for anniversaries. See AGENTS.md "CONTENT STRATEGY v2".
