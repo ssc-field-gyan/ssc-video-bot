@@ -161,3 +161,13 @@ Reels reach gyan.field through the collab invite on every gyanfieldofficial reel
 Rezang La uploaded via Zapier youtube_upload_video to 5.0, 2.0, 19.0, 20.0 (one at a time, connection_id per channel). Use Zapier as the PRIMARY
 route for all 5 channels (one call at a time, never parallel). If Zapier says "throttled", stop Zapier for that run and use the vidIQ route for the
 MAIN channel only (3/day), mark other channels "pending" and retry them next run. Catch-up list is in state.json youtube_catchup.
+
+## gyan.field DIRECT POSTING (owner 2026-12-10 12:52: "@gyan.field pe direct reels upload, collab nahi karna")
+gyan.field is connected in vidIQ (Instagram login, platformAccountId 29400385919656047, canPublish). From the 13:07 slot on 2026-12-10:
+- Do NOT add collaborators on gyanfieldofficial any more.
+- Post every reel DIRECTLY to gyan.field via vidIQ: vidiq_video_upload {url: post-media mp4} → vidiq_social_post_draft_create
+  {media:[{type:"video",id:uploadId}], text: IG caption, destinations:[{platform:"INSTAGRAM", platformAccountId:"29400385919656047"}]}
+  → vidiq_social_post_publish {postId, revision} → vidiq_social_post_status until completed (postUrl). 0 credits.
+  The same vidIQ draft can also carry the YouTube main destination when Zapier YouTube is throttled.
+- Telegram "post" requests also go to gyan.field this way (photos: vidiq_upload_image → media type image).
+- Already-posted collab reels stay as they are (don't re-post them on gyan.field — duplicates).

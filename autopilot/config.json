@@ -59,11 +59,16 @@
       }
     ],
     "collab": {
-      "post_from_ig_user_id": "17841438693905011",
-      "collaborators": [
-        "gyan.field"
-      ],
-      "note": "owner approved 2026-12-10: gyan.field cannot be linked to a FB page, so every REEL/photo on gyanfieldofficial invites gyan.field as collaborator (owner accepts invite in the app). Not for stories."
+      "enabled": false,
+      "note": "owner 2026-12-10 12:52: no collab anymore; gyan.field is posted DIRECTLY via vidIQ"
+    },
+    "gyan_field_direct": {
+      "via": "vidIQ",
+      "platform": "INSTAGRAM",
+      "platformAccountId": "29400385919656047",
+      "username": "gyan.field",
+      "how": "vidiq_video_upload {url} -> vidiq_social_post_draft_create {media:[{type:video,id}], text: caption, destinations:[{platform:INSTAGRAM, platformAccountId:'29400385919656047'}]} -> vidiq_social_post_publish -> vidiq_social_post_status (0 credits)",
+      "connected": "2026-12-10 12:58 IST"
     }
   },
   "facebook": {
