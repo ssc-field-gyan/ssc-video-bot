@@ -1,4 +1,4 @@
 # Performance log (update when checking stats; YouTube views via youtube API, IG via graph insights)
 | date | topic | YT main id | views 24h | notes |
 |---|---|---|---|---|
-| 2026-12 | Tiger Hill | 9zRHLaqp010 | ? | |
+| 2026-12-09 | Tiger Hill | 9zRHLaqp010 | 402 (at ~16 h) | 11 likes; main channel total 735 views, 2 subs, 5 videos |

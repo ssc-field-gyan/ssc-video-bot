@@ -110,7 +110,7 @@ const TPL = {
   cta_salute: { bg: ['#2b3660', '#f2b48a'], camf(u) { const s = ease(u); return { e: [-3 + s * 6, 6.5, 26], c: [0, 6.5, 0] }; },
     fn(u, t, d, o) { snowG(0, 0, 80, 80, '#f3f7fb'); sunT(6, 6, -46, '#ffd0a0'); ridge(2);
       for (let i = 0; i < 5; i++) para({ x: -5 + i * 2.5, z: 3 + (i % 2), ry: 0, s: 1.35, t: t + i, pose: u < 0.8 + i * 0.2 ? 'hold' : 'salute', kit: o.kit || 'white', seed: i * 1.9 });
-      flagAt(-7, 11, -4, t, 3.6, 2.4); popSign(u, 0.6, 0, 9, 0, 8, 1.7, [o.cta || 'अगली कहानी?'], '#b71c1c', '#ffffff', {}); } },
+      flagAt(-6, 11.6, -4, t, 3, 2); popSign(u, 0.6, 0.4, 8.1, 0, 8, 1.7, [o.cta || 'अगली कहानी?'], '#b71c1c', '#ffffff', {}); } },
 };
 // gun nest whose gun can be taken away
 function mgNestEmpty(x, z, t, gunThere) {
@@ -162,8 +162,8 @@ Object.assign(TPL, {
   air_raid: { bg: ['#1b1f3a', '#e0905a'], camf(u) { const s = ease(u); return { e: [14 - s * 6, 6 + s * 2, 22 - s * 4], c: [0, 2, -4] }; },
     fn(u, t, d, o) { const q = clamp(u / d); flatG('#8b8a62'); sunT(-18, 5, -50, '#ffb070'); box(0, 0.02, -4, 6, 0.05, 40, '#3e3f44'); for (let i = 0; i < 8; i++) box(0, 0.06, -20 + i * 5, 0.3, 0.02, 2, '#e6e6e6', { noShadow: 1 });
       building(-8, -6, 4, 3, 5, '#a3a08a'); building(-8, 2, 4, 3, 5, '#a3a08a'); box(-8, 3.6, -6, 4.4, 0.4, 5.4, '#6b6a5c');
-      for (let i = 0; i < 3; i++) { const p = clamp((q * 1.4 - i * 0.18)); jet(-30 + p * 60, 7 - i * 0.6, -6 + i * 3, Math.PI / 2, 0.9, '#7c8692', -0.1); }
-      for (let i = 0; i < 4; i++) { const hit = 0.4 + i * 0.12; if (q > hit) fire(-3 + i * 3, 0, -10 + i * 4, t + i, 1.1 + (i % 2) * 0.4); }
+      for (let i = 0; i < 3; i++) { const p = clamp((q * 1.2 + 0.2 - i * 0.16)); jet(-22 + p * 44, 7 - i * 0.6, -6 + i * 3, Math.PI / 2, 0.9, '#7c8692', -0.1); }
+      for (let i = 0; i < 4; i++) { const hit = 0.15 + i * 0.12; if (q > hit) fire(-3 + i * 3, 0, -10 + i * 4, t + i, 1.1 + (i % 2) * 0.4); }
       if (o.hud2) popSign(u, 0.8, 0, 9.5, -6, 8, 1.4, [o.hud2], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   // night sea strike: missile boats fire at a burning harbour
   naval_strike: { bg: ['#030612', '#1b2a4a'], camf(u) { const s = ease(u); return { e: [-10 + s * 6, 5, 18 - s * 3], c: [2, 1.5, -10] }; },
@@ -194,7 +194,7 @@ Object.assign(TPL, {
   pow_march: { bg: ['#55658a', '#e7c79a'], camf(u) { const s = ease(u); return { e: [16, 7 - s * 2, 14 - s * 4], c: [0, 1.2, -2] }; },
     fn(u, t, d, o) { const q = clamp(u / d); flatG('#8c9a68'); box(0, 0.01, -2, 70, 0.04, 5, '#a68f6a');
       for (let r = 0; r < 3; r++) for (let i = 0; i < 14; i++) { const x = -26 + i * 3 + ((t * 0.9) % 3); foe({ x, z: -3.4 + r * 1.4, ry: Math.PI / 2, s: 0.9, t: t + i + r, pose: 'walk', seed: i * 3 + r }); }
-      for (let i = 0; i < 5; i++) para({ x: -20 + i * 10 + ((t * 0.9) % 3), z: 1.6, ry: Math.PI / 2, s: 1, t: t + i, pose: 'walk', kit: 'olive', seed: 40 + i });
+      if (!o.noGuard) for (let i = 0; i < 5; i++) para({ x: -20 + i * 10 + ((t * 0.9) % 3), z: 1.6, ry: Math.PI / 2, s: 1, t: t + i, pose: 'walk', kit: 'olive', seed: 40 + i });
       if (o.count) popSign(u, 0.6, 0, 5, -2, 6.5, 1.5, [o.count], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   // new nation: flag rises with sunrise
   new_flag: { bg: ['#ffb070', '#ffe3b5'], camf(u) { const s = ease(u); return { e: [0, 4 + s * 2, 16 - s * 3], c: [0, 4.5, 0] }; },
@@ -249,14 +249,14 @@ Object.assign(TPL, {
       for (let i = 0; i < n; i++) { const f = clamp((q * 2.2 - i * 0.18)); push(M(T(-6 + i * 3, 0.2 * f, -5 + (i % 2) * 1.5), RZ((i % 2 ? 1 : -1) * 1.5 * ease(f)))); foe({ s: 1, t: 0, pose: 'idle', seed: i }); pop(); }
       for (let i = 0; i < 3; i++) para({ x: -4 + i * 4, z: 2.5, ry: Math.PI, s: 1.1, t: t + i, pose: 'hold', kit: 'olive', seed: 20 + i }); } },
   tribute: { bg: ['#141a33', '#6b4a6a'], camf(u) { const s = ease(u); return { e: [0, 6 + s, 18 - s * 3], c: [0, 1.6, -1] }; },
-    fn(u, t, d, o) { lawnG('#3b4a33'); starsT(t); const n = o.n || 9; for (let i = 0; i < n; i++) { const x = -8 + i * 2; helmetGrave(x, -2); diya(x, -1.2, t); diya(x + 0.4, -1.1, t + 1); }
-      flagAt(-10, 7, -4, t, 3, 2); if (o.count) popSign(u, 0.6, 0, 4.2, -2, 5.5, 1.3, [o.count], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+    fn(u, t, d, o) { lawnG('#3b4a33'); starsT(t); const n = o.n || 9; for (let i = 0; i < n; i++) { const x = (i - (n - 1) / 2) * (n > 5 ? 1.3 : 1.8); helmetGrave(x, -2); diya(x, -1.2, t); diya(x + 0.4, -1.1, t + 1); }
+      flagAt(-3, 6.3, -5, t, 2.4, 1.6); if (o.count) popSign(u, 0.6, 0.4, 3.2, -2, 5.5, 1.3, [o.count], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   medal_wheel: { bg: ['#10142a', '#b7835a'], camf(u) { const s = ease(u); return { e: [0, 6.5, 26 - s * 6], c: [0, 6, 0] }; },
     fn(u, t, d, o) { lawnG('#556b45'); wheelMedal(t); if (o.honour) popSign(u, o.honourAt || 2.5, 0, 2.7, 1.5, 8, 1.3, [o.honour], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   cta_plains: { bg: ['#2b3660', '#f2b48a'], camf(u) { const s = ease(u); return { e: [-3 + s * 6, 6.5, 26], c: [0, 6.5, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); lawnG('#8aa45e'); sunT(6, 6, -46, '#ffd0a0'); for (let i = 0; i < 9; i++) tree(-26 + i * 6.5, -16, 1.5, t);
       for (let i = 0; i < 5; i++) para({ x: -5 + i * 2.5, z: 3 + (i % 2), ry: 0, s: 1.35, t: t + i, pose: q < 0.15 + i * 0.04 ? 'hold' : 'salute', kit: o.kit || 'olive', seed: i * 1.9 });
-      flagAt(-7, 11, -4, t, 3.6, 2.4); popSign(u, 0.6, 0, 9, 0, 8, 1.7, [o.cta || 'अगली कहानी?'], '#b71c1c', '#ffffff', {}); } },
+      flagAt(-6, 11.6, -4, t, 3, 2); popSign(u, 0.6, 0.4, 8.1, 0, 8, 1.7, [o.cta || 'अगली कहानी?'], '#b71c1c', '#ffffff', {}); } },
 });
 
 // ---------- frontier fort props (Saragarhi and other forts) ----------
@@ -391,7 +391,7 @@ const beretTex = () => makeTex('balidan', 512, 512, (x, W, H) => { x.fillStyle =
 Object.assign(TPL, {
   lineup: { bg: ['#6a8fc0', '#e8d3a8'], camf(u) { const s = ease(u); return { e: [-8 + s * 16, 4, 14], c: [0, 1.8, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); flatG('#8a9a62'); for (let i = 0; i < 10; i++) tree(-30 + i * 6.5, -18, 1.4, t);
-      for (let i = 0; i < 9; i++) para({ x: -10 + i * 2.5, z: 0, ry: 0, s: 1, t: t + i, pose: 'idle', kit: 'olive', seed: i * 2.9 });
+      for (let i = 0; i < 9; i++) (o.foe ? foe : para)({ x: -10 + i * 2.5, z: 0, ry: 0, s: 1, t: t + i, pose: 'idle', kit: o.kit || 'olive', seed: i * 2.9 });
       if (o.sign) popSign(u, 0.6, 0, 4.4, 2, 5.4, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   training_run: { bg: ['#ff9a5a', '#ffe0b0'], camf(u) { const s = ease(u); return { e: [12 - s * 6, 3.5, 10], c: [-s * 6, 1.6, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); flatG(o.beach ? '#e3cf9a' : '#a8925f'); if (o.beach) box(0, -0.1, -30, 160, 0.4, 50, '#2f6fa8'); sunT(-12, 4, -50, '#ffcf80'); box(0, 0.01, 0, 120, 0.04, 4, o.beach ? '#d8c28a' : '#8a7650');
@@ -401,7 +401,7 @@ Object.assign(TPL, {
   para_jump: { bg: ['#4f86c8', '#cfe3f5'], camf(u) { const s = ease(u); return { e: [14, 12 - s * 4, 22], c: [0, 10 - s * 4, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); flatG('#8fae62'); for (let i = 0; i < 4; i++) cloud(-12 + i * 9, 16 + (i % 2) * 2, -10, t);
       push(M(T(-20 + q * 40, 18, -6), RY(Math.PI / 2))); box(0, 0, 0, 2.2, 2.2, 12, '#6b7a5a'); box(0, 0, -0.5, 14, 0.3, 2.4, '#5d6b4e'); box(0, 1.6, -5.5, 0.3, 2.6, 1.8, '#5d6b4e'); pop();
-      for (let i = 0; i < 5; i++) { const st = i * 0.12; if (q > st) chute(-14 + i * 6 + q * 2, 16 - (q - st) * 14, -4 + (i % 2) * 2, t + i); }
+      for (let i = 0; i < 5; i++) { const st = i * 0.12; if (q > st - 0.4) chute(-5 + i * 2.6 + q * 2, 15 - (q - st + 0.3) * 10, -4 + (i % 2) * 2, t + i); }
       if (o.sign) popSign(u, 0.8, 5, 6.5, 6, 6, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   beret_badge: { bg: ['#2a1020', '#b7835a'], camf(u) { const s = ease(u); return { e: [0, 6.5, 24 - s * 5], c: [0, 6, 0] }; },
     fn(u, t, d, o) { flatG('#3c3a30'); push(M(T(0, 6, 0), RY(Math.sin(t * 0.8) * 0.35))); draw(G.quad, M(S(6.5, 6.5, 1)), '#ffffff', { tex: beretTex(), emis: 0.6, noShadow: 1 }); draw(G.quad, M(RY(Math.PI), S(6.5, 6.5, 1)), '#ffffff', { tex: beretTex(), emis: 0.6, noShadow: 1 }); pop();
@@ -442,7 +442,7 @@ Object.assign(TPL, {
       if (q > 0.6) for (let i = 0; i < 3; i++) foe({ x: -1 + i, y: 2.8, z: -4 + i, ry: Math.PI / 2, s: 0.9, t: 0, pose: 'cheer', seed: i }); } },
   hotel_night: { bg: ['#03050c', '#2a1a2a'], camf(u) { const s = ease(u); return { e: [14 - s * 6, 6 + s * 2, 30], c: [0, 6, -6] }; },
     fn(u, t, d, o) { const q = clamp(u / d); flatG('#2a2a30'); starsT(t); hotel(0, -8, t, 1); box(0, 0.02, 4, 60, 0.04, 6, '#3a3a40');
-      for (let i = 0; i < 6; i++) para({ x: -7 + i * 2.6 + q * 2, z: 4 - q * 5, ry: Math.PI, s: 1, t: t + i, pose: 'walk', kit: 'olive', seed: 100 + i });
+      for (let i = 0; i < 6; i++) para({ x: -7 + i * 2.6 + q * 2, z: 4 - q * 5, ry: Math.PI, s: 1, t: t + i, pose: 'walk', kit: o.kit || 'olive', seed: 100 + i });
       for (let i = 0; i < 3; i++) sirenLight(-10 + i * 3, 1.2, 8, t + i); if (o.sign) popSign(u, 0.6, 0, 3.6, 6, 7, 1.4, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
 });
 
@@ -452,4 +452,139 @@ Object.assign(TPL, {
       for (let i = 0; i < 3; i++) if (q > 0.2 + i * 0.2) fire(-10 + i * 10, 2.4, -8, t + i, 1.2);
       for (let i = 0; i < 10; i++) foe({ x: -9 + i * 2, z: -2 + (i % 3), ry: Math.PI * 0.1 * (i % 3), s: 0.95, t: t + i, pose: i % 2 ? 'hold' : 'run', seed: 120 + i });
       if (o.sign) popSign(u, 0.6, 4, 4.6, 3, 6.5, 1.4, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+});
+
+// ---------- 2026-12-10: air combat, armour duel, post defence, missiles, NSG ----------
+// fighter facing local +z; bank (rz), pitch (rx, + = nose down); kind 'small' | 'delta'
+function fighter(x, y, z, ry = 0, s = 1, c = '#8a96a3', rz = 0, rx = 0, o = {}) {
+  push(M(T(x, y, z), RY(ry), RX(rx), RZ(rz), S(s, s, s)));
+  push(RX(Math.PI / 2)); cyl(0, 0, 0, 0.42, 3.6, c); draw(G.cone, M(T(0, 2.5, 0), S(0.84, 1.5, 0.84)), o.nose || c); pop();
+  ball(0, 0.36, 1.0, 0.5, 0.45, 1.3, '#7fb4dc', { emis: 0.35 });
+  if (o.delta) { for (let i = 0; i < 6; i++) box(0, -0.05, 0.9 - i * 0.5, 0.9 + i * 0.62, 0.1, 0.52, c); }
+  else { for (const k of [-1, 1]) { push(M(T(k * 1.15, -0.05, -0.2), RY(k * 0.5))); box(0, 0, 0, 2.1, 0.1, 1.0, c); pop(); push(M(T(k * 0.6, 0.1, -1.7), RY(k * 0.5))); box(0, 0, 0, 1.0, 0.08, 0.5, c); pop(); } }
+  push(M(T(0, 0.75, -1.45), RX(-0.35))); box(0, 0, 0, 0.1, 1.1, 0.8, c); pop();
+  ball(0, 0, -1.9, 0.5, 0.5, 0.8, '#ffb347', { emis: 1, noShadow: 1 });
+  if (o.ind) { for (const k of [-1, 1]) { draw(G.cyl, M(T(k * 1.4, 0.03, -0.5), S(0.5, 0.06, 0.5)), '#ff9933'); draw(G.cyl, M(T(k * 1.4, 0.05, -0.5), S(0.34, 0.06, 0.34)), '#ffffff'); draw(G.cyl, M(T(k * 1.4, 0.07, -0.5), S(0.18, 0.06, 0.18)), '#138808'); } }
+  pop();
+}
+// four-engine transport, nose +z
+function bigPlane(x, y, z, ry = 0, s = 1, rx = 0, c = '#8d969c') {
+  push(M(T(x, y, z), RY(ry), RX(rx), S(s, s, s)));
+  push(RX(Math.PI / 2)); cyl(0, 0, 0, 1.0, 9, c); pop(); ball(0, 0, 4.5, 2, 2, 2.6, c); ball(0, 0.35, 5.2, 1.0, 0.5, 0.8, '#33475a'); push(M(T(0, 0.2, -5.2), RX(-Math.PI / 2 - 0.1))); draw(G.cone, M(S(2, 2.6, 2)), c); pop();
+  for (const k of [-1, 1]) { push(M(T(k * 3.6, 0.7, 0), RY(k * 0.28))); box(0, 0, 0, 6.4, 0.22, 1.7, c); pop(); for (const e of [2, 3.8]) { push(M(T(k * e, 0.25, 0.7 - e * 0.28), RX(Math.PI / 2))); cyl(0, 0, 0, 0.36, 1.6, '#5d666c'); pop(); } box(k * 1.4, 2.6, -5.4, 2.6, 0.15, 1.1, c); }
+  box(0, 1.6, -5.2, 0.2, 2.2, 1.5, c); pop();
+}
+const scrollMtn = (t, y = -14, sp = 18) => { push(T(0, y, 0)); box(0, -0.4, -30, 220, 0.4, 260, '#dfe8f1'); for (let i = 0; i < 10; i++) { const z = -110 + ((i * 13 + t * sp) % 130), x = (i % 2 ? 1 : -1) * (9 + (i * 5) % 11); mtn(x, z, 11 + (i % 3) * 3, 7, i, i); } pop(); };
+const jetTrail = (x, y, z, t, dz = 1, c = '#2c2c32', n = 8) => { for (let i = 0; i < n; i++) { const p = (i + (t * 4) % 1) / n; ball(x + Math.sin(i * 3 + t) * 0.2, y + p * 0.8, z + dz * p * 9, 0.7 + p * 1.6, 0.7 + p * 1.6, 0.9 + p * 1.6, i < 2 ? '#ff8a2a' : c, { noShadow: 1, emis: i < 2 ? 1 : 0.1, alpha: 0.75 * (1 - p) }); } };
+const cloudsBy = (t, y = 1, sp = 22) => { for (let i = 0; i < 7; i++) { const z = -60 + ((i * 11 + t * sp) % 75), x = (i % 2 ? 1 : -1) * (5 + (i * 3) % 7); ball(x, y - 3 + (i % 3) * 2.4, z, 5, 1.3, 2.4, '#ffffff', { noShadow: 1, emis: 0.6, alpha: 0.55 }); } };
+const shipGrey = (x, z, ry, s, t, c = '#8b949d') => { push(M(T(x, Math.sin(t * 1.4 + x) * 0.1, z), RY(ry), S(s, s, s))); box(0, 0.7, 0, 2.6, 1.6, 12, c); draw(G.cone, M(T(0, 0.8, 7.2), RX(Math.PI / 2), S(2.6, 2.6, 1.5)), c); box(0, 2.1, -0.5, 1.9, 1.5, 4, '#b4bcc4'); box(0, 3.3, 0.3, 1.5, 0.9, 1.6, '#a2abb3'); cyl(0, 5, -0.6, 0.09, 3, '#59626b'); cyl(0, 3.4, -2, 0.5, 1.6, '#6b747c'); for (const gz of [3.6, -4]) { ball(0, 1.8, gz, 1.2, 0.9, 1.2, '#7b848d'); push(M(T(0, 1.95, gz), RX(gz > 0 ? 1.45 : -1.45))); cyl(0, 0.9, 0, 0.09, 1.6, '#4a525a'); pop(); } pop(); };
+const palm = (x, y, z, t) => { push(M(T(x, y, z), RZ(Math.sin(t + x) * 0.04 + 0.08))); cyl(0, 1.6, 0, 0.13, 3.2, '#7a5a3a'); for (let i = 0; i < 6; i++) { push(M(T(0, 3.2, 0), RY(i * 1.047), RX(0.45))); box(0, 0, 0.8, 0.4, 0.05, 1.6, '#3c8a48'); pop(); } pop(); };
+function missile(x, y, z, t, s = 1, dir = 'z', flame = 1) { push(M(T(x, y, z), dir === 'up' ? I() : dir === 'x' ? RZ(-Math.PI / 2) : RX(-Math.PI / 2), S(s, s, s))); cyl(0, 0, 0, 0.32, 4.6, '#e9ecef'); draw(G.cone, M(T(0, 2.9, 0), S(0.64, 1.3, 0.64)), '#c62828'); cyl(0, 1.1, 0, 0.33, 0.3, '#2b2f36'); for (let i = 0; i < 4; i++) { push(RY(i * 1.571 + 0.785)); box(0.55, -1.4, 0, 0.7, 0.9, 0.06, '#8c959d'); pop(); }
+  if (flame) for (let i = 0; i < 6; i++) { const p = ((t * 3 + i / 6) % 1); ball(0, -2.5 - p * 2.4, 0, 0.7 * (1 - p) + 0.1, 0.9, 0.7 * (1 - p) + 0.1, p < 0.45 ? '#fff0b0' : '#ff8a2a', { emis: 1, noShadow: 1, alpha: 1 - p }); } pop(); }
+const launcher = (x, z, ry = 0, up = 1) => { push(M(T(x, 0, z), RY(ry))); box(0, 0.9, 0, 2, 0.6, 7, '#5f6b42'); box(0, 1.7, 3, 2, 1.4, 1.5, '#69764a'); box(0, 1.95, 3.78, 1.7, 0.6, 0.05, '#9cc4dd'); for (const k of [-1, 1]) for (let i = 0; i < 4; i++) { push(M(T(k * 1, 0.5, -2.6 + i * 1.75), RZ(Math.PI / 2))); cyl(0, 0, 0, 0.5, 0.4, '#1b1b1b'); pop(); }
+  push(M(T(0, 1.4, -2.8), RX(-Math.PI / 2 * (1 - up)))); for (const k of [-0.55, 0.55]) cyl(k, 2.6, 0, 0.45, 5.2, '#6e7a50'); pop(); pop(); };
+const plasterArm = (x, z, y, s, ry) => { push(M(T(x, y, z), RY(ry), S(s, s, s))); push(M(T(-0.42, 1.72, 0.18), RX(-1.2))); cyl(0, 0, 0, 0.15, 0.62, '#f6f3ea'); pop(); push(M(T(-0.2, 1.52, 0.42), RZ(1.4))); cyl(0, 0, 0, 0.14, 0.5, '#f6f3ea'); pop(); pop(); };
+Object.assign(TPL, {
+  dogfight: { bg: ['#4f86c8', '#dbe9f6'], camf(u, t, o) { const s = ease(u); return o.mode === 'face' ? { e: [2 - s * 3, 2.5, 13], c: [0, 1.2, -8] } : o.mode === 'down' ? { e: [4 - s * 2, 3 - s * 3, 13], c: [0, 0.5 - s * 4, -8] } : { e: [5 - s * 8, 3.2 + s, 14], c: [0, 0.8, -8] }; },
+    fn(u, t, d, o) { const q = clamp(u / d), n = o.n ?? 2, E = '#a89a78', Hc = '#6f8296'; scrollMtn(t); cloudsBy(t);
+      const sw = Math.sin(t * 1.3), hx = sw * 1.2, hy = Math.sin(t * 1.7) * 0.5;
+      if (o.mode === 'face') { fighter(hx * 0.5, hy - 0.8, 3 - q * 2, Math.PI, 0.85, Hc, sw * 0.3, 0, { ind: 1 }); for (let i = 0; i < n; i++) fighter(-2.6 + (i % 3) * 2.6, 1 + Math.floor(i / 3) * 2.4 + Math.sin(t * 2 + i) * 0.2, -22 + q * 9 - (i % 3) * 1.5, 0, 0.85, E, Math.sin(t + i) * 0.2); }
+      else if (o.mode === 'chase') { fighter(hx, hy, 2, Math.PI, 0.9, Hc, -sw * 0.5, 0, { ind: 1 }); for (let i = 0; i < n; i++) { const ex = (i ? 2.2 : -1.8) + Math.sin(t * 1.5 + i * 2) * 0.8, ey = 1.2 + i * 1.3, ez = -10 - i * 4; fighter(ex, ey - (i === 0 ? Math.max(0, q - 0.6) * 8 : 0), ez, Math.PI, 0.9, E, Math.sin(t * 1.5 + i) * 0.7); if (q > 0.35 + i * 0.25) jetTrail(ex, ey - (i === 0 ? Math.max(0, q - 0.6) * 8 : 0), ez + 2, t, 1); }
+        flash(hx - 0.4, hy, -0.2, t, 0.8); for (let i = 0; i < 5; i++) tracer(hx + (i % 2 ? 0.4 : -0.4), hy, -0.6, i % 2 ? 2.2 : -1.8, 1.4, -11, (t * 2.4 + i * 0.2) % 1, 1.6); }
+      else if (o.mode === 'chased') { const bx = sw * 1.8; fighter(bx, hy - 0.4, -6, Math.PI, 0.85, Hc, -Math.cos(t * 1.3) * 0.9, 0, { ind: 1 }); for (let i = 0; i < n; i++) { const ex = -2.7 + i * 1.8, ey = 1.4 + (i % 2) * 1.6 + Math.sin(t + i) * 0.2, ez = 1.5 - (i % 2) * 3; fighter(ex, ey, ez, Math.PI, 0.62, E, Math.sin(t * 1.4 + i) * 0.4); tracer(ex, ey - 0.1, ez - 1.5, bx, hy - 0.3, -6.5, (t * 2.2 + i * 0.27) % 1, 1.4); } }
+      else if (o.mode === 'down') { const dy = -ease(q) * 8, dz = -3 - q * 8; fighter(Math.sin(t * 2) * 0.6, 1.5 + dy, dz, Math.PI, 0.95, Hc, t * 1.1, 0.35 * q, { ind: 1 }); jetTrail(0, 1.8 + dy, dz + 2, t, 1, '#26262b', 12); for (let i = 0; i < n; i++) fighter(-1.8 + i * 3.6, 4 + i, -14 - q * 10, Math.PI, 0.7, E, 0.3); }
+      else { for (let i = 0; i < n; i++) { const k = i - (n - 1) / 2; fighter(k * 2.3, Math.sin(t * 1.2 + i) * 0.25 + 0.4, Math.abs(k) * 2.6 - 2, Math.PI, 0.85, i % 2 ? '#7f8d9b' : Hc, Math.sin(t * 0.9) * 0.2, 0, { ind: 1, delta: o.delta }); } } } },
+  pilot_jet: { bg: ['#6f9ccf', '#efe0c0'], camf(u) { const s = ease(u); return { e: [5 - s * 4, 3.4, 13 - s * 2], c: [0, 2.2, -1] }; },
+    fn(u, t, d, o) { box(0, -0.2, 0, 120, 0.4, 120, '#8e9688'); ridge(1); box(0, 0.02, -2, 30, 0.04, 9, '#6a6d70'); fighter(o.crew === false ? 0 : 1.4, 1.5, -2.5, 0.5, 1.15, '#8494a2', 0, 0, { ind: 1, delta: o.delta }); for (const k of [-0.6, 0.6]) cyl((o.crew === false ? 0 : 1.4) + k, 0.6, -2.8, 0.07, 1.2, '#444');
+      if (o.crew !== false) { push(M(T(-0.8, 0, 1.2), RY(0.15))); person({ s: 1.2, t, pose: u > 1 && u < 3 ? 'salute' : 'idle', shirt: '#5f6b45', pant: '#5f6b45', turban: '#23306e' }); pop(); }
+      if (o.name) popSign(u, 0.5, 0, 4.7, 0, 5.8, 1.2, o.name, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+  runway_scramble: { bg: ['#8fa9c6', '#efd9b4'], camf(u, t) { const s = ease(u), sh = Math.sin(t * 33) * 0.07; return { e: [4 - s * 2 + sh, 2.6 + s * 1.5 + sh, 15 - s * 6], c: [0, 1.6 + s * 3, -10] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); box(0, -0.2, 0, 160, 0.4, 200, '#b9bfae'); ridge(1); box(0, 0.02, -20, 7, 0.05, 90, '#45474c'); for (let i = 0; i < 14; i++) box(0, 0.06, 12 - i * 5, 0.3, 0.02, 2, '#eeeeee', { noShadow: 1 });
+      const z = 6 - ease(q) * 30, y = 1.1 + Math.max(0, q - 0.45) * 11; fighter(0, y, z, Math.PI, 1, '#6f8296', 0, -Math.max(0, q - 0.45) * 0.5, { ind: 1 });
+      for (let i = 0; i < 5; i++) { const ph = (t * 0.55 + i * 0.2) % 1; const x = (i % 2 ? 1 : -1) * (4.4 + (i % 3)); fire(x, 0, -4 - i * 6, t + i, 0.8 + ph); for (let k = 0; k < 4; k++) ball(x + Math.sin(k * 2) * ph * 2, ph * 4 + k * 0.3, -4 - i * 6, 0.4, 0.4, 0.4, '#6a5a48', { noShadow: 1, alpha: 1 - ph }); }
+      for (let i = 0; i < 2; i++) { const p = (q * 1.5 + i * 0.4) % 1; fighter(-9 + p * 18, 9 + i * 1.4, -26, Math.PI / 2, 0.9, '#a89a78', -0.2); } } },
+  tank_duel: { bg: ['#6f86a0', '#e0c08a'], camf(u, t, o) { const s = ease(u), sh = Math.sin(t * 31) * 0.05; return o.close ? { e: [4 - s * 3 + sh, 3.9, 14], c: [0, 1.2, -4] } : { e: [3 - s * 6 + sh, 5 + sh, 16 - s * 2], c: [0, 1.4, -7] }; },
+    fn(u, t, d, o) { const q = clamp(u / d), n = o.n || 3; flatG('#8d8a52'); for (let i = 0; i < 9; i++) tree(-18 + i * 4.5, -30 - (i % 3) * 3, 1.3, t); for (let i = 0; i < 12; i++) ball(-8 + (i * 5.3) % 16, 0, -14 + (i * 3.7) % 18, 0.7, 0.4, 0.7, '#7a7a44');
+      const rc = ((t * 0.8) % 1), fr = rc < 0.12 ? 1 : 0; tank(-0.6, 4, Math.PI - 0.05, 1.15, '#5d6b3a', 0.03, fr, t); if (fr) flash(-0.5, 1.5, 0.2, t, 2.2); if (rc < 0.35) tracer(-0.5, 1.5, 0.2, (n - 1) * -1.0, 1.3, o.close ? -6 : -13, rc / 0.35, 2.2);
+      if (o.heroFire) { fire(0.5, 1.7, 5.0, t, 0.75); fire(-1.2, 1.4, 5.6, t + 0.6, 0.5); }
+      for (let i = 0; i < n; i++) { const x = (i - (n - 1) / 2) * 3.6, z = (o.close ? -6 : -13) - (i % 2) * 4 + (o.kills ? 0 : q * 2); tank(x, z, 0.1 * (i - 1), 1, '#a08a55', 0, ((t * 0.7 + i * 0.37) % 1) < 0.1 ? 1 : 0, t); const dead = o.kills && q > 0.2 + i * 0.18; if (dead) fire(x, 1.6, z, t + i, 1.4); else if (((t * 0.7 + i * 0.37) % 1) < 0.1) flash(x, 1.3, z + 3.4, t, 1.8); }
+      for (let i = 0; i < 3; i++) { const ph = (t * 0.5 + i * 0.33) % 1; for (let k = 0; k < 5; k++) ball(-5 + i * 5 + Math.sin(k * 3) * ph * 1.6, ph * 2.6 + k * 0.2, -4 + i * 2, 0.5, 0.5, 0.5, '#8a7650', { noShadow: 1, alpha: 0.8 * (1 - ph) }); } } },
+  tank_hero: { bg: ['#6f9ccf', '#e8d3a8'], camf(u) { const s = ease(u); return { e: [6 - s * 5, 4, 15 - s * 3], c: [0, 2.2, 0] }; },
+    fn(u, t, d, o) { flatG('#8d9a5a'); for (let i = 0; i < 9; i++) tree(-18 + i * 4.5, -18 - (i % 3) * 3, 1.3, t); tank(1.2, -2.5, 0.35, 1.5, '#5d6b3a', 0, 0, t); push(T(-1.1, 0, 2)); person({ s: 1.2, t, pose: 'idle', shirt: '#66713f', pant: '#4f5831', skin: '#b9825a' }); push(S(1.2, 1.2, 1.2)); ball(0, 2.46, -0.02, 0.66, 0.34, 0.64, '#1b1b1f'); pop(); pop();
+      if (o.name) popSign(u, 0.5, 0, 4.9, 0, 5.6, 1.4, o.name, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+  two_men: { bg: ['#4a5a7a', '#e8c69a'], camf(u) { const s = ease(u); return { e: [3 - s * 4, 3.4, 12 - s * 2], c: [0, 2, 0] }; },
+    fn(u, t, d, o) { flatG('#86956a'); for (let i = 0; i < 8; i++) tree(-16 + i * 4.5, -14, 1.4, t); building(0, -10, 7, 4, 3, '#d4c3a0'); box(0, 0.9, 0, 1.2, 0.1, 0.9, '#6b4a2b'); cyl(0, 0.45, 0, 0.1, 0.9, '#4e3520');
+      push(M(T(-1.35, 0, 0.2), RY(1.05))); person({ s: 1.15, t, shirt: '#d8d4c8', pant: '#5a5a60', hair: '#d9d9d9', skin: '#c48f66', pose: 'idle' }); pop(); push(M(T(1.35, 0, 0.2), RY(-1.05))); person({ s: 1.15, t: t + 1, shirt: '#5b6b52', pant: '#4a4a44', hair: '#8f8f8f', skin: '#cf9b70', pose: u > 2.6 && u < 5.5 ? 'salute' : 'idle', mouth: 1 }); pop();
+      if (o.sign) popSign(u, 0.5, 0, 4.6, 0, 5.6, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+  transport_flight: { bg: ['#3a4a78', '#e8a470'], camf(u) { const s = ease(u); return { e: [10 - s * 5, 3 + s * 2, 24], c: [0, 1.5, -6] }; },
+    fn(u, t, d, o) { const n = o.n || 2; if (o.night) { starsT(t); moonT(-9, 24, -60); } push(T(0, -14, 0)); box(0, -0.4, -30, 240, 0.4, 260, o.night ? '#132c4c' : '#62784a'); pop(); for (let i = 0; i < 9; i++) { const z = -60 + ((i * 9 + t * 14) % 85), x = (i % 2 ? 1 : -1) * (3 + (i * 3) % 8); ball(x, -5 + (i % 3) * 1.2, z, 7, 1.5, 3.2, o.night ? '#5f7396' : '#ffffff', { noShadow: 1, emis: 0.5, alpha: 0.6 }); }
+      for (let i = 0; i < n; i++) { const x = n === 2 ? -1.6 + i * 3.4 : (i % 2 ? 2.2 : -2.2), z = n === 2 ? 2 - i * 9 : 4 - i * 8, y = Math.sin(t * 0.9 + i) * 0.3 + i * 1.5; bigPlane(x, y, z, Math.PI - 0.3, 0.42, 0, o.night ? '#7c8794' : '#8d9679'); if (o.night && Math.sin(t * 8 + i) > 0) ball(x, y + 0.5, z, 0.25, 0.25, 0.25, '#ff4040', { emis: 1, noShadow: 1 }); } } },
+  capture_bridge: { bg: ['#2c3560', '#e39a62'], camf(u) { const s = ease(u); return { e: [9 - s * 4, 7 - s * 1.5, 19 - s * 2], c: [0, 1.4, -3] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#5f7048'); box(0, 0.02, -3, 80, 0.06, 8, '#2b5c86'); for (let i = 0; i < 14; i++) box(-18 + ((i * 5.1 + t) % 36), 0.07, -6 + (i % 5) * 1.5, 1.6, 0.02, 0.08, '#8fc1de', { noShadow: 1 });
+      box(0, 1.2, -3, 3.4, 0.3, 11, '#8d8a80'); for (const k of [-1, 1]) { box(k * 1.6, 2.2, -3, 0.12, 0.12, 11, '#5c5a52'); for (let i = 0; i < 6; i++) box(k * 1.6, 1.75, -8 + i * 2, 0.12, 1, 0.12, '#5c5a52'); } for (const z of [-6, 0]) box(0, 0.5, z, 2.6, 1.2, 0.6, '#77756c'); for (const z of [3.6, -9.6]) { push(M(T(0, 0.66, z), RX(z > 0 ? 0.5 : -0.5))); box(0, 0, 0, 3.4, 0.25, 2.8, '#8d8a80'); pop(); }
+      for (let i = 0; i < 6; i++) { const z = 9 + i * 1.5 - q * 13; const y = z > 5 ? 0 : z > 2.5 ? (5 - z) / 2.5 * 1.35 : 1.35; para({ x: i % 2 ? 0.8 : -0.8, y, z, ry: Math.PI, s: 0.95, t: t + i, pose: 'run', kit: 'olive', seed: i * 2.1 }); }
+      for (let i = 0; i < 3; i++) { const f = clamp(q * 3 - 1.4 - i * 0.3); push(M(T(-2.5 + i * 2.5, 0, -12 - i), RZ(1.5 * f))); foe({ s: 0.95, t, pose: f > 0 ? 'idle' : 'hold', seed: i }); pop(); if (f === 0) tracer(-2.5 + i * 2.5, 1.5, -11.5, 0, 1.8, 6, (t * 2 + i * 0.3) % 1, 1.4); }
+      for (let i = 0; i < 9; i++) tree(-18 + i * 4.5, -20 - (i % 2) * 2, 1.4, t); if (o.sign && q > 0.3) popSign(u, d * 0.3, 0, 6.2, -3, 4.6, 1.3, [o.sign], '#b71c1c', '#ffffff', {}); } },
+  // generic defence of a post: hero officer (optional plaster arm), attackers running in
+  defense: { bg: ['#6f8fb8', '#e2cfa2'], camf(u, t, o) { const s = ease(u), sh = Math.sin(t * 31) * 0.05; return o.hero ? { e: [6 - s * 4 + sh, 3.6 + sh, 13 - s * 2], c: [0, 1.6, -3] } : o.wave ? { e: [-6 + s * 4, 6.5, 19 - s * 2], c: [0, 1.4, -9] } : { e: [7 - s * 9 + sh, 4.8 + sh, 17], c: [0, 1.6, -6] }; },
+    fn(u, t, d, o) { const q = clamp(u / d), n = o.n || 14, night = o.night; box(0, -0.2, 0, 140, 0.4, 140, o.ground || '#a3a868'); if (night) { starsT(t); moonT(-9, 24, -50); } if (o.mtn) { ridge(1); for (let i = 0; i < 6; i++) tree(-13 + i * 5.4, -24 - (i % 2) * 3, 1.3, t); }
+      if (o.bridge) { box(0, 0.02, -2.5, 80, 0.06, 5, '#1d3f60'); box(0, 0.6, -2.5, 3.4, 0.3, 8, '#77756c'); for (const k of [-1, 1]) box(k * 1.6, 1.3, -2.5, 0.12, 0.12, 8, '#4c4a44'); }
+      sandbag(0, 2, 11); for (let i = 0; i < 5; i++) { const x = -4.4 + i * 2.2; if (o.hero && i === 2) continue; para({ x, z: 3.2, ry: Math.PI, s: 1.05, t: t + i, pose: 'hold', kit: 'olive', seed: i * 2.2 }); flash(x, 1.75, 1.7, t + i * 0.6, 0.8); }
+      if (o.hero) { const hx = Math.sin(t * 0.5) * 1.6; para({ x: hx, z: 4.2, ry: 0.15, s: 1.2, t, pose: o.plaster ? 'idle' : 'hold', kit: 'olive', seed: 5 }); if (o.plaster) plasterArm(hx, 4.2, 0, 1.2, 0.15); }
+      const cols = 6; for (let i = 0; i < n; i++) { const r = Math.floor(i / cols), x = -6.5 + (i % cols) * 2.6 + (r % 2) * 1.1, z = (o.near ? -8 : -15) - r * 3 + q * (o.near ? 3 : 6); const dn = (i * 7) % 5 === 0 && q > 0.35; push(M(T(x, dn ? 0.25 : 0, z), dn ? RZ(1.5) : I())); foe({ s: 0.95, t: t * 1.1 + i, pose: dn ? 'idle' : i % 3 ? 'run' : 'hold', seed: i * 1.3 }); pop(); }
+      for (let i = 0; i < 8; i++) { const p = (t * 2.2 + i * 0.13) % 1, zz = (o.near ? -7 : -14) + q * 5; if (i % 2) tracer(-4.4 + (i % 5) * 2.2, 1.7, 1.5, -6 + i * 1.7, 1.2, zz, p, 1.6); else tracer(-6 + i * 1.8, 1.4, zz, -4.4 + ((i + 1) % 5) * 2.2, 1.6, 1.5, p, 1.6); }
+      if (o.mortar) for (let i = 0; i < 3; i++) { const ph = (t * 0.6 + i * 0.33) % 1; const x = -4.5 + i * 4.5, z = -3 - (i % 2) * 2; if (ph < 0.4) fire(x, 0.1, z, t + i, 1 + ph * 2); for (let k = 0; k < 6; k++) ball(x + Math.sin(k * 1.1) * ph * 2.4, ph * (3 + k % 3) + 0.2, z, 0.4, 0.4, 0.4, '#5f5138', { noShadow: 1, alpha: 1 - ph }); }
+      if (o.sign) popSign(u, 1.0, 0, 5.2, 0, 5, 1.2, [o.sign], '#b71c1c', '#ffffff', {}); } },
+  airfield: { bg: ['#6f9ccf', '#efe0c0'], camf(u) { const s = ease(u); return { e: [8 - s * 5, 8 - s * 2, 23 - s * 3], c: [0, 2, -6] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); box(0, -0.2, 0, 160, 0.4, 160, '#97a56a'); ridge(1); box(0, 0.02, -10, 7, 0.05, 60, '#55575b'); for (let i = 0; i < 12; i++) box(0, 0.06, 14 - i * 5, 0.3, 0.02, 2, '#eeeeee', { noShadow: 1 }); building(-6, -4, 3.4, 2.6, 4, '#b7ae95');
+      const z = -24 + ease(q) * 22, y = 1.3 + (1 - ease(clamp(q * 1.4))) * 5; bigPlane(0, y, z, 0, 0.5, 0.06 * (1 - q), '#8d9679'); for (let i = 0; i < 5; i++) para({ x: 4.2 + (i % 2) * 1.2, z: 5 - i * 2.2, ry: -0.4, s: 1, t: t + i, pose: 'walk', kit: 'olive', seed: 70 + i });
+      if (o.sign) popSign(u, 0.6, 0, 6.6, 0, 6.6, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+  precision_strike: { bg: ['#4f86c8', '#d6e4f2'], camf(u, t, o) { const s = ease(u), sh = o.hit && u > 0.5 ? Math.sin(t * 33) * 0.12 : 0; return { e: [9 - s * 5 + sh, 15 + s * 2 + sh, 24 - s * 3], c: [0, 13, -10] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); snowG(0, 0, 160, 160, '#dfe8f1'); mtn(0, -10, 17, 9, 2, 0.3); mtn(-15, -26, 17, 9, 1, 1); mtn(15, -24, 18, 9, 3, 0.5); ridge(0); ball(0, 11, -9, 9, 4, 6, '#c9d3de'); bunker(-1.8, 12.4, -8, 2.4, 1.4, 1.8); bunker(1.4, 12.5, -8.4, 2.4, 1.4, 1.8);
+      fighter(-7 + q * 14, 20.5, -12, Math.PI / 2, 1.1, '#7f8d9b', -0.25, 0, { ind: 1, delta: true });
+      const hitAt = o.hit ? 0.35 : 0.85, p = clamp(q / hitAt); if (p < 1) { const bx = -4 + p * 4, by = 19.5 - p * p * 6; push(M(T(bx, by, -9.5), RZ(-0.9 - p * 0.5))); cyl(0, 0, 0, 0.2, 1.4, '#4a5548'); draw(G.cone, M(T(0, 0.95, 0), S(0.4, 0.5, 0.4)), '#c9a227'); box(0, -0.6, 0, 0.9, 0.35, 0.06, '#4a5548'); pop(); const lx = -7 + q * 14; const A = [lx, 20.2, -12], Bq = [0, 13.6, -8], L = Math.hypot(A[0] - Bq[0], A[1] - Bq[1], A[2] - Bq[2]); push(M(T((A[0] + Bq[0]) / 2, (A[1] + Bq[1]) / 2, (A[2] + Bq[2]) / 2), RY(Math.atan2(Bq[0] - A[0], Bq[2] - A[2])), RX(-Math.atan2(Bq[1] - A[1], Math.hypot(Bq[0] - A[0], Bq[2] - A[2]))))); box(0, 0, 0, 0.04, 0.04, L, '#ff3030', { emis: 1, noShadow: 1, alpha: 0.75 }); pop(); }
+      else { fire(-1.8, 13, -7, t, 1.8); fire(1.4, 13.2, -7, t + 0.5, 1.6); const b = clamp((q - hitAt) * 4); if (b < 1) ball(0, 14, -7, 2 + b * 7, 2 + b * 6, 2 + b * 6, '#ffcf6a', { emis: 1, noShadow: 1, alpha: 1 - b }); for (let i = 0; i < 10; i++) { const r = ((q - hitAt) * 3 + i * 0.07) % 1; ball(Math.sin(i * 2.4) * r * 5, 13.5 + Math.sin(r * 3) * 3, -7 + Math.cos(i * 2.4) * r * 2, 0.5, 0.5, 0.5, '#6a6a70', { noShadow: 1 }); } } } },
+  island_town: { bg: ['#060b22', '#3a4878'], camf(u) { const s = ease(u); return { e: [9 - s * 6, 8 - s, 24 - s * 3], c: [0, 2, -4] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); sea('#16406a'); starsT(t); moonT(-9, 22, -60); ball(0, -0.5, -6, 24, 2.2, 16, '#d8c592'); for (let i = 0; i < 9; i++) building(-6.4 + (i % 5) * 3.1, -9 + Math.floor(i / 5) * 3.6, 2, 2 + (i * 5) % 4 * 0.8, 2, ['#e0d2b4', '#b8cfd0', '#d9b89a'][i % 3]); for (let i = 0; i < 6; i++) palm(-7.5 + i * 3, 0.5, 0.2 + (i % 2), t);
+      if (o.fire) { fire(-3.3, 3, -8, t, 1.3); fire(3.2, 3.4, -5, t + 1, 1.1); } if (o.foes) for (let i = 0; i < 7; i++) { foe({ x: -4.5 + i * 1.5, y: 0.5, z: 0.5 + (i % 2) * 1.1 - q, ry: Math.PI, s: 0.95, t: t + i, pose: 'run', seed: i * 2 }); if (i % 3 === 0) flash(-4.5 + i * 1.5, 2, -0.6, t + i, 0.9); }
+      if (o.boats) for (let i = 0; i < 3; i++) { const bx = -3.2 + i * 3.2, bz = 12 - q * 8 + (i % 2) * 2; push(M(T(bx, 0.1 + Math.sin(t * 2 + i) * 0.08, bz))); box(0, 0.2, 0, 1.5, 0.6, 3.6, '#8a6a42'); draw(G.cone, M(T(0, 0.2, -2.3), RX(-Math.PI / 2), S(1.5, 1.2, 0.6)), '#8a6a42'); for (let k = 0; k < 3; k++) para({ x: k % 2 ? 0.3 : -0.3, y: -0.2, z: -1 + k, ry: Math.PI, s: 0.85, t: t + k, pose: 'hold', kit: 'olive', seed: i * 4 + k }); pop(); }
+      if (o.sign) popSign(u, 0.4, 0, 7.4, 0, 5.6, 1.4, [o.sign], '#b71c1c', '#ffffff', {}); } },
+  island_landing: { bg: ['#050a1e', '#2d3f6c'], camf(u) { const s = ease(u); return { e: [7 - s * 4, 5 + s, 21 - s * 2], c: [0, 2.4, -6] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); sea('#123a60'); starsT(t); moonT(9, 24, -60); box(0, -0.02, -14, 13, 0.4, 60, '#cdbb8a'); box(0, 0.2, -14, 5, 0.05, 58, '#3a3c42'); for (let i = 0; i < 14; i++) for (const k of [-2.8, 2.8]) ball(k, 0.35, 14 - i * 4, 0.2, 0.2, 0.2, '#ffe9a0', { emis: 1, noShadow: 1 }); for (let i = 0; i < 6; i++) for (const k of [-5, 5]) palm(k, 0.2, 2 - i * 6, t);
+      const z = -32 + ease(q) * 30, y = 1.7 + (1 - ease(clamp(q * 1.5))) * 7; bigPlane(0, y, z, 0, 0.7, 0.08 * (1 - q), '#8d979f'); for (const k of [-0.7, 0.7]) ball(k, y - 0.3, z + 3.4, 0.35, 0.35, 0.35, '#fff6cc', { emis: 1, noShadow: 1 });
+      if (q > 0.55) for (let i = 0; i < 4; i++) para({ x: (i % 2 ? 1 : -1) * (1.8 + (q - 0.55) * 2), y: 0.2, z: 3 + i * 1.3, ry: i % 2 ? 1 : -1, s: 1, t: t + i, pose: 'run', kit: 'olive', seed: i }); } },
+  sea_battle: { bg: ['#6f9ccf', '#e9dcc0'], camf(u) { const s = ease(u); return { e: [8 - s * 6, 6, 24 - s * 2], c: [0, 2, -8] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); sea('#2c6aa3'); ball(6, -1, -36, 50, 7, 14, '#6f8c4a'); box(0, 0, -28, 60, 0.3, 4, '#dcc998'); for (let i = 0; i < 12; i++) { const a = (i * 4.7 + t * 1.5) % 26 - 13; box(a, -0.08, -20 + (i * 3) % 26, 2, 0.03, 0.12, '#bfe0f2', { noShadow: 1 }); }
+      for (let i = 0; i < 2; i++) { const x = -2.6 + i * 5, z = 3 - i * 4; shipGrey(x, z, Math.PI + 0.25 - i * 0.5, 0.62, t + i, '#8b949d'); if (((t * 0.9 + i * 0.5) % 1) < 0.15) flash(x, 1.6, z - 3, t, 2); const p = (t * 0.9 + i * 0.5) % 1; tracer(x, 1.5, z - 3, 0.5, 1.6, -17, p, 2); }
+      const ez = -17 - ease(clamp(q * 1.2)) * 6; shipGrey(0.5, ez, 1.35, 0.75, t + 3, '#a8a08c'); if (q > 0.2) fire(-1.2, 1.8, ez + 1, t, 1.5); if (q > 0.45) fire(2, 2, ez + 1, t + 1, 1.3); for (let i = 0; i < 3; i++) { const ph = (t * 0.8 + i * 0.33) % 1; ball(-3 + i * 3.5, ph * 3, -13 - i, 0.6 + ph, 2.2 * Math.sin(ph * 3.14), 0.6 + ph, '#eaf5fc', { noShadow: 1, alpha: 0.7 * (1 - ph) }); } } },
+  missile_launch: { bg: ['#3e6aa8', '#f0cf9a'], camf(u) { const s = ease(u); return { e: [8 - s * 3, 4 + s * 5, 23], c: [0, 4 + s * 7, -3] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#a8a06a'); box(0, -0.15, -40, 160, 0.4, 40, '#2f6fa8'); for (let i = 0; i < 6; i++) palm(-12 + i * 5, 0, -15, t); for (const x of o.two ? [-2.6, 2.6] : [0]) { launcher(x, -1, 0.15, 1); const st = x > 0 ? 0.35 : 0.15, p = clamp((q - st) / (1 - st)); if (p > 0) { const y = 4.5 + p * p * 22; missile(x, y, -3.8, t, 1.1, 'up'); for (let i = 0; i < 12; i++) { const r = i / 12; ball(x + Math.sin(i * 2 + t) * 0.5, 1.5 + r * (y - 4), -3.8, 1.2 + (1 - r) * 1.6, 1.2 + (1 - r), 1.4 + (1 - r), '#e8e4dc', { noShadow: 1, emis: 0.3, alpha: 0.6 }); } for (let i = 0; i < 8; i++) { const r = (t * 0.6 + i / 8) % 1; ball(x + Math.cos(i * 0.8) * r * 4, 0.6, -3.6 + Math.sin(i * 0.8) * r * 3, 1.6 + r, 1.2, 1.6 + r, '#d8d0c0', { noShadow: 1, alpha: 0.6 * (1 - r) }); } } } } },
+  missile_sea: { bg: ['#4a7fc0', '#e9d6b0'], camf(u, t, o) { const s = ease(u); return o.hit ? { e: [8 - s * 2, 4, 18], c: [0, 1.6, -10] } : { e: [4 - s * 7, 2.2 + s * 0.8, 10], c: [0, 1.3, -6] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); sea('#1f5f96'); sunT(8, 8, -90, '#ffe3a0'); for (let i = 0; i < 26; i++) { const z = -60 + ((i * 7.3 + (o.hit ? t * 3 : t * 46)) % 75); box(-9 + (i * 5.3) % 18, -0.07, z, 0.14, 0.03, 3, '#a9d4ee', { noShadow: 1 }); }
+      const hitAt = 0.55; if (!o.hit) { missile(Math.sin(t * 2) * 0.15, 1.3 + Math.sin(t * 3) * 0.08, 0, t, 0.9); for (let i = 0; i < 10; i++) { const p = (i + (t * 5) % 1) / 10; for (const k of [-1, 1]) ball(k * (0.4 + p * 1.6), 0.1 + p * 0.3, 2 + p * 10, 0.6 + p, 0.5 + p * 0.5, 1, '#eaf6ff', { noShadow: 1, alpha: 0.55 * (1 - p) }); ball(0, 1.3, 3 + p * 12, 0.5 + p, 0.5 + p, 0.8 + p, '#dcdcdc', { noShadow: 1, alpha: 0.5 * (1 - p) }); } }
+      else { shipGrey(0, -18, 1.4, 0.95, t, '#80766a'); if (q < hitAt) missile(0.3, 1.5, 8 - (q / hitAt) * 25, t, 0.9); else { const b = clamp((q - hitAt) * 4); if (b < 1) ball(0, 2, -16, 2 + b * 9, 2 + b * 8, 4, '#ffcf6a', { emis: 1, noShadow: 1, alpha: 1 - b }); fire(-2.4, 1.8, -16.5, t, 2); fire(0.4, 2.2, -16.5, t + 0.5, 2.4); fire(3, 1.6, -16.5, t + 1, 1.8); } } } },
+  two_rivers: { bg: ['#1f3558', '#d8b98a'], camf(u) { const s = ease(u); return { e: [0, 17 - s * 3, 21 - s * 2], c: [0, 1, -2] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#5f7f4a'); const river = (sx, c) => { for (let i = 0; i < 30; i++) { const r = i / 29; if (r > q * 2.2) break; const x = sx * (6.5 - r * 5.6) + Math.sin(i * 0.55) * 0.7, z = -13 + r * 13; push(M(T(x, 0.04 + i * 0.001, z))); draw(G.cyl, M(S(1.7, 0.08, 1.7)), c); pop(); if ((i + (t * 8 | 0)) % 6 === 0) ball(x, 0.12, z, 0.5, 0.06, 0.2, '#e9f6ff', { noShadow: 1, emis: 0.6 }); } }; river(-1, '#2f7fc0'); river(1, '#3f9fb0'); for (let i = 0; i < 8; i++) { tree(-4 + (i % 4) * 2.6, -10 - Math.floor(i / 4) * 3, 1, t); }
+      if (q > 0.4) { const p = back((q - 0.4) * 3); push(M(T(0, 2.4, 3), S(p, p, p), RY(t * 0.8))); missile(0, 0, 0, t, 0.75, 'up', 0); pop(); }
+      popSign(u, 1.4, -2.1, 3.2, -6, 4.4, 1.3, ['ब्रह्मपुत्र'], '#14141c', '#ffd54f', { border: '#ffd54f' }); popSign(u, 2.6, 2.1, 1.5, -2, 4.4, 1.3, ['मोस्कवा'], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+  platforms: { bg: ['#4a7fc0', '#e6d3ac'], camf(u) { const s = u * 4 % 1; return { e: [7 - ease(u) * 4, 5, 20], c: [0, 3, -3] }; },
+    fn(u, t, d, o) { const q = clamp(u / d) * 4, k = Math.min(3, q | 0), p = q - k; if (k === 0) { flatG('#b0a56f'); launcher(0, -2, 0.3, 1); } else { sea('#1f5f96'); for (let i = 0; i < 12; i++) box(-9 + (i * 4.7 + t * 2) % 18, -0.07, -16 + (i * 3) % 22, 1.6, 0.03, 0.1, '#a9d4ee', { noShadow: 1 }); }
+      if (k === 1) shipGrey(0, -3, 0.9, 0.85, t); if (k === 2) { push(M(T(0, -0.1, -3), RY(0.9))); push(M(RX(Math.PI / 2))); cyl(0, 0, 0, 1.1, 9, '#2b3138'); pop(); ball(0, 0, 4.5, 2.2, 2.2, 2.6, '#2b3138'); box(0, 1.6, 0.4, 0.7, 1.6, 2, '#2b3138'); pop(); }
+      if (k < 3) { const y = 3 + p * p * 16; missile(0, y, -3.6, t, 0.8, 'up'); for (let i = 0; i < 8; i++) ball(Math.sin(i * 2 + t) * 0.4, 1 + (i / 8) * (y - 2.4), -3.6, 1.4, 1.2, 1.4, '#eae6de', { noShadow: 1, emis: 0.3, alpha: 0.6 }); }
+      else { cloudsBy(t, 5, 16); fighter(0, 6, -2, Math.PI - 0.6, 1.1, '#8a9aa8', 0.15, 0, { ind: 1 }); push(M(T(-1.2 - p * 4, 4.6 - p * 0.8, -3 - p * 10), RY(-0.6))); missile(0, 0, 0, t, 0.5, 'z', p > 0.15 ? 1 : 0); pop(); }
+      sign(0, 8.3, -3, 2.9, 0.85, [['ज़मीन', 'जहाज़', 'पनडुब्बी', 'सुखोई'][k]], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+  rappel: { bg: ['#04060d', '#26304e'], camf(u) { const s = ease(u); return { e: [6 - s * 4, 5 + s * 2, 21 - s * 4], c: [0, 5.6, -4] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#23262c'); starsT(t); box(0, 5, -8, 11, 10, 4, '#8f8878'); for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) box(-3.9 + c * 2.6, 1.4 + r * 2.4, -5.97, 1.3, 1.3, 0.06, (r + c) % 3 ? '#22262e' : '#ffd88a', { emis: (r + c) % 3 ? 0 : 0.8, noShadow: 1 }); box(0, 10.2, -8, 11.6, 0.4, 4.6, '#6d685c');
+      for (let i = 0; i < 4; i++) { const x = -3.9 + i * 2.6, y = 8.2 - ((q * 7 + i * 1.3) % 6.6); rope(x, -5.0, 0, 10.4); push(M(T(x, y, -4.7), RX(-0.12))); para({ ry: Math.PI, s: 1.05, t: t + i, pose: 'hold', kit: 'black', seed: i * 3 }); pop(); }
+      push(M(T(Math.sin(t * 0.6) * 0.6, 14.4, -7))); ball(0, 0, 0, 2.2, 1.8, 4.6, '#3a4450'); box(0, 0.3, -3.2, 0.5, 0.5, 4, '#3a4450'); push(M(T(0, 1.1, 0), RY(t * 22))); box(0, 0, 0, 9, 0.06, 0.35, '#15181c'); pop(); pop(); for (let i = 0; i < 3; i++) para({ x: -2.6 + i * 2.6, z: 2, ry: 0.3 * (i - 1), s: 1.1, t: t + i, pose: 'hold', kit: 'black', seed: 40 + i }); } },
+  obstacle: { bg: ['#ff9a5a', '#ffe0b0'], camf(u) { const s = ease(u); return { e: [8 - s * 5, 4, 17 - s * 2], c: [0, 2, -2] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); flatG('#a8925f'); sunT(-9, 6, -60, '#ffcf80'); for (let i = 0; i < 8; i++) tree(-15 + i * 4.5, -18, 1.4, t); box(0, 1.6, -5, 9, 3.2, 0.5, '#8a6a44'); for (let i = 0; i < 4; i++) box(0, 0.4 + i * 0.8, -4.7, 9.1, 0.08, 0.06, '#5f452a');
+      for (let i = 0; i < 4; i++) { const p = (t * 0.28 + i * 0.25) % 1, x = -3.3 + i * 2.2; if (p < 0.45) para({ x, z: 8 - (p / 0.45) * 12.2, ry: Math.PI, s: 1, t: t + i, pose: 'run', kit: 'olive', seed: i * 3 }); else if (p < 0.85) para({ x, y: (p - 0.45) / 0.4 * 2.9, z: -4.3, ry: Math.PI, s: 1, t: t + i, pose: 'climb', kit: 'olive', seed: i * 3 }); else para({ x, y: 3 - (p - 0.85) * 12, z: -6.2, ry: Math.PI, s: 1, t: t + i, pose: 'climb', kit: 'olive', seed: i * 3 }); }
+      for (let i = 0; i < 2; i++) { const x = i ? 4 : -4; push(M(T(x, 0.45, 4 - ((t * 0.8 + i * 2) % 5)), RY(Math.PI), RX(1.5708))); para({ s: 0.95, t: t * 1.2 + i, pose: 'crawl', kit: 'olive', seed: 20 + i }); pop(); } if (o.sign) popSign(u, 0.5, 0, 5.6, -4, 6, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+  shoot_range: { bg: ['#5b7fb0', '#efd9b0'], camf(u) { const s = ease(u); return { e: [5 - s * 3, 3.4, 10], c: [0, 1.6, -6] }; },
+    fn(u, t, d, o) { flatG('#9c915f'); box(0, 2, -18, 26, 4, 2, '#8a7650'); for (let i = 0; i < 5; i++) { const x = -4.4 + i * 2.2 + Math.sin(t * 1.4 + i) * 0.7, hit = Math.sin(t * 2 + i * 1.7) > 0.55; push(M(T(x, 0, -13), RX(hit ? -1.1 : 0))); cyl(0, 0.6, 0, 0.06, 1.2, '#5f452a'); box(0, 1.7, 0, 0.9, 1.3, 0.08, '#e8e2d2'); ball(0, 1.8, 0.06, 0.5, 0.5, 0.05, '#c62828'); pop(); }
+      for (let i = 0; i < 3; i++) { const x = -2.6 + i * 2.6; para({ x, z: 1.5 - (i % 2), ry: Math.PI, s: 1.1, t: t + i, pose: 'hold', kit: 'black', seed: i * 4 }); flash(x, 1.85, 0 - (i % 2), t + i * 0.7, 0.8); tracer(x, 1.85, -0.2, -2.2 + i * 2.2, 1.7, -13, (t * 2.4 + i * 0.3) % 1, 1.4); } } },
+  desert_down: { bg: ['#6f9ccf', '#efd9ae'], camf(u) { const s = ease(u); return { e: [7 - s * 4, 6 - s, 17 - s * 2], c: [0, 1, -3] }; },
+    fn(u, t, d, o) { const q = clamp(u / d); sandG('#d6c29a'); dune(-12, -20, 9, 2); dune(12, -22, 10, 2.4); for (let i = 0; i < 6; i++) { push(M(T(-5 + i * 2, 0.25, -9 - (i % 2) * 2), RZ((i % 2 ? 1 : -1) * 1.5))); foe({ s: 0.95, t: 0, pose: 'idle', seed: i }); pop(); }
+      for (let i = 0; i < 4; i++) foe({ x: -2.4 + i * 1.6, z: -2, ry: 0, s: 1, t: t + i, pose: 'cheer', seed: 30 + i }); for (let i = 0; i < 3; i++) para({ x: -2.6 + i * 2.6, z: 2.6, ry: Math.PI, s: 1.1, t: t + i, pose: 'hold', kit: 'olive', seed: 20 + i }); } },
 });

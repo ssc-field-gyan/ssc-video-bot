@@ -37,7 +37,7 @@ while len(segs) < N:  # too few pauses: split the longest segment in half
     k = max(range(len(segs)), key=lambda k: segs[k][1] - segs[k][0]); a, b = segs[k]; m = (a + b) / 2; segs[k:k + 1] = [[a, m], [m, b]]
 # group the M speech segments into N lines (in order) so each line's length matches its share of characters
 M = len(segs); chars = [max(1, len(l.replace(' ', ''))) for _, l in lines]; speech = sum(b - a for a, b in segs)
-exp = [speech * c / sum(chars) for c in chars]
+exp = [speech * c / sum(chars) + 0.4 * lines[i][1].rstrip('।?').count(',') + 0.4 * lines[i][1].rstrip('।?').count('?') for i, c in enumerate(chars)]
 INF = 1e18; best = [[INF] * (M + 1) for _ in range(N + 1)]; arg = [[0] * (M + 1) for _ in range(N + 1)]; best[0][0] = 0
 for i in range(1, N + 1):
     for j in range(i, M - (N - i) + 1):
@@ -45,7 +45,7 @@ for i in range(1, N + 1):
             if best[i - 1][k] >= INF: continue
             dd = segs[j - 1][1] - segs[k][0]
             gap = (segs[j][0] - segs[j - 1][1]) if j < M else 1.0
-            c = best[i - 1][k] + ((dd - exp[i - 1]) / max(exp[i - 1], 0.4)) ** 2 - 0.6 * min(gap, 1.0)
+            c = best[i - 1][k] + 2.5 * __import__('math').log(max(dd, 0.1) / max(exp[i - 1], 0.4)) ** 2 - 2.0 * min(gap, 0.9)
             if c < best[i][j]: best[i][j] = c; arg[i][j] = k
 j = M; groups = []
 for i in range(N, 0, -1):

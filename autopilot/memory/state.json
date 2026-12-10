@@ -278,7 +278,79 @@
     9,
     10
    ],
-   "videos": {},
+   "videos": {
+    "1": {
+     "slug": "tangail-airdrop-1971",
+     "status": "sent_for_approval",
+     "file": "Tangail_Airdrop_1971.mp4",
+     "yt_title": "Tangail Airdrop 1971: दुश्मन के पीछे उतरे 750 पैरा | Indian Army #shorts",
+     "description": "11 दिसंबर 1971: 2 पैरा के करीब 750 जवान टंगाइल में उतरे और पूंगली पुल पर कब्ज़ा किया।\nSources: Wikipedia (Tangail Airdrop), PIB\n#TangailAirdrop #1971War #ParaRegiment #IndianArmy #VijayDiwas #Shorts #GyanField",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Tangail_Airdrop_1971.mp4"
+    },
+    "2": {
+     "slug": "nirmaljit-sekhon-1971",
+     "status": "picked",
+     "file": "Nirmaljit_Sekhon_1971.mp4",
+     "yt_title": "1 Gnat vs 6 Sabre: निर्मलजीत सिंह सेखों, परमवीर चक्र #shorts",
+     "description": "14 दिसंबर 1971, श्रीनगर: फ़्लाइंग ऑफ़िसर सेखों ने अकेले छह सेबर जेट का सामना किया। वायुसेना के इकलौते परमवीर चक्र विजेता।\nSources: Wikipedia (Nirmal Jit Singh Sekhon), The Tribune\n#NirmalJitSekhon #IndianAirForce #ParamVirChakra #1971War #Shorts #GyanField"
+    },
+    "3": {
+     "slug": "arun-khetarpal-1971",
+     "status": "picked",
+     "file": "Arun_Khetarpal_1971.mp4",
+     "yt_title": "अरुण खेत्रपाल: 21 साल, जलता टैंक, \"नहीं सर\" | PVC 1971 #shorts",
+     "description": "16 दिसंबर 1971, बसंतर: सेकंड लेफ़्टिनेंट अरुण खेत्रपाल, पूना हॉर्स, परमवीर चक्र (मरणोपरांत)।\nSources: Wikipedia (Arun Khetarpal)\n#ArunKhetarpal #Basantar #ParamVirChakra #IndianArmy #VijayDiwas #Shorts #GyanField"
+    },
+    "4": {
+     "slug": "goa-liberation-1961",
+     "status": "picked",
+     "file": "Goa_Liberation_1961.mp4",
+     "yt_title": "Operation Vijay 1961: गोवा 36 घंटे में आज़ाद | History #shorts",
+     "description": "18-19 दिसंबर 1961: 451 साल का पुर्तगाली राज ख़त्म, गोवा भारत का हिस्सा बना।\nSources: Wikipedia (Annexation of Goa), The Week\n#Goa #OperationVijay #GoaLiberationDay #IndianArmy #IndianNavy #Shorts #GyanField"
+    },
+    "5": {
+     "slug": "operation-safed-sagar-1999",
+     "status": "waiting_voice",
+     "file": "Operation_Safed_Sagar_1999.mp4",
+     "yt_title": "Operation Safed Sagar: कारगिल में वायुसेना | Tiger Hill #shorts",
+     "note": "Gemini TTS daily free quota exhausted ~06:50 IST 10 Dec; resets ~13:35 IST. story.json ready: generate voice, strip any spoken style prefix, build."
+    },
+    "6": {
+     "slug": "operation-cactus-1988",
+     "status": "picked",
+     "file": "Operation_Cactus_1988.mp4",
+     "yt_title": "Operation Cactus 1988: मालदीव को भारत ने कैसे बचाया #shorts",
+     "description": "3 नवंबर 1988: मालदीव में तख़्तापलट की कोशिश और भारत के पैरा जवानों का ऑपरेशन।\nSources: Wikipedia (1988 Maldives coup attempt), Deccan Herald\n#OperationCactus #Maldives #IndianArmy #IndianNavy #ParaRegiment #Shorts #GyanField"
+    },
+    "7": {
+     "slug": "nsg-black-cat",
+     "status": "picked",
+     "file": "NSG_Black_Cat.mp4",
+     "yt_title": "NSG Black Cat Commando कैसे बनते हैं? | Special Forces #shorts",
+     "description": "NSG में सीधी भर्ती नहीं होती। मानेसर की ट्रेनिंग, 70-80% बाहर, और 26/11 की कहानी।\nSources: Wikipedia (National Security Guard), Drishti IAS\n#NSG #BlackCat #SpecialForces #ArmyTraining #Commando #Shorts #GyanField"
+    },
+    "8": {
+     "slug": "somnath-sharma-1947",
+     "status": "waiting_voice",
+     "file": "Somnath_Sharma_1947.mp4",
+     "yt_title": "मेजर सोमनाथ शर्मा: पहला परमवीर चक्र | Badgam 1947 #shorts",
+     "note": "Gemini TTS daily free quota exhausted ~06:50 IST 10 Dec; resets ~13:35 IST. story.json ready: generate voice, strip any spoken style prefix, build."
+    },
+    "9": {
+     "slug": "brahmos-missile",
+     "status": "picked",
+     "file": "BrahMos_Missile.mp4",
+     "yt_title": "BrahMos Missile: नाम दो नदियों पर क्यों? | Indian Defence #shorts",
+     "description": "आवाज़ से करीब 3 गुना तेज़ ब्रह्मोस: ब्रह्मपुत्र + मोस्कवा, भारत और रूस की साझा मिसाइल।\nSources: Wikipedia (BrahMos), Gulf News\n#BrahMos #IndianDefence #Missile #DRDO #IndianArmy #Shorts #GyanField"
+    },
+    "10": {
+     "slug": "sardar-post-1965",
+     "status": "waiting_voice",
+     "file": "Sardar_Post_1965.mp4",
+     "yt_title": "Sardar Post 1965: CRPF vs पूरी ब्रिगेड | शौर्य दिवस #shorts",
+     "note": "Gemini TTS daily free quota exhausted ~06:50 IST 10 Dec; resets ~13:35 IST. story.json ready: generate voice, strip any spoken style prefix, build."
+    }
+   },
    "last_update_id": 40,
    "skipped": []
   }
