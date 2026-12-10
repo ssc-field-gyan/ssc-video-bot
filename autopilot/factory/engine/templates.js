@@ -87,7 +87,7 @@ const TPL = {
     fn(u, t, d, o) { nightGround(); starsT(t); ridge(3); sandbag(0, -3, 14); const N = o.names || [];
       for (let i = 0; i < 4; i++) para({ x: -6 + i * 4, z: -4.2, ry: 0, s: 1.1, t: t + i, pose: 'idle', kit: o.kit || 'white', seed: 9 + i });
       N.forEach((n, i) => { const t0 = n.at; const step = clamp((u - t0 + 0.2) / 1.1); const x = (i - (N.length - 1) / 2) * 2.6;
-        para({ x, z: -2 + ease(step) * 3, ry: 0, s: 1.3, t: t * 1.1 + i, pose: step > 0 && step < 1 ? 'walk' : 'hold', kit: o.kit || 'white', seed: i * 3.1 });
+        para({ x, z: -2 + ease(step) * 3, ry: 0, s: 1.3, t: t * 1.1 + i, pose: step > 0 && step < 1 ? 'walk' : o.plaster ? 'idle' : 'hold', kit: o.kit || 'white', seed: i * 3.1 }); if (o.plaster && i === 0) plasterArm(x, -2 + ease(step) * 3, 0, 1.3, 0);
         popSign(u, t0, 0, 6.7 - i * 1.35, 1.2, 4.4, 1.2, n.lines, '#14141c', '#ffd54f', { border: '#ffd54f' }); }); } },
   // cover fire + two crawl to the gun nest and seize it
   crawl_grab: { bg: ['#05070f', '#2c3550'], camf(u, t) { const s = ease(u); return { e: [9 - s * 3, 4.2, 14 - s * 3], c: [0, 1.2, -5] }; },
