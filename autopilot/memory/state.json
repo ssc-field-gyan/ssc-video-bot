@@ -363,7 +363,7 @@
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
  "schedule_2026-12-10": {
-  "status": "APPROVED by owner (Claude chat 2026-12-10 00:09 IST: \"Kal bina bole tum apne time pe post karna\")",
+  "status": "APPROVED - owner 2026-12-10 08:12: post everything automatically, no OK",
   "slots": [
    {
     "time": "08:07",
@@ -371,7 +371,9 @@
     "topic": "Rezang La 1962",
     "file": "Rezang_La_1962_v2.mp4",
     "ready": true,
-    "status": "not_posted: 08:07 run found no Telegram OK (scheduled task prompt requires it); asked owner in Telegram msgs 102/103, reply 'OK Rezang La' or 'OK all 9 Dec'. Do not re-send the same reminder."
+    "status": "not_posted: 08:07 run found no Telegram OK (scheduled task prompt requires it); asked owner in Telegram msgs 102/103, reply 'OK Rezang La' or 'OK all 9 Dec'. Do not re-send the same reminder.",
+    "posted": true,
+    "posted_at": "08:22"
    },
    {
     "time": "09:07",
@@ -461,6 +463,27 @@
     "1454275014443464": "3635167709971583"
    },
    "youtube": "THROTTLED again 2026-12-10 00:46 IST (main + 2.0 tried, Zapier-side 'throttled without retry'); not retried on 5.0/19.0/20.0"
+  },
+  {
+   "date": "2026-12-10T08:20+05:30",
+   "what": "Rezang_La_1962_v2 (slot 08:07, posted by Claude chat after owner said no OK needed)",
+   "instagram_reels": [
+    "https://www.instagram.com/reel/DgwHIfMtMr9/",
+    "https://www.instagram.com/reel/DgwHKGqzojY/",
+    "https://www.instagram.com/reel/DgwHM_lqdLg/"
+   ],
+   "instagram_stories": [
+    "18355175812249405",
+    "18459218425134288",
+    "18162644521476725"
+   ],
+   "facebook_videos": {
+    "1533055376554455": "1444760937844187",
+    "1493295573863847": "1488370819912035",
+    "1393751717164816": "1141634348698297",
+    "1454275014443464": "1533763898574120"
+   },
+   "youtube": "THROTTLED (main tried 08:22)"
   }
  ]
 }

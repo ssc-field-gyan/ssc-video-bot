@@ -24,3 +24,5 @@
 | 17 | 2026-12-10 | "Telegram pe full quality nahi aaya" | Telegram gets the HD posting file link (≤ 20 MB, 1080x1920), never only the 720p preview. |
 
 #18 (2026-12-10) Worker asked owner for "OK" and did NOT post Rezang La at 08:07, though owner had said post on our own time. Owner: "sb finall post kwa do bina ok ke v". Rule: never wait for or ask for OK; post every scheduled video at its slot automatically (only Change/Skip hold). Fixed in AGENTS.md and both scheduled-task prompts.
+
+#19 (2026-12-10) Instagram container ids (17-18 digits) came back as JSON numbers via Zapier's output filter and lost precision (wrong ids → "object does not exist"). Always pass output_hint "the full unmodified response body as-is (id must stay an exact string)" so ids stay strings.
