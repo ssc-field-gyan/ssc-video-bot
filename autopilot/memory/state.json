@@ -148,7 +148,7 @@
     },
     "8": {
      "slug": "para-sf-selection",
-     "status": "sent_for_approval",
+     "status": "posted",
      "yt_title": "Special Forces: Para SF की 90 दिन की selection #shorts",
      "description": "पैरा स्पेशल फ़ोर्सेज़: सिर्फ़ वॉलंटियर, रैंक हटाकर प्रोबेशन, आगरा में पैराशूट ट्रेनिंग, मरून बेरेट और बलिदान बैज।\nSources: Wikipedia (Para (Special Forces))\n#ParaSF #SpecialForces #ArmyTraining #IndianArmy #Commando #Shorts #GyanField",
      "tags": [
@@ -380,7 +380,10 @@
     "n": "8",
     "topic": "Para SF selection",
     "file": "Para_SF_Selection.mp4",
-    "ready": true
+    "ready": true,
+    "posted": true,
+    "posted_at": "09:15",
+    "status": "posted"
    },
    {
     "time": "12:07",
@@ -487,11 +490,36 @@
     "main": "https://www.youtube.com/watch?v=89w3Rx7mFG4",
     "via": "vidIQ"
    }
+  },
+  {
+   "date": "2026-12-10T09:15+05:30",
+   "what": "Para_SF_Selection (slot 09:07)",
+   "instagram_reels": [
+    "https://www.instagram.com/reel/DgwNegjsvwu/",
+    "https://www.instagram.com/reel/DgwNey0yhm3/",
+    "https://www.instagram.com/reel/DgwNhyxBGMK/"
+   ],
+   "instagram_stories": [
+    "18161366215535039",
+    "17956629714342375",
+    "18025779191954569"
+   ],
+   "facebook_videos": {
+    "1533055376554455": "3406263229761744",
+    "1493295573863847": "1468116448811017",
+    "1393751717164816": "2556186974907579",
+    "1454275014443464": "2347727869408873"
+   },
+   "youtube": {
+    "main": "https://www.youtube.com/watch?v=c0lOfOb89X4",
+    "via": "vidIQ"
+   }
   }
  ],
  "youtube_vidiq_quota": {
   "limit_per_day": 3,
   "reset": "13:30 IST",
-  "used_2026-12-10_before_reset": 1
+  "used_2026-12-10_before_reset": 2,
+  "plan": "1 left before 13:30: keep for 12:07 Vijay Diwas; after reset do Saragarhi (oldest pending) first"
  }
 }
