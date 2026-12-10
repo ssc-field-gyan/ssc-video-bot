@@ -186,7 +186,7 @@
       "indian army",
       "history of war"
      ],
-     "status": "sent_for_approval"
+     "status": "posted_partial"
     },
     "7": {
      "slug": "vikram-batra",
@@ -475,7 +475,10 @@
     "n": "10",
     "topic": "Operation Polo 1948",
     "file": "Operation_Polo_1948.mp4",
-    "ready": true
+    "ready": true,
+    "posted": true,
+    "posted_at": "21:11",
+    "status": "partial: gyan.field reel done; rest in zapier_pending (do NOT re-post gyan.field)"
    }
   ],
   "hold": [
@@ -725,6 +728,22 @@
      "20.0"
     ]
    }
+  },
+  {
+   "date": "2026-12-10T21:11+05:30",
+   "what": "Operation_Polo_1948 (slot 21:07)",
+   "gyan_field_direct": "https://www.instagram.com/reel/Dgxf-idzETX/",
+   "instagram_media_ids": {},
+   "facebook_videos": {},
+   "youtube": {
+    "pending": [
+     "main",
+     "2.0",
+     "5.0",
+     "19.0",
+     "20.0"
+    ]
+   }
   }
  ],
  "youtube_vidiq_quota": {
@@ -829,8 +848,18 @@
     "facebook": "all 4 pages",
     "youtube": "all 5 channels",
     "note": "nothing created on Zapier yet (cap hit); gyan.field already done"
+   },
+   "Operation_Polo_1948": {
+    "instagram reel+story": [
+     "17841438693905011",
+     "17841459373750665",
+     "17841468705843588"
+    ],
+    "facebook": "all 4 pages",
+    "youtube": "all 5 channels",
+    "note": "nothing created on Zapier yet (cap); gyan.field already done"
    }
   },
-  "telegram": "owner NOT yet told on Telegram about this slot; send one message with it after reset"
+  "telegram": "owner NOT yet told on Telegram about the 19:07, 20:07 and 21:07 slots; send one message covering all three after reset. Text messages after update id 54 also unread (Zapier down)."
  }
 }
