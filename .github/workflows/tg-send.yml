@@ -1,0 +1,20 @@
+name: Telegram send video
+on:
+  push:
+    branches: [tg-send]
+permissions:
+  contents: read
+concurrency:
+  group: tg-send
+  cancel-in-progress: false
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send videos listed in queue.json to the owner chats
+        env:
+          BOT: ${{ secrets.GF_STUDIO_BOT_TOKEN }}
+          OWNERS: "7942459919,1178537259"
+        run: python3 send.py
