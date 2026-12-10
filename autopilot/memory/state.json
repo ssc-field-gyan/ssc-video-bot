@@ -161,7 +161,7 @@
     },
     "9": {
      "slug": "marcos",
-     "status": "change_requested",
+     "status": "posted",
      "yt_title": "Special Forces: MARCOS, पानी के अंदर के कमांडो #shorts",
      "description": "भारतीय नौसेना के मरीन कमांडो: 1987 में बने, ऑपरेशन कैक्टस 1988, मुंबई 26/11।\nSources: Wikipedia (MARCOS)\n#MARCOS #IndianNavy #SpecialForces #Commando #Military #Shorts #GyanField",
      "tags": [
@@ -215,7 +215,7 @@
      "change": "Bullet animation wrong (msg 39/40) -> 3D tracers fixed, re-rendering v2/v3"
     }
    },
-   "last_update_id": 40,
+   "last_update_id": 54,
    "skipped": [],
    "note": "Owner said: decide topics yourself, 10 videos/day. Today 9 (7 skipped: Yogendra just covered). Build order = picked order."
   },
@@ -380,7 +380,7 @@
      ]
     }
    },
-   "last_update_id": 40,
+   "last_update_id": 54,
    "skipped": []
   }
  },
@@ -443,7 +443,10 @@
     "n": "9",
     "topic": "MARCOS",
     "file": "MARCOS_v2.mp4",
-    "ready": true
+    "ready": true,
+    "posted": true,
+    "posted_at": "17:15",
+    "status": "posted"
    },
    {
     "time": "19:07",
@@ -644,15 +647,46 @@
      "20.0"
     ]
    }
+  },
+  {
+   "date": "2026-12-10T17:15+05:30",
+   "what": "MARCOS_v2 (slot 17:07)",
+   "instagram_reels": [
+    "https://www.instagram.com/reel/DgxEhgsNjMI/",
+    "https://www.instagram.com/reel/DgxEmDhsPX8/",
+    "https://www.instagram.com/reel/DgxEk7VteUm/"
+   ],
+   "gyan_field_direct": "https://www.instagram.com/reel/DgxEuarBQ5E/",
+   "instagram_stories": [
+    "18113469773252486",
+    "18112320590300243",
+    "18158173522530727"
+   ],
+   "facebook_videos": {
+    "1533055376554455": "1796862414942780",
+    "1493295573863847": "4540219892910116",
+    "1393751717164816": "1449232477192867",
+    "1454275014443464": "1655377475588917"
+   },
+   "youtube": {
+    "main": "https://www.youtube.com/watch?v=vUge7rQSZ18",
+    "via": "vidIQ",
+    "pending": [
+     "2.0",
+     "5.0",
+     "19.0",
+     "20.0"
+    ]
+   }
   }
  ],
  "youtube_vidiq_quota": {
   "limit_per_day": 3,
   "reset": "13:30 IST",
-  "used_since_reset_2026-12-10_13:30": 2,
-  "plan": "1 left until 13:30 IST 11 Dec; use only for MAIN when Zapier is throttled."
+  "used_since_reset_2026-12-10_13:30": 3,
+  "plan": "0 left until 13:30 IST 11 Dec. Later slots today: Zapier only; if throttled mark main pending too."
  },
- "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0.",
+ "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0.",
  "schedule_2026-12-11": {
   "status": "APPROVED - auto-post (owner 2026-12-10 08:12). Night review / Job A may reorder.",
   "day_of_videos": "2026-12-10",

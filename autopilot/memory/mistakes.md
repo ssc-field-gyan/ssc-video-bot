@@ -28,3 +28,5 @@
 #19 (2026-12-10) Instagram container ids (17-18 digits) came back as JSON numbers via Zapier's output filter and lost precision (wrong ids → "object does not exist"). Always pass output_hint "the full unmodified response body as-is (id must stay an exact string)" so ids stay strings.
 
 #20 (2026-12-10, internal) make_video.sh runs 3 renders at once and all wrote the same _page.html, so a part sometimes crashed ("init is not defined"). Fixed: page file now has the process id in its name. If a part is still missing, just re-run make_video.sh.
+
+#21 (2026-12-09 Telegram msg 54, Parliament video) "Car me wheel ka animation galt": wheels were flat discs lying on their side. Fixed: `wheel()` in templates.js stands upright and rolls with distance; use it for every vehicle. Vehicles must also stay inside the frame.

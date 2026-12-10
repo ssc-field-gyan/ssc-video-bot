@@ -211,7 +211,10 @@ function roundHall(x, z, r = 9, h = 4, t = 0) {
   for (let i = 0; i < 40; i++) { const a = i / 40 * Math.PI * 2; cyl(Math.cos(a) * r, h / 2 + 0.8, Math.sin(a) * r, 0.22, h, '#efe3cf'); }
   cyl(0, h + 1.0, 0, r + 0.3, 0.5, '#c4936a'); cyl(0, h + 1.6, 0, r - 2, 1.0, '#d8b48a'); pop();
 }
-function car(x, z, ry = 0, c = '#f2f2ee') { push(M(T(x, 0, z), RY(ry))); box(0, 0.6, 0, 1.8, 0.7, 4.2, c); box(0, 1.2, -0.2, 1.6, 0.6, 2.2, c); box(0, 1.2, 0.95, 1.5, 0.5, 0.05, '#7fa7c4', { noShadow: 1 }); for (const k of [-1, 1]) for (const j of [-1.3, 1.3]) cyl(k * 0.9, 0.35, j, 0.35, 0.25, '#1b1b1b'); box(0.5, 1.0, 2.11, 0.5, 0.25, 0.02, '#e53935', { noShadow: 1 }); pop(); }
+// upright wheel: axle along X, rolls with `spin` (rad); dark tyre + light hub + spokes so the rolling is visible (galti #21)
+function wheel(x, y, z, r, w, spin) { push(M(T(x, y, z), RX(spin), RZ(Math.PI / 2))); const dsk = (rad, h, c) => draw(G.cyl, M(T(0, 0, 0), S(rad * 2, h, rad * 2)), c); dsk(r, w, '#1b1b1b'); dsk(r * 0.6, w + 0.04, '#b9bec4'); pop();
+  push(M(T(x, y, z), RX(spin))); for (let i = 0; i < 2; i++) { push(RX(i * Math.PI / 2)); box(0, 0, 0, w + 0.07, r * 1.05, 0.09, '#4a4f55'); pop(); } pop(); }
+function car(x, z, ry = 0, c = '#f2f2ee') { const spin = Math.cos(ry) * z / 0.42; push(M(T(x, 0, z), RY(ry))); box(0, 0.6, 0, 1.8, 0.7, 4.2, c); box(0, 1.2, -0.2, 1.6, 0.6, 2.2, c); box(0, 1.2, 0.95, 1.5, 0.5, 0.05, '#7fa7c4', { noShadow: 1 }); for (const k of [-1, 1]) for (const j of [-1.3, 1.3]) wheel(k * 0.92, 0.42, j, 0.42, 0.26, spin); box(0.5, 1.0, 2.11, 0.5, 0.25, 0.02, '#e53935', { noShadow: 1 }); pop(); }
 function gate(x, z, w = 8) { for (const k of [-1, 1]) { box(x + k * w / 2, 1.6, z, 0.8, 3.2, 0.8, '#c9a27a'); box(x + k * (w / 2 + 4), 0.9, z, 7, 1.8, 0.5, '#c9a27a'); } }
 const sirenLight = (x, y, z, t) => { const on = Math.sin(t * 14) > 0; ball(x, y, z, 0.35, 0.35, 0.35, on ? '#ff2d2d' : '#5a1010', { emis: on ? 1 : 0.2, noShadow: 1 }); };
 function diya(x, z, t) { ball(x, 0.08, z, 0.28, 0.12, 0.28, '#b5651d'); ball(x, 0.28 + Math.sin(t * 9 + x) * 0.02, z, 0.08, 0.18, 0.08, '#ffcf4a', { emis: 1, noShadow: 1 }); }
@@ -230,10 +233,10 @@ function wheelMedal(t) { push(M(T(0, 6, 0), RY(Math.sin(t * 0.8) * 0.35)));
 Object.assign(TPL, {
   hall_hook: { bg: ['#6f9ccf', '#f0d9b0'], camf(u) { const s = ease(u); return { e: [Math.sin(0.6 - s * 0.6) * 34, 14 - s * 5, Math.cos(0.6 - s * 0.6) * 34], c: [0, 3, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); lawnG(); roundHall(0, -2, 9, 4, t); for (let i = 0; i < 8; i++) tree(-24 + i * 7, 14, 1.4, t); flagAt(0, 12, -2, t, 3, 2); if (o.alarm && q > 0.5) for (let i = 0; i < 3; i++) smoke(-6 + i * 6, 1, 8, t + i, 4, 0.6); } },
-  car_gate: { bg: ['#7aa3d0', '#f0d9b0'], camf(u) { const s = ease(u); return { e: [9 - s * 3, 4, 12], c: [0, 1.2, -2] }; },
+  car_gate: { bg: ['#7aa3d0', '#f0d9b0'], camf(u) { const s = ease(u); return { e: [6 - s * 2, 4, 19 - s * 3], c: [0, 1.6, 3 - s * 4] }; },
     fn(u, t, d, o) { const q = clamp(u / d); lawnG(); box(0, 0.02, 0, 7, 0.04, 60, '#4a4a4f'); gate(0, -6); roundHall(0, -26, 9, 4, t);
       car(0, 12 - ease(q) * 16, Math.PI, '#f2f2ee'); for (const k of [-1, 1]) person({ x: k * 5, z: -5, s: 1, t: t + k, pose: 'idle', khaki: true });
-      if (o.label && q > 0.45) popSign(u, d * 0.45, 0, 3.0, 2, 3.8, 1.0, [o.label], '#b71c1c', '#ffffff', {}); } },
+      if (o.label && q > 0.45) popSign(u, d * 0.45, 0, 3.6, -3, 3.8, 1.0, [o.label], '#b71c1c', '#ffffff', {}); } },
   alarm: { bg: ['#7aa3d0', '#f0d9b0'], camf(u) { const s = ease(u); return { e: [6 - s * 2, 3.6, 12 - s * 2], c: [0, 2, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); lawnG(); gate(0, -4); roundHall(0, -24, 9, 4, t);
       person({ x: 0, z: 0, s: 1.15, t, pose: q > 0.25 ? 'wave' : 'idle', khaki: true }); if (o.female) { const hy = 1.15 * 2.28; for (const k of [-1, 1]) ball(k * 0.33, hy - 0.25, -0.05, 0.22, 0.75, 0.3, '#1d1411'); ball(0, hy + 0.05, -0.38, 0.45, 0.45, 0.4, '#1d1411'); } for (let i = 0; i < 3; i++) sirenLight(-3 + i * 3, 3.6, -4, t + i);
