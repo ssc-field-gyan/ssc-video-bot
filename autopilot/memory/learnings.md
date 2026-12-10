@@ -12,3 +12,4 @@
 - 2026-12-10: make_video.sh single-pass loudnorm gave -17 LUFS; now compressor + loudnorm (measured -15.9).
 
 - 2026-12-10 STRATEGY v2: joining-guide ("kaise bane") and force-comparison reels get 5–100× the plays of old battle histories (gyan.field: Delhi Police 51.8K, BSF vs ITBP 8K vs Longewala 374). Special forces training is second best. Old battles only for anniversaries. See AGENTS.md "CONTENT STRATEGY v2".
+- 2026-12-10: Zapier MCP has a 250 calls/day cap (Pro trial, resets 05:30 IST); hit at 19:14. One slot needs ~20 calls, so save them: wait ~60 s before the first IG status check instead of polling, and skip repeated YT catch-up attempts after a throttle.

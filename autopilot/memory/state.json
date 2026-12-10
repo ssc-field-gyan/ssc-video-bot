@@ -455,7 +455,10 @@
     "n": "7",
     "topic": "Vikram Batra",
     "file": "Vikram_Batra_v2.mp4",
-    "ready": true
+    "ready": true,
+    "posted": true,
+    "posted_at": "19:14",
+    "status": "partial: FB x4 + gyan.field + rwasscexams reel done; rest in zapier_pending (do NOT re-post the done ones)"
    },
    {
     "time": "20:07",
@@ -680,6 +683,29 @@
      "20.0"
     ]
    }
+  },
+  {
+   "date": "2026-12-10T19:14+05:30",
+   "what": "Vikram_Batra_v2 (slot 19:07)",
+   "instagram_media_ids": {
+    "rwasscexams": "18578877016077897"
+   },
+   "gyan_field_direct": "vidIQ postId 23d5f362-2654-4d3f-9501-cd85300289fa",
+   "facebook_videos": {
+    "1533055376554455": "2304321216784043",
+    "1493295573863847": "2056721648349745",
+    "1393751717164816": "1731031175194927",
+    "1454275014443464": "1053967080304495"
+   },
+   "youtube": {
+    "pending": [
+     "main",
+     "2.0",
+     "5.0",
+     "19.0",
+     "20.0"
+    ]
+   }
   }
  ],
  "youtube_vidiq_quota": {
@@ -688,7 +714,7 @@
   "used_since_reset_2026-12-10_13:30": 3,
   "plan": "0 left until 13:30 IST 11 Dec. Later slots today: Zapier only; if throttled mark main pending too."
  },
- "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0. | 18:15 IST: Siachen -> 2.0 again THROTTLED, list unchanged.",
+ "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0. | 18:15 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 19:13 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED, vidIQ quota 0; missing on ALL 5 channels.",
  "schedule_2026-12-11": {
   "status": "APPROVED - auto-post (owner 2026-12-10 08:12). Night review / Job A may reorder.",
   "day_of_videos": "2026-12-10",
@@ -760,5 +786,22 @@
     "post_on": "2026-12-19 (anniversary)"
    }
   ]
+ },
+ "zapier_pending": {
+  "why": "2026-12-10 19:14 IST: Zapier MCP daily limit (250 calls, Pro trial) reached. Resets midnight UTC = 05:30 IST 11 Dec. No Zapier (IG x3, FB, YT, Telegram) works before then: do not retry.",
+  "until_reset": "20:07 and 21:07 slots on 10 Dec: post only gyan.field via vidIQ, and list the rest here as pending. No vidIQ YouTube quota left until 13:30 IST 11 Dec.",
+  "after_reset_first_job": {
+   "Vikram_Batra_v2": {
+    "publish_existing_containers (made 19:11 IST, expire ~24h; check status_code FINISHED; if expired, create new)": {
+     "17841438693905011 reel": "18126561320289797",
+     "17841438693905011 story": "18126561338289797",
+     "17841459373750665 reel": "18018788690979126",
+     "17841459373750665 story": "18018788699979126",
+     "17841468705843588 story": "17960615775290195"
+    },
+    "youtube": "all 5 channels"
+   }
+  },
+  "telegram": "owner NOT yet told on Telegram about this slot; send one message with it after reset"
  }
 }
