@@ -83,7 +83,7 @@
     },
     "3": {
      "slug": "parliament-attack-2001",
-     "status": "sent_for_approval",
+     "status": "sent",
      "yt_title": "Army: 13 दिसंबर 2001 संसद हमला | कमलेश कुमारी की बहादुरी #shorts",
      "description": "13 दिसंबर 2001 को संसद पर आतंकी हमला हुआ। CRPF की कांस्टेबल कमलेश कुमारी ने सबसे पहले अलार्म बजाया और मरणोपरांत अशोक चक्र पाया।\nSources: Wikipedia (2001 Indian Parliament attack, Kamlesh Kumari Yadav), The Tribune\n#ParliamentAttack #13December #CRPF #AshokChakra #IndianArmy #Shorts #GyanField",
      "tags": [
@@ -92,7 +92,9 @@
       "army",
       "crpf",
       "ashok chakra"
-     ]
+     ],
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Parliament_Attack_2001_v3.mp4",
+     "note": "v3: wheel fix (msg 54)"
     },
     "4": {
      "slug": "saragarhi-1897",
@@ -475,7 +477,7 @@
     "n": "3",
     "topic": "Sansad hamla 2001",
     "post_on": "2026-12-13 12:07 (anniversary)",
-    "file": "Parliament_Attack_2001_v2.mp4"
+    "file": "Parliament_Attack_2001_v3.mp4"
    }
   ],
   "note": "All files rendered + hosted on post-media (full file for posting, *_tg.mp4 preview). Awaiting owner 'OK all'. Saragarhi (4) already posted on IG+FB at 00:10 as owner's test; YouTube pending."
