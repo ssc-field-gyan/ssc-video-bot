@@ -109,7 +109,7 @@
     },
     "1": {
      "slug": "longewala-1971",
-     "status": "sent_for_approval",
+     "status": "posted",
      "yt_title": "Battle of Longewala 1971: 120 जवान vs टैंक | Border की असली कहानी #shorts",
      "description": "4-5 दिसंबर 1971: 23 पंजाब के करीब 120 जवान, मेजर कुलदीप सिंह चांदपुरी, और सुबह वायुसेना के हंटर विमान।\nSources: Wikipedia (Battle of Longewala), The Tribune\n#Longewala #1971War #Battles #IndianArmy #Border #Shorts #GyanField",
      "tags": [
@@ -433,7 +433,10 @@
     "n": "1",
     "topic": "Longewala 1971",
     "file": "Longewala_1971_v2.mp4",
-    "ready": true
+    "ready": true,
+    "posted": true,
+    "posted_at": "16:14",
+    "status": "posted"
    },
    {
     "time": "17:07",
@@ -610,15 +613,46 @@
      "20.0"
     ]
    }
+  },
+  {
+   "date": "2026-12-10T16:14+05:30",
+   "what": "Longewala_1971_v2 (slot 16:07)",
+   "instagram_reels": [
+    "https://www.instagram.com/reel/Dgw9yCghtNM/",
+    "https://www.instagram.com/reel/Dgw9tI2sNYa/",
+    "https://www.instagram.com/reel/Dgw9tmBNd_s/"
+   ],
+   "gyan_field_direct": "https://www.instagram.com/reel/Dgw95m0pHZ6/",
+   "instagram_stories": [
+    "17981348795934562",
+    "17904781047674284",
+    "18180456424455234"
+   ],
+   "facebook_videos": {
+    "1533055376554455": "1425455946273231",
+    "1493295573863847": "1184131757307618",
+    "1393751717164816": "2270751910181508",
+    "1454275014443464": "1574429134460829"
+   },
+   "youtube": {
+    "main": "https://www.youtube.com/watch?v=3ceczSzzsbo",
+    "via": "vidIQ",
+    "pending": [
+     "2.0",
+     "5.0",
+     "19.0",
+     "20.0"
+    ]
+   }
   }
  ],
  "youtube_vidiq_quota": {
   "limit_per_day": 3,
   "reset": "13:30 IST",
-  "used_since_reset_2026-12-10_13:30": 1,
-  "plan": "2 left until 13:30 IST 11 Dec; use only for MAIN when Zapier is throttled."
+  "used_since_reset_2026-12-10_13:30": 2,
+  "plan": "1 left until 13:30 IST 11 Dec; use only for MAIN when Zapier is throttled."
  },
- "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged.",
+ "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0.",
  "schedule_2026-12-11": {
   "status": "APPROVED - auto-post (owner 2026-12-10 08:12). Night review / Job A may reorder.",
   "day_of_videos": "2026-12-10",

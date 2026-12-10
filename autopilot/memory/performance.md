@@ -7,3 +7,4 @@
 | 2026-12-10 12:45 | snapshot | - | - | gyan.field IG plays: Delhi Police 51.8K, BSF vs ITBP 8K, Para SF 3K, Agniveervayu 2.8K, SSC GD docs 2.7K, Vijay Diwas 1.4K, CRPF vs BSF 1K, Rezang 534, UP SI 523, Longewala 374, Meghdoot 362. YT main views: NSG 619, Tiger Hill 435, Meghdoot 291, Para SF 205 (9h), UP SI 32, Rezang 24, Longewala 5 |
 | 2026-12-10 | Siachen Bana Singh | 2ihdnGcEGOo | - | posted 13:14 via Zapier |
 | 2026-12-10 | Saragarhi 1897 | CSzQCkYvBX0 | - | posted 13:36 via vidIQ |
+| 2026-12-10 | Longewala 1971 v2 | 3ceczSzzsbo | - | posted 16:14 via vidIQ |
