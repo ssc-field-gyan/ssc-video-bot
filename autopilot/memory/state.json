@@ -462,7 +462,7 @@
     "1393751717164816": "2155477851742080",
     "1454275014443464": "3635167709971583"
    },
-   "youtube": "THROTTLED again 2026-12-10 00:46 IST (main + 2.0 tried, Zapier-side 'throttled without retry'); not retried on 5.0/19.0/20.0"
+   "youtube": "pending_quota (use vidIQ route, main channel)"
   },
   {
    "date": "2026-12-10T08:20+05:30",
@@ -483,7 +483,15 @@
     "1393751717164816": "1141634348698297",
     "1454275014443464": "1533763898574120"
    },
-   "youtube": "THROTTLED (main tried 08:22)"
+   "youtube": {
+    "main": "https://www.youtube.com/watch?v=89w3Rx7mFG4",
+    "via": "vidIQ"
+   }
   }
- ]
+ ],
+ "youtube_vidiq_quota": {
+  "limit_per_day": 3,
+  "reset": "13:30 IST",
+  "used_2026-12-10_before_reset": 1
+ }
 }
