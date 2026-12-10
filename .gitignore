@@ -1,7 +1,7 @@
 out/
 __pycache__/
 *.pyc
-autopilot/factory/stories/*/_page.html
+autopilot/factory/stories/*/_page*.html
 autopilot/factory/stories/*/s_*.jpg
 autopilot/factory/stories/*/*.mp4
 autopilot/factory/stories/*/*.log

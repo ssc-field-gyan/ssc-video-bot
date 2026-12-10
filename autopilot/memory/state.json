@@ -313,10 +313,18 @@
     },
     "5": {
      "slug": "operation-safed-sagar-1999",
-     "status": "waiting_voice",
+     "status": "built",
      "file": "Operation_Safed_Sagar_1999.mp4",
      "yt_title": "Operation Safed Sagar: कारगिल में वायुसेना | Tiger Hill #shorts",
-     "note": "Gemini TTS daily free quota exhausted ~06:50 IST 10 Dec; resets ~13:35 IST. story.json ready: generate voice, strip any spoken style prefix, build."
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Operation_Safed_Sagar_1999.mp4",
+     "description": "26 मई 1999: कारगिल में भारतीय वायुसेना उतरी। LoC पार किए बिना टाइगर हिल पर लेज़र गाइडेड बम।\nSources: Wikipedia (Operation Safed Sagar)\n#SafedSagar #Kargil #IndianAirForce #TigerHill #Mirage2000 #Shorts #GyanField",
+     "tags": [
+      "operation safed sagar",
+      "kargil war",
+      "indian air force",
+      "tiger hill",
+      "mirage 2000"
+     ]
     },
     "6": {
      "slug": "operation-cactus-1988",
@@ -336,10 +344,17 @@
     },
     "8": {
      "slug": "somnath-sharma-1947",
-     "status": "waiting_voice",
+     "status": "built",
      "file": "Somnath_Sharma_1947.mp4",
      "yt_title": "मेजर सोमनाथ शर्मा: पहला परमवीर चक्र | Badgam 1947 #shorts",
-     "note": "Gemini TTS daily free quota exhausted ~06:50 IST 10 Dec; resets ~13:35 IST. story.json ready: generate voice, strip any spoken style prefix, build."
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Somnath_Sharma_1947.mp4",
+     "description": "3 नवंबर 1947, बडगाम: हाथ पर प्लास्टर, फिर भी मोर्चे पर। मेजर सोमनाथ शर्मा, भारत के पहले परमवीर चक्र विजेता।\nSources: Wikipedia (Somnath Sharma, Battle of Badgam)\n#SomnathSharma #ParamVirChakra #Badgam #IndianArmy #Kumaon #Shorts #GyanField",
+     "tags": [
+      "somnath sharma",
+      "param vir chakra",
+      "badgam 1947",
+      "indian army"
+     ]
     },
     "9": {
      "slug": "brahmos-missile",
@@ -351,10 +366,18 @@
     },
     "10": {
      "slug": "sardar-post-1965",
-     "status": "waiting_voice",
+     "status": "built",
      "file": "Sardar_Post_1965.mp4",
      "yt_title": "Sardar Post 1965: CRPF vs पूरी ब्रिगेड | शौर्य दिवस #shorts",
-     "note": "Gemini TTS daily free quota exhausted ~06:50 IST 10 Dec; resets ~13:35 IST. story.json ready: generate voice, strip any spoken style prefix, build."
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Sardar_Post_1965.mp4",
+     "description": "9 अप्रैल 1965, कच्छ का रण: CRPF की दूसरी बटालियन ने सरदार पोस्ट बचाई। इसी दिन CRPF शौर्य दिवस मनाती है।\nSources: Wikipedia (Battle of Sardar Post), CRPF\n#SardarPost #CRPF #ShauryaDiwas #Kutch #Shorts #GyanField",
+     "tags": [
+      "crpf",
+      "sardar post",
+      "shaurya diwas",
+      "1965",
+      "capf"
+     ]
     }
    },
    "last_update_id": 40,
@@ -595,5 +618,77 @@
   "used_since_reset_2026-12-10_13:30": 1,
   "plan": "2 left until 13:30 IST 11 Dec; use only for MAIN when Zapier is throttled."
  },
- "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all)."
+ "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all).",
+ "schedule_2026-12-11": {
+  "status": "APPROVED - auto-post (owner 2026-12-10 08:12). Night review / Job A may reorder.",
+  "day_of_videos": "2026-12-10",
+  "slots": [
+   {
+    "time": "09:07",
+    "n": "10",
+    "topic": "Sardar Post / CRPF",
+    "file": "Sardar_Post_1965.mp4",
+    "ready": true
+   },
+   {
+    "time": "12:07",
+    "n": "1",
+    "topic": "Tangail airdrop (anniversary 11 Dec)",
+    "file": "Tangail_Airdrop_1971.mp4",
+    "ready": true
+   },
+   {
+    "time": "16:07",
+    "n": "8",
+    "topic": "Somnath Sharma",
+    "file": "Somnath_Sharma_1947.mp4",
+    "ready": true
+   },
+   {
+    "time": "17:07",
+    "n": "6",
+    "topic": "Operation Cactus",
+    "file": "Operation_Cactus_1988.mp4",
+    "ready": true
+   },
+   {
+    "time": "19:07",
+    "n": "7",
+    "topic": "NSG Black Cat",
+    "file": "NSG_Black_Cat.mp4",
+    "ready": true
+   },
+   {
+    "time": "20:07",
+    "n": "9",
+    "topic": "BrahMos",
+    "file": "BrahMos_Missile.mp4",
+    "ready": true
+   },
+   {
+    "time": "21:07",
+    "n": "5",
+    "topic": "Safed Sagar",
+    "file": "Operation_Safed_Sagar_1999.mp4",
+    "ready": true
+   }
+  ],
+  "hold": [
+   {
+    "n": "2",
+    "topic": "Sekhon",
+    "post_on": "2026-12-14 (anniversary)"
+   },
+   {
+    "n": "3",
+    "topic": "Khetarpal",
+    "post_on": "2026-12-16 (anniversary)"
+   },
+   {
+    "n": "4",
+    "topic": "Goa",
+    "post_on": "2026-12-19 (anniversary)"
+   }
+  ]
+ }
 }
