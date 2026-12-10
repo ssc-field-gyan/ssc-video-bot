@@ -177,3 +177,6 @@ Scheduled task "Gyan Field night review" runs daily 21:36 IST. It pulls last-7-d
 writes performance.md + learnings.md, and writes state.json `night_plan_<tomorrow>` {mix, must_do, avoid, slot_order, notes}.
 vidIQ budget: the gyan.field private analytics call (5 credits) only on nights when day-of-month % 3 == 0, and never below 20 credits left.
 Job A (06:35) MUST read night_plan_<today> first and follow it (mix + must_do topics), falling back to CONTENT STRATEGY v2 if missing.
+NIGHT REVIEW scoring (owner 2026-12-10 13:05: "YouTube Insta dono mix karke dekhna"): for each video compute ONE combined score =
+YouTube views (all channels) + gyan.field plays (when available) + 20 × Instagram likes (sum of the 3 Zapier accounts, since IG views aren't readable there),
+per hour since posting. Rank categories and topics by this combined score; never decide from one platform alone. Show both platform numbers in the Telegram summary.
