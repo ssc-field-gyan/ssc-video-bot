@@ -491,7 +491,10 @@
    },
    "youtube": {
     "main": "https://www.youtube.com/watch?v=89w3Rx7mFG4",
-    "via": "vidIQ"
+    "5.0": "https://www.youtube.com/watch?v=C4R5LxVmzt0",
+    "2.0": "https://www.youtube.com/watch?v=yaR7pUMtr38",
+    "19.0": "https://www.youtube.com/watch?v=I9PN686uwkQ",
+    "20.0": "https://www.youtube.com/watch?v=Iaz8D9GXYkY"
    }
   },
   {
@@ -548,5 +551,6 @@
   "reset": "13:30 IST",
   "used_2026-12-10_before_reset": 3,
   "plan": "0 left until 13:30 IST 10 Dec. 13:07 slot (Siachen): IG+FB only, mark youtube pending_quota. After reset do Saragarhi (oldest pending) first."
- }
+ },
+ "youtube_catchup": "Zapier YT works again 2026-12-10 12:52. Upload to the channels still missing: Para SF + Vijay Diwas → 2.0,5.0,19.0,20.0 (main done via vidIQ); Saragarhi_1897_v2 → all 5."
 }

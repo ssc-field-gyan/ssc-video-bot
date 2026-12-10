@@ -156,3 +156,8 @@ once a week vidiq_ig_profile gyan.field (5 credits: followers/posts). Write JSON
 instagram:{username,followers,posts,recent:[{id,caption,timestamp,likes,comments,plays,link}]}} with Zapier google_drive_make_api_mutating_request
 PATCH https://www.googleapis.com/upload/drive/v3/files/<id>?uploadType=media. vidIQ credits are 150/month — keep the total ≤ 5/day.
 Reels reach gyan.field through the collab invite on every gyanfieldofficial reel (owner accepts in the app).
+
+## YOUTUBE STATUS UPDATE (2026-12-10 12:52 IST): Zapier upload WORKS AGAIN
+Rezang La uploaded via Zapier youtube_upload_video to 5.0, 2.0, 19.0, 20.0 (one at a time, connection_id per channel). Use Zapier as the PRIMARY
+route for all 5 channels (one call at a time, never parallel). If Zapier says "throttled", stop Zapier for that run and use the vidIQ route for the
+MAIN channel only (3/day), mark other channels "pending" and retry them next run. Catch-up list is in state.json youtube_catchup.
