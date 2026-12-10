@@ -62,7 +62,7 @@
    "videos": {
     "2": {
      "slug": "vijay-diwas-1971",
-     "status": "sent_for_approval",
+     "status": "posted",
      "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Vijay_Diwas_1971.mp4",
      "telegram_msgs": [
       13,
@@ -390,7 +390,10 @@
     "n": "2",
     "topic": "1971 Vijay Diwas",
     "file": "Vijay_Diwas_1971.mp4",
-    "ready": true
+    "ready": true,
+    "posted": true,
+    "posted_at": "12:20",
+    "status": "posted"
    },
    {
     "time": "13:07",
@@ -514,12 +517,36 @@
     "main": "https://www.youtube.com/watch?v=c0lOfOb89X4",
     "via": "vidIQ"
    }
+  },
+  {
+   "date": "2026-12-10T12:20+05:30",
+   "what": "Vijay_Diwas_1971 (slot 12:07)",
+   "instagram_reels": [
+    "https://www.instagram.com/reel/Dgwi0pRBTkh/",
+    "https://www.instagram.com/reel/DgwiuwYz9oT/",
+    "https://www.instagram.com/reel/DgwivVAq71p/"
+   ],
+   "instagram_stories": [
+    "18359875651269752",
+    "18133081876644303",
+    "18172818769475096"
+   ],
+   "facebook_videos": {
+    "1533055376554455": "1737978954695060",
+    "1493295573863847": "1809516757017510",
+    "1393751717164816": "1540220371543736",
+    "1454275014443464": "1014913231694025"
+   },
+   "youtube": {
+    "main": "https://www.youtube.com/watch?v=lSd7BopqiCQ",
+    "via": "vidIQ"
+   }
   }
  ],
  "youtube_vidiq_quota": {
   "limit_per_day": 3,
   "reset": "13:30 IST",
-  "used_2026-12-10_before_reset": 2,
-  "plan": "1 left before 13:30: keep for 12:07 Vijay Diwas; after reset do Saragarhi (oldest pending) first"
+  "used_2026-12-10_before_reset": 3,
+  "plan": "0 left until 13:30 IST 10 Dec. 13:07 slot (Siachen): IG+FB only, mark youtube pending_quota. After reset do Saragarhi (oldest pending) first."
  }
 }
