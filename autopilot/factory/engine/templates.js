@@ -332,7 +332,7 @@ Object.assign(TPL, {
   dune_post: { bg: ['#0b1124', '#33456a'], camf(u) { const s = ease(u); return { e: [9 - s * 3, 5.5, 16 - s * 2], c: [0, 2.6, 0] }; },
     fn(u, t, d, o) { sandG('#7d6e58'); starsT(t); dune(0, -2, 7, 2.2, '#8a7a60'); sandbag(0, 1.8, 8);
       person({ x: 0, y: 1.6, z: 0.4, s: 1.15, t, pose: 'idle', khaki: true }); for (let i = 0; i < 4; i++) para({ x: -4.5 + i * 3 + (i > 1 ? 1.5 : 0), y: 1.2, z: 0.8, ry: 0, s: 1, t: t + i, pose: 'hold', kit: 'olive', seed: i * 3 });
-      if (o.name) popSign(u, 0.6, 0, 4.6, 2.5, 6, 1.3, o.name, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+      if (o.name) popSign(u, 0.6, 0, 5.4, 0.5, 6, 1.3, o.name, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   desert_fight: { bg: ['#05070f', '#2a2034'], camf(u, t) { const s = ease(u), sh = Math.sin(t * 31) * 0.05; return { e: [-8 + s * 12 + sh, 4.5 + sh, 12], c: [0, 1.4, -8] }; },
     fn(u, t, d, o) { const q = clamp(u / d); sandG('#6f6250'); starsT(t); wire(0, -4, 30); sandbag(0, 2, 12);
       jeepRCL(-3, 3, Math.PI, t, ((t * 0.8) % 1) < 0.15); for (let i = 0; i < 3; i++) para({ x: 1 + i * 2.2, z: 3, ry: Math.PI, s: 1, t: t + i, pose: 'hold', kit: 'olive', seed: i });
@@ -483,7 +483,7 @@ function missile(x, y, z, t, s = 1, dir = 'z', flame = 1) { push(M(T(x, y, z), d
   if (flame) for (let i = 0; i < 6; i++) { const p = ((t * 3 + i / 6) % 1); ball(0, -2.5 - p * 2.4, 0, 0.7 * (1 - p) + 0.1, 0.9, 0.7 * (1 - p) + 0.1, p < 0.45 ? '#fff0b0' : '#ff8a2a', { emis: 1, noShadow: 1, alpha: 1 - p }); } pop(); }
 const launcher = (x, z, ry = 0, up = 1) => { push(M(T(x, 0, z), RY(ry))); box(0, 0.9, 0, 2, 0.6, 7, '#5f6b42'); box(0, 1.7, 3, 2, 1.4, 1.5, '#69764a'); box(0, 1.95, 3.78, 1.7, 0.6, 0.05, '#9cc4dd'); for (const k of [-1, 1]) for (let i = 0; i < 4; i++) { push(M(T(k * 1, 0.5, -2.6 + i * 1.75), RZ(Math.PI / 2))); cyl(0, 0, 0, 0.5, 0.4, '#1b1b1b'); pop(); }
   push(M(T(0, 1.4, -2.8), RX(-Math.PI / 2 * (1 - up)))); for (const k of [-0.55, 0.55]) cyl(k, 2.6, 0, 0.45, 5.2, '#6e7a50'); pop(); pop(); };
-const plasterArm = (x, z, y, s, ry) => { push(M(T(x, y, z), RY(ry), S(s, s, s))); push(M(T(-0.42, 1.72, 0.18), RX(-1.2))); cyl(0, 0, 0, 0.15, 0.62, '#f6f3ea'); pop(); push(M(T(-0.2, 1.52, 0.42), RZ(1.4))); cyl(0, 0, 0, 0.14, 0.5, '#f6f3ea'); pop(); pop(); };
+const plasterArm = (x, z, y, s, ry) => { push(M(T(x, y, z), RY(ry), S(s, s, s))); push(M(T(-0.42, 1.72, 0.18), RX(-1.2))); cyl(0, 0, 0, 0.12, 0.6, '#f6f3ea'); pop(); push(M(T(-0.2, 1.52, 0.42), RZ(1.4))); cyl(0, 0, 0, 0.14, 0.5, '#f6f3ea'); pop(); pop(); };
 Object.assign(TPL, {
   dogfight: { bg: ['#4f86c8', '#dbe9f6'], camf(u, t, o) { const s = ease(u); return o.mode === 'face' ? { e: [2 - s * 3, 2.5, 13], c: [0, 1.2, -8] } : o.mode === 'down' ? { e: [4 - s * 2, 3 - s * 3, 13], c: [0, 0.5 - s * 4, -8] } : { e: [5 - s * 8, 3.2 + s, 14], c: [0, 0.8, -8] }; },
     fn(u, t, d, o) { const q = clamp(u / d), n = o.n ?? 2, E = '#a89a78', Hc = '#6f8296'; scrollMtn(t); cloudsBy(t);
@@ -534,7 +534,7 @@ Object.assign(TPL, {
       const cols = 6; for (let i = 0; i < n; i++) { const r = Math.floor(i / cols), x = -6.5 + (i % cols) * 2.6 + (r % 2) * 1.1, z = (o.near ? -8 : -15) - r * 3 + q * (o.near ? 3 : 6); const dn = (i * 7) % 5 === 0 && q > 0.35; push(M(T(x, dn ? 0.25 : 0, z), dn ? RZ(1.5) : I())); foe({ s: 0.95, t: t * 1.1 + i, pose: dn ? 'idle' : i % 3 ? 'run' : 'hold', seed: i * 1.3 }); pop(); }
       for (let i = 0; i < 8; i++) { const p = (t * 2.2 + i * 0.13) % 1, zz = (o.near ? -7 : -14) + q * 5; if (i % 2) tracer(-4.4 + (i % 5) * 2.2, 1.7, 1.5, -6 + i * 1.7, 1.2, zz, p, 1.6); else tracer(-6 + i * 1.8, 1.4, zz, -4.4 + ((i + 1) % 5) * 2.2, 1.6, 1.5, p, 1.6); }
       if (o.mortar) for (let i = 0; i < 3; i++) { const ph = (t * 0.6 + i * 0.33) % 1; const x = -4.5 + i * 4.5, z = -3 - (i % 2) * 2; if (ph < 0.4) fire(x, 0.1, z, t + i, 1 + ph * 2); for (let k = 0; k < 6; k++) ball(x + Math.sin(k * 1.1) * ph * 2.4, ph * (3 + k % 3) + 0.2, z, 0.4, 0.4, 0.4, '#5f5138', { noShadow: 1, alpha: 1 - ph }); }
-      if (o.sign) popSign(u, 1.0, 0, 5.2, 0, 5, 1.2, [o.sign], '#b71c1c', '#ffffff', {}); } },
+      if (o.sign) popSign(u, 1.0, 0, 4.1, 0, 4.4, 1.1, [o.sign], '#b71c1c', '#ffffff', {}); } },
   airfield: { bg: ['#6f9ccf', '#efe0c0'], camf(u) { const s = ease(u); return { e: [8 - s * 5, 8 - s * 2, 23 - s * 3], c: [0, 2, -6] }; },
     fn(u, t, d, o) { const q = clamp(u / d); box(0, -0.2, 0, 160, 0.4, 160, '#97a56a'); ridge(1); box(0, 0.02, -10, 7, 0.05, 60, '#55575b'); for (let i = 0; i < 12; i++) box(0, 0.06, 14 - i * 5, 0.3, 0.02, 2, '#eeeeee', { noShadow: 1 }); building(-6, -4, 3.4, 2.6, 4, '#b7ae95');
       const z = -24 + ease(q) * 22, y = 1.3 + (1 - ease(clamp(q * 1.4))) * 5; bigPlane(0, y, z, 0, 0.5, 0.06 * (1 - q), '#8d9679'); for (let i = 0; i < 5; i++) para({ x: 4.2 + (i % 2) * 1.2, z: 5 - i * 2.2, ry: -0.4, s: 1, t: t + i, pose: 'walk', kit: 'olive', seed: 70 + i });

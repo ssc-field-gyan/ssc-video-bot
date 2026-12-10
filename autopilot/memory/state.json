@@ -328,10 +328,11 @@
     },
     "7": {
      "slug": "nsg-black-cat",
-     "status": "picked",
+     "status": "sent_for_approval",
      "file": "NSG_Black_Cat.mp4",
      "yt_title": "NSG Black Cat Commando कैसे बनते हैं? | Special Forces #shorts",
-     "description": "NSG में सीधी भर्ती नहीं होती। मानेसर की ट्रेनिंग, 70-80% बाहर, और 26/11 की कहानी।\nSources: Wikipedia (National Security Guard), Drishti IAS\n#NSG #BlackCat #SpecialForces #ArmyTraining #Commando #Shorts #GyanField"
+     "description": "NSG में सीधी भर्ती नहीं होती। मानेसर की ट्रेनिंग, 70-80% बाहर, और 26/11 की कहानी।\nSources: Wikipedia (National Security Guard), Drishti IAS\n#NSG #BlackCat #SpecialForces #ArmyTraining #Commando #Shorts #GyanField",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/NSG_Black_Cat.mp4"
     },
     "8": {
      "slug": "somnath-sharma-1947",
@@ -342,10 +343,11 @@
     },
     "9": {
      "slug": "brahmos-missile",
-     "status": "picked",
+     "status": "sent_for_approval",
      "file": "BrahMos_Missile.mp4",
      "yt_title": "BrahMos Missile: नाम दो नदियों पर क्यों? | Indian Defence #shorts",
-     "description": "आवाज़ से करीब 3 गुना तेज़ ब्रह्मोस: ब्रह्मपुत्र + मोस्कवा, भारत और रूस की साझा मिसाइल।\nSources: Wikipedia (BrahMos), Gulf News\n#BrahMos #IndianDefence #Missile #DRDO #IndianArmy #Shorts #GyanField"
+     "description": "आवाज़ से करीब 3 गुना तेज़ ब्रह्मोस: ब्रह्मपुत्र + मोस्कवा, भारत और रूस की साझा मिसाइल।\nSources: Wikipedia (BrahMos), Gulf News\n#BrahMos #IndianDefence #Missile #DRDO #IndianArmy #Shorts #GyanField",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/BrahMos_Missile.mp4"
     },
     "10": {
      "slug": "sardar-post-1965",
