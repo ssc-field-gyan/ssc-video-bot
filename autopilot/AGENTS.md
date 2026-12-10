@@ -126,3 +126,10 @@ Update state.json and push after every video (so a crash never loses work).
 
 ## YOUTUBE THROTTLE (open issue, 2026-12-10)
 Zapier MCP `youtube_upload_video` returns "throttled without retry" on every channel (retried 00:46 IST: main + 2.0). FB/IG work. Next try: build a durable Zapier workflow (zapier:build-workflows) with a YouTube Upload Video step fed by a video URL + title/description, run it via run_workflow, and see if that path is not throttled. Pending YT uploads: Saragarhi_1897_v2 (state.json posts[0]) plus every scheduled video. Report result to owner on Telegram.
+
+## YOUTUBE VIA vidIQ (WORKS, 2026-12-10)
+Zapier YouTube upload is throttled (also inside a Zapier durable workflow — tested). Working route for the MAIN channel (UCdautuz-iH_y7Dh2Nsz7snQ, connected in vidIQ):
+1. vidiq_video_upload {url: <post-media raw mp4>} → uploadId
+2. vidiq_social_post_draft_create {media:[{type:video,id:uploadId}], text: description, destinations:[{platform:YOUTUBE, platformAccountId:UCdautuz-iH_y7Dh2Nsz7snQ, title: yt_title, privacyStatus: public (owner rule: auto-post), tags, categoryId:27}]}
+3. vidiq_social_post_publish {postId, revision}; poll vidiq_social_post_status for postUrl. 0 credits.
+LIMIT: vidIQ free plan = 3 YouTube uploads/day (resets midnight Pacific = 13:30 IST). So post the day's top 3 slots to YouTube main; rest skip YouTube (or post them after 13:30 IST reset if quota). Other 4 YT channels are not connected in vidIQ (owner must connect via vidiq_social_account_connect) and would share the same 3/day limit.
