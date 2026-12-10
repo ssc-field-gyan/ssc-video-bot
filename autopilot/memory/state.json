@@ -135,7 +135,7 @@
     },
     "6": {
      "slug": "operation-rajiv-siachen",
-     "status": "sent_for_approval",
+     "status": "posted",
      "yt_title": "Military: सियाचिन की सबसे ऊँची जंग | बाना सिंह, ऑपरेशन राजीव #shorts",
      "description": "1987: 21,000 फ़ीट से ऊँची क़ायद पोस्ट पर नायब सूबेदार बाना सिंह की टीम का हमला। चौकी का नाम बना बाना टॉप।\nSources: Wikipedia (Operation Rajiv, Bana Singh)\n#Siachen #BanaSingh #OperationRajiv #ParamVirChakra #Military #Shorts #GyanField",
      "tags": [
@@ -400,7 +400,10 @@
     "n": "6",
     "topic": "Siachen / Bana Singh",
     "file": "Operation_Rajiv_Siachen.mp4",
-    "ready": true
+    "ready": true,
+    "posted": true,
+    "posted_at": "13:14",
+    "status": "posted"
    },
    {
     "time": "16:07",
@@ -544,6 +547,37 @@
     "main": "https://www.youtube.com/watch?v=lSd7BopqiCQ",
     "via": "vidIQ"
    }
+  },
+  {
+   "date": "2026-12-10T13:14+05:30",
+   "what": "Operation_Rajiv_Siachen (slot 13:07)",
+   "instagram_reels": [
+    "https://www.instagram.com/reel/DgwpFlKt9uk/",
+    "https://www.instagram.com/reel/DgwpM2OBBFN/",
+    "https://www.instagram.com/reel/DgwpGNABLpD/"
+   ],
+   "gyan_field_direct": "https://www.instagram.com/reel/DgwpQ5bs423/",
+   "instagram_stories": [
+    "18105493640073648",
+    "18206520826389735",
+    "18184299787447908"
+   ],
+   "facebook_videos": {
+    "1533055376554455": "1144212811557403",
+    "1493295573863847": "1504941698233207",
+    "1393751717164816": "1696494628731177",
+    "1454275014443464": "3250604868466288"
+   },
+   "youtube": {
+    "main": "https://www.youtube.com/watch?v=2ihdnGcEGOo",
+    "via": "Zapier",
+    "pending": [
+     "2.0",
+     "5.0",
+     "19.0",
+     "20.0"
+    ]
+   }
   }
  ],
  "youtube_vidiq_quota": {
@@ -552,5 +586,5 @@
   "used_2026-12-10_before_reset": 3,
   "plan": "0 left until 13:30 IST 10 Dec. 13:07 slot (Siachen): IG+FB only, mark youtube pending_quota. After reset do Saragarhi (oldest pending) first."
  },
- "youtube_catchup": "Zapier YT works again 2026-12-10 12:52. Upload to the channels still missing: Para SF + Vijay Diwas → 2.0,5.0,19.0,20.0 (main done via vidIQ); Saragarhi_1897_v2 → all 5."
+ "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (1 upload went through, so try ~1-2 per run). Missing: Siachen + Para SF + Vijay Diwas -> 2.0,5.0,19.0,20.0; Saragarhi_1897_v2 -> all 5."
 }
