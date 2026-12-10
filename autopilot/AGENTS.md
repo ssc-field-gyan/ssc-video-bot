@@ -171,3 +171,9 @@ gyan.field is connected in vidIQ (Instagram login, platformAccountId 29400385919
   The same vidIQ draft can also carry the YouTube main destination when Zapier YouTube is throttled.
 - Telegram "post" requests also go to gyan.field this way (photos: vidiq_upload_image → media type image).
 - Already-posted collab reels stay as they are (don't re-post them on gyan.field — duplicates).
+
+## NIGHT REVIEW (owner 2026-12-10 13:04: "roj raat 10 baje dekho kya chal raha hai, usi hisab se subah ka content decide karo")
+Scheduled task "Gyan Field night review" runs daily 21:36 IST. It pulls last-7-day numbers (YouTube API + IG likes via Zapier: free),
+writes performance.md + learnings.md, and writes state.json `night_plan_<tomorrow>` {mix, must_do, avoid, slot_order, notes}.
+vidIQ budget: the gyan.field private analytics call (5 credits) only on nights when day-of-month % 3 == 0, and never below 20 credits left.
+Job A (06:35) MUST read night_plan_<today> first and follow it (mix + must_do topics), falling back to CONTENT STRATEGY v2 if missing.
