@@ -218,6 +218,69 @@
    "last_update_id": 40,
    "skipped": [],
    "note": "Owner said: decide topics yourself, 10 videos/day. Today 9 (7 skipped: Yogendra just covered). Build order = picked order."
+  },
+  "2026-12-10": {
+   "ideas": [
+    {
+     "n": 1,
+     "title": "Tangail 1971 airdrop"
+    },
+    {
+     "n": 2,
+     "title": "Nirmal Jit Singh Sekhon"
+    },
+    {
+     "n": 3,
+     "title": "Arun Khetarpal"
+    },
+    {
+     "n": 4,
+     "title": "Goa 1961 Operation Vijay"
+    },
+    {
+     "n": 5,
+     "title": "Operation Safed Sagar"
+    },
+    {
+     "n": 6,
+     "title": "Operation Cactus 1988"
+    },
+    {
+     "n": 7,
+     "title": "NSG Black Cat training"
+    },
+    {
+     "n": 8,
+     "title": "Major Somnath Sharma"
+    },
+    {
+     "n": 9,
+     "title": "BrahMos"
+    },
+    {
+     "n": 10,
+     "title": "Sardar Post 1965 CRPF"
+    }
+   ],
+   "ideas_msg_id": [
+    68,
+    69
+   ],
+   "picked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "videos": {},
+   "last_update_id": 40,
+   "skipped": []
   }
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
