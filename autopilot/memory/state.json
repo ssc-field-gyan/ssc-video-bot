@@ -860,6 +860,44 @@
     "note": "nothing created on Zapier yet (cap); gyan.field already done"
    }
   },
-  "telegram": "owner NOT yet told on Telegram about the 19:07, 20:07 and 21:07 slots; send one message covering all three after reset. Text messages after update id 54 also unread (Zapier down)."
+  "telegram": "owner NOT yet told on Telegram about the 19:07, 20:07 and 21:07 slots; send one message covering all three after reset. Text messages after update id 54 also unread (Zapier down).",
+  "night_review_telegram": {
+   "status": "PENDING - send to both owner chats after 05:30 IST 11 Dec, together with the slots message",
+   "text": "Night review (10 Dec): Zapier ki daily limit khatam thi, isliye raat ko naye numbers nahi mile. Dopahar 12:45 ke hisab se gyan.field top 3: Delhi Police 51.8K, BSF vs ITBP 8K, Para SF 3K. Kam chale: Longewala 374, Meghdoot 362. YouTube main: 7 subs, 1,311 total views. Aaj ka plan: 4 kaise bane, 2 comparison, 2 special forces, 1 modern operation, 1 anniversary. Topics: UP Police constable, SSC GD me kaun si force, CISF vs CRPF, Garud commando."
+  },
+  "night_review_drive": "stats-app Drive file not refreshed on 10 Dec (Zapier cap, no new gyan.field data)"
+ },
+ "night_plan_2026-12-11": {
+  "made": "2026-12-10 ~21:45 IST",
+  "data_quality": "NO new per-video numbers tonight: Zapier cap blocked YouTube/IG reads. Plan rests on the 12:45 IST snapshot + CONTENT STRATEGY v2. Treat as provisional.",
+  "mix": {
+   "joining_guide": 4,
+   "force_comparison": 2,
+   "special_forces": 2,
+   "modern_operation": 1,
+   "anniversary": 1
+  },
+  "mix_note": "videos BUILT on 11 Dec (post 12 Dec). Mix unchanged from v2: no new evidence to shift it.",
+  "must_do": [
+   "UP Police constable kaise bane (follows Delhi Police constable 51.8K; same format, next force)",
+   "SSC GD: BSF, CRPF, CISF, ITBP me kaun si force chunein (follows SSC GD docs 2.7K + BSF vs ITBP 8K)",
+   "CISF vs CRPF (next pair after BSF vs ITBP 8K / CRPF vs BSF 1K)",
+   "Garud commando kaise bante hain (follows Para SF 3K; NSG + MARCOS already made)"
+  ],
+  "must_do_rule": "Verify every recruitment fact on the official notice the same day; drop an idea that cannot be verified.",
+  "avoid": [
+   "old battle histories outside the anniversary slot (Rezang La 534, Longewala 374, Meghdoot 362 plays)",
+   "exam explainers like UP SI (523)"
+  ],
+  "slot_order": {
+   "12:07": "joining_guide",
+   "19:07": "joining_guide",
+   "20:07": "joining_guide (or force_comparison)"
+  },
+  "slot_order_2026-12-11": "Ready videos only: keep schedule_2026-12-11. 12:07 Tangail (anniversary), 19:07 NSG Black Cat (closest to the winning 'kaise bane' style), 20:07 BrahMos. vidIQ YouTube 3/day opens 13:30 IST: use for 19:07, 20:07 and one of 16:07/17:07.",
+  "notes": [
+   "Zapier 250 calls/day resets 05:30 IST. 7 slots x ~20 + backlog of 3 videos is near the cap: do the 3 backlog videos first, fill no extra slots, at most one YT catch-up try per run, and KEEP 20 calls for the 21:36 night review (it got 0 on 10 Dec).",
+   "Parliament_Attack_2001_v3.mp4 is ready and unposted: post it on 13 Dec (anniversary)."
+  ]
  }
 }
