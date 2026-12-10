@@ -9,7 +9,7 @@ Whenever the owner reports a problem (Telegram "Change n: ..."/"Style: ..." or i
 in the factory so it cannot happen again, (4) commit + push. Before sending any video, check its stills against every rule.
 
 Hard rules
-- Never post anything without the owner's explicit "OK <n>" on Telegram for that exact video.
+- OWNER RULE 2026-12-10 08:12 IST ("sb finall post kwa do bina ok ke v"): NO "OK" needed. Every finished video is posted automatically at its schedule slot. Never ask for OK. Only "Change n" (post after fix) or "Skip n" (never) hold a video.
 - Facts must be verified on reliable sources (Wikipedia + at least one of: Indian Army / PIB / gallantry awards site /
   major newspaper). No myths (e.g. Jaswant "300 Chinese / 72 hours"). If unsure, leave it out.
 - Do not use Gemini/Flow/vidIQ AI video clips or HeyGen. Only the 3D factory in `factory/`.
@@ -106,11 +106,11 @@ Update state.json and push after every video (so a crash never loses work).
 7. Render: `factory/make_video.sh factory/stories/<slug> <Name>` (≈5 min). Check 6 frames from the mp4 + loudness ≈ -14 LUFS.
 8. Host: `tools/host_video.sh factory/stories/<slug>/<Name>.mp4 <Name>.mp4` → public URL.
    Do not commit mp4/mp3 renders to `autopilot` except voice.mp3 (small); the mp4 lives on `post-media`.
-9. Telegram: send the FULL-QUALITY (HD 1080x1920, the posting file, not *_tg.mp4) link (owner 2026-12-10: preview quality was too low) + title + 1-line summary + `"OK <n>" = post | "Change <n>: ..." = badlav`.
+9. Telegram: send the FULL-QUALITY (HD 1080x1920, the posting file, not *_tg.mp4) link (owner 2026-12-10: preview quality was too low) + title + 1-line summary + `kal <slot> baje auto-post hoga | "Change <n>: ..." = badlav | "Skip <n>" = mat daalo`.
    (Telegram link preview plays the mp4.) Also prepare and store: YouTube title (≤ 70 chars, Hindi + English keywords, ends "#shorts"),
    description (3–4 lines + sources line + 5–8 hashtags), IG/FB caption.
 
-### Posting (only after "OK <n>")
+### Posting (automatic at schedule slot; no OK needed)
 - YouTube ×5 (config.youtube): `youtube_upload_video` with connection_id, video = public URL, title, description, tags,
   privacy_status public, made_for_kids false, category 22 or 27. Record each video id.
 - Instagram ×3: (on gyanfieldofficial add querystring collaborators='["gyan.field"]' — see config.instagram.collab; tell owner to accept the invite) `instagram_for_business_make_api_mutating_request` POST `{graph}/{ig_user_id}/media`

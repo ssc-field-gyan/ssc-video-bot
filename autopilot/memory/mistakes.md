@@ -22,3 +22,5 @@
 | 15 | 2026-12-09 | Telegram (MARCOS): "Animation wrong font bara hai" | Divers are real scuba divers (black wetsuit, tank, mask, fins) — never soldiers lying flat. All 3D boards SIGN_SCALE 0.6 (smaller), ≤ 3 words per line. CTA flag kept away from the top label. |
 | 16 | 2026-12-09 | Telegram (Batra + Jaswant): "Bullet animation wrong" / "goli ka animation galat" | Tracers now point along the real 3D flight path (yaw + pitch), short and thin with a bright tip; muzzle flash is a small star burst, not a big yellow ball. Check one firing still from the side and one from behind. |
 | 17 | 2026-12-10 | "Telegram pe full quality nahi aaya" | Telegram gets the HD posting file link (≤ 20 MB, 1080x1920), never only the 720p preview. |
+
+#18 (2026-12-10) Worker asked owner for "OK" and did NOT post Rezang La at 08:07, though owner had said post on our own time. Owner: "sb finall post kwa do bina ok ke v". Rule: never wait for or ask for OK; post every scheduled video at its slot automatically (only Change/Skip hold). Fixed in AGENTS.md and both scheduled-task prompts.
