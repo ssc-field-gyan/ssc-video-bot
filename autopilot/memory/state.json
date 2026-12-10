@@ -213,7 +213,7 @@
       "indian army",
       "nuranang"
      ],
-     "status": "change_done",
+     "status": "posted_partial",
      "change": "Bullet animation wrong (msg 39/40) -> 3D tracers fixed, re-rendering v2/v3 | DONE: Jaswant_Singh_Rawat_v3.mp4 was rendered after the tracer fix (galti #16), post it at its slot"
     }
    },
@@ -465,7 +465,10 @@
     "n": "11",
     "topic": "Jaswant Singh Rawat",
     "file": "Jaswant_Singh_Rawat_v3.mp4",
-    "ready": true
+    "ready": true,
+    "posted": true,
+    "posted_at": "20:10",
+    "status": "partial: gyan.field reel done; rest in zapier_pending (do NOT re-post gyan.field)"
    },
    {
     "time": "21:07",
@@ -706,6 +709,22 @@
      "20.0"
     ]
    }
+  },
+  {
+   "date": "2026-12-10T20:10+05:30",
+   "what": "Jaswant_Singh_Rawat_v3 (slot 20:07)",
+   "gyan_field_direct": "https://www.instagram.com/reel/DgxZKCqT8H2/",
+   "instagram_media_ids": {},
+   "facebook_videos": {},
+   "youtube": {
+    "pending": [
+     "main",
+     "2.0",
+     "5.0",
+     "19.0",
+     "20.0"
+    ]
+   }
   }
  ],
  "youtube_vidiq_quota": {
@@ -800,6 +819,16 @@
      "17841468705843588 story": "17960615775290195"
     },
     "youtube": "all 5 channels"
+   },
+   "Jaswant_Singh_Rawat_v3": {
+    "instagram reel+story": [
+     "17841438693905011",
+     "17841459373750665",
+     "17841468705843588"
+    ],
+    "facebook": "all 4 pages",
+    "youtube": "all 5 channels",
+    "note": "nothing created on Zapier yet (cap hit); gyan.field already done"
    }
   },
   "telegram": "owner NOT yet told on Telegram about this slot; send one message with it after reset"
