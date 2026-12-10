@@ -370,7 +370,8 @@
     "n": "5",
     "topic": "Rezang La 1962",
     "file": "Rezang_La_1962_v2.mp4",
-    "ready": true
+    "ready": true,
+    "status": "not_posted: 08:07 run found no Telegram OK (scheduled task prompt requires it); asked owner in Telegram msgs 102/103, reply 'OK Rezang La' or 'OK all 9 Dec'. Do not re-send the same reminder."
    },
    {
     "time": "09:07",
