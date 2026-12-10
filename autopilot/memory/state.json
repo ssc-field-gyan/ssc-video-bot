@@ -199,8 +199,8 @@
       "param vir chakra",
       "shershaah"
      ],
-     "status": "change_requested",
-     "change": "Bullet animation wrong (msg 39/40) -> 3D tracers fixed, re-rendering v2/v3"
+     "status": "change_done",
+     "change": "Bullet animation wrong (msg 39/40) -> 3D tracers fixed, re-rendering v2/v3 | DONE: Vikram_Batra_v2.mp4 was rendered after the tracer fix (galti #16), post it at its slot"
     },
     "11": {
      "slug": "jaswant-singh-rawat",
@@ -213,8 +213,8 @@
       "indian army",
       "nuranang"
      ],
-     "status": "change_requested",
-     "change": "Bullet animation wrong (msg 39/40) -> 3D tracers fixed, re-rendering v2/v3"
+     "status": "change_done",
+     "change": "Bullet animation wrong (msg 39/40) -> 3D tracers fixed, re-rendering v2/v3 | DONE: Jaswant_Singh_Rawat_v3.mp4 was rendered after the tracer fix (galti #16), post it at its slot"
     }
    },
    "last_update_id": 54,
@@ -688,7 +688,7 @@
   "used_since_reset_2026-12-10_13:30": 3,
   "plan": "0 left until 13:30 IST 11 Dec. Later slots today: Zapier only; if throttled mark main pending too."
  },
- "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0.",
+ "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0. | 18:15 IST: Siachen -> 2.0 again THROTTLED, list unchanged.",
  "schedule_2026-12-11": {
   "status": "APPROVED - auto-post (owner 2026-12-10 08:12). Night review / Job A may reorder.",
   "day_of_videos": "2026-12-10",
