@@ -147,3 +147,12 @@ Zapier YouTube upload is throttled (also inside a Zapier durable workflow — te
 2. vidiq_social_post_draft_create {media:[{type:video,id:uploadId}], text: description, destinations:[{platform:YOUTUBE, platformAccountId:UCdautuz-iH_y7Dh2Nsz7snQ, title: yt_title, privacyStatus: public (owner rule: auto-post), tags, categoryId:27}]}
 3. vidiq_social_post_publish {postId, revision}; poll vidiq_social_post_status for postUrl. 0 credits.
 LIMIT: vidIQ free plan = 3 YouTube uploads/day (resets midnight Pacific = 13:30 IST). So post the day's top 3 slots to YouTube main; rest skip YouTube (or post them after 13:30 IST reset if quota). Other 4 YT channels are not connected in vidIQ (owner must connect via vidiq_social_account_connect) and would share the same 3/day limit.
+
+## gyan.field IN THE STATS APP (2026-12-10)
+gyan.field cannot be read by the Instagram API (not linked to a FB page). Stats Sync workflow (01a25a0a…) reads Drive file
+1MGcKJNQGz32Nf1gtc3ddJz6CDvQ-0twn (Zapier Drive connection priyanshuspsingh07) and adds it as page "gyan.field (collab)".
+Refresh it from Job A: every 4th day vidiq_ig_profile_reels gyan.field (5 credits: plays/likes of last 12 reels, also feeds strategy),
+once a week vidiq_ig_profile gyan.field (5 credits: followers/posts). Write JSON {updated,id:"gyan.field",name:"gyan.field (collab)",
+instagram:{username,followers,posts,recent:[{id,caption,timestamp,likes,comments,plays,link}]}} with Zapier google_drive_make_api_mutating_request
+PATCH https://www.googleapis.com/upload/drive/v3/files/<id>?uploadType=media. vidIQ credits are 150/month — keep the total ≤ 5/day.
+Reels reach gyan.field through the collab invite on every gyanfieldofficial reel (owner accepts in the app).
