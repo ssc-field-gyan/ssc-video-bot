@@ -202,5 +202,23 @@
     "message_id": 158
    }
   ]
+ },
+ {
+  "batch": "b1796976555",
+  "time": 1796976571,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/NDA_vs_Agniveer.mp4",
+    "ok": false,
+    "error": "Expecting value: line 1 column 1 (char 0)"
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/NDA_vs_Agniveer.mp4",
+    "ok": true,
+    "message_id": 163
+   }
+  ]
  }
 ]
