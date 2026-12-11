@@ -14,3 +14,4 @@
 - 2026-12 Tangail Airdrop 1971 (anniv 11 Dec): posted 11 Dec 12:15 (YT main/2.0/5.0/19.0, IG x3 + gyan.field, FB x4)
 - 2026-12-11 Somnath Sharma 1947 (PVC) — posted 16:20 IG x3 + gyan.field + FB x4; YT pending (throttled)
 - Operation Cactus 1988 (posted 2026-12-11 17:13 IST)
+- 2026-12-11 NSG Black Cat commando kaise bante hain (training/selection) — posted 19:07 slot
