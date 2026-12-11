@@ -469,7 +469,16 @@
    "videos": {
     "1": {
      "slug": "up-police-constable-2026",
-     "status": "todo"
+     "status": "ready_scheduled",
+     "file": "UP_Police_Constable_2026.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/UP_Police_Constable_2026.mp4",
+     "yt_title": "UP Police Constable 2026 कैसे बनें? 2954 पद | Age, Race #shorts",
+     "description": "UP पुलिस आरक्षी भर्ती 2026: 2954 पद, फ़ॉर्म 11 दिसंबर 2026 से 10 जनवरी 2027। उम्र, 12वीं, 300 अंक की परीक्षा, लंबाई और दौड़ — सब एक मिनट में।\nSource: UPPRPB notice PRPB-B (Constable Cadre)-18/2026 dated 10.12.2026, uppbpb.gov.in (age para, physical standards, PET).\nकौन फ़ॉर्म भर रहा है? कमेंट करो।\n#UPPolice #UPPoliceConstable #PoliceBharti #UPPoliceVacancy2026 #Sarkarinaukri #Shorts #GyanField",
+     "caption": "UP पुलिस आरक्षी भर्ती 2026: 2954 पद, फ़ॉर्म 11 दिसंबर 2026 से 10 जनवरी 2027। उम्र, 12वीं, 300 अंक की परीक्षा, लंबाई और दौड़ — सब एक मिनट में।\nकौन फ़ॉर्म भर रहा है? कमेंट करो।\n#UPPolice #UPPoliceConstable #PoliceBharti #UPPoliceVacancy2026 #Sarkarinaukri #Shorts #GyanField",
+     "tg_msg": [
+      125,
+      126
+     ]
     },
     "2": {
      "slug": "nda-kaise-bane",
@@ -1047,8 +1056,8 @@
     "time": "12:07",
     "n": "1",
     "topic": "UP Police Constable 2026 kaise bane",
-    "file": null,
-    "ready": false
+    "file": "UP_Police_Constable_2026.mp4",
+    "ready": true
    },
    {
     "time": "13:07",

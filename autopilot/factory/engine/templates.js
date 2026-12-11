@@ -591,3 +591,72 @@ Object.assign(TPL, {
     fn(u, t, d, o) { const q = clamp(u / d); sandG('#d6c29a'); dune(-12, -20, 9, 2); dune(12, -22, 10, 2.4); for (let i = 0; i < 6; i++) { push(M(T(-5 + i * 2, 0.25, -9 - (i % 2) * 2), RZ((i % 2 ? 1 : -1) * 1.5))); foe({ s: 0.95, t: 0, pose: 'idle', seed: i }); pop(); }
       for (let i = 0; i < 4; i++) foe({ x: -2.4 + i * 1.6, z: -2, ry: 0, s: 1, t: t + i, pose: 'cheer', seed: 30 + i }); for (let i = 0; i < 3; i++) para({ x: -2.6 + i * 2.6, z: 2.6, ry: Math.PI, s: 1.1, t: t + i, pose: 'hold', kit: 'olive', seed: 20 + i }); } },
 });
+
+// ---------- JOINING GUIDES ("<post> kaise bane", force comparisons) — added 2026-12-11 ----------
+// Generic uniforms only (no emblems/logos/real photos). Options shared by guide templates:
+//   who: 'police' (khaki) | 'army' | 'capf' (olive soldier) | 'cadet' (white shirt, navy trousers) | 'airforce' (blue-grey) | 'civil' (candidate in t-shirt) | 'black' (commando)
+//   place: 'station' | 'academy' | 'border' | 'airbase' | 'jungle' | 'airport' | 'ground'
+//   female: true -> long hair + bun (galti #12)
+function hairF(x, z, s) { const hy = s * 2.28; push(T(x, 0, z)); for (const k of [-1, 1]) ball(k * 0.33 * s, hy - 0.25 * s, -0.05 * s, 0.22 * s, 0.75 * s, 0.3 * s, '#1d1411'); ball(0, hy + 0.05 * s, -0.38 * s, 0.45 * s, 0.45 * s, 0.4 * s, '#1d1411'); pop(); }
+function guideWho(who, x, z, t, pose, s = 1.15, seed = 0, female = false, ry = 0) {
+  if (who === 'army' || who === 'capf' || who === 'black') { para({ x, z, ry, s: s * 0.95, t, pose: pose === 'salute' ? 'salute' : pose === 'run' ? 'run' : pose === 'hold' ? 'hold' : 'idle', kit: who === 'black' ? 'black' : 'olive', seed }); return; }
+  const P = { x, z, ry, s, t, pose: pose === 'hold' ? 'idle' : pose };
+  if (who === 'police') person({ ...P, khaki: true });
+  else if (who === 'cadet') person({ ...P, shirt: '#f4f4ee', pant: '#1d2a44' });
+  else if (who === 'airforce') person({ ...P, shirt: '#9db8d6', pant: '#34455e' });
+  else person({ ...P, shirt: ['#2e7dd1', '#c62828', '#2e7d32', '#f9a825', '#6a1b9a'][seed % 5], pant: '#37474f' });
+  if (female) hairF(x, z, s);
+}
+function guidePlace(place, t) {
+  if (place === 'station') { lawnG('#8f9a6a'); box(0, 0.02, -2, 60, 0.04, 6, '#55565c'); box(0, 2.2, -10, 13, 4.4, 5, '#efe6d2'); box(0, 4.5, -10, 13.3, 0.4, 5.3, '#b71c1c'); box(0, 1.2, -7.47, 2, 2.4, 0.06, '#5d3a22');
+    for (const k of [-4.5, -2.8, 2.8, 4.5]) box(k, 2.6, -7.47, 1.1, 1.1, 0.06, '#8ecae6'); sign(0, 3.4, -7.4, 4.4, 0.8, ['पुलिस थाना'], '#1d3a7a', '#ffffff', { noShadow: 1 }); car(6.5, -2, 0.2, '#f2f2ee'); sirenLight(6.5, 1.75, -2, t); for (let i = 0; i < 6; i++) tree(-24 + i * 3.2, -12, 1.3, t); }
+  else if (place === 'academy') { flatG('#a59a74'); box(0, 0.01, -4, 40, 0.03, 14, '#c9b98e'); box(0, 2.4, -17, 30, 4.8, 4, '#e8dcc4'); for (let i = 0; i < 9; i++) box(-12 + i * 3, 1.6, -14.97, 1.4, 2.6, 0.06, '#6b5a44');
+    box(0, 7, -17, 3.4, 9.5, 3.4, '#d9c9a8'); ball(0, 9.6, -15.25, 1.1, 1.1, 0.1, '#ffffff', { noShadow: 1 }); draw(G.roof, M(T(0, 12.3, -17), S(2.4, 1.2, 2.4)), '#a8442f'); flagAt(-9, 10.4, -12, t, 2.6, 1.7);
+    for (let i = 0; i < 6; i++) person({ x: -7 + i * 1.4 + ((t * 0.6) % 4), z: -8, s: 0.9, t: t * 0.8 + i, pose: 'walk', ry: Math.PI / 2, shirt: '#f4f4ee', pant: '#1d2a44' }); }
+  else if (place === 'border') { flatG('#9c8f62'); for (let i = 0; i < 26; i++) { cyl(-26 + i * 2, 1.3, -9, 0.07, 2.6, '#6a6a6a'); } for (const y of [0.6, 1.3, 2.0, 2.5]) box(0, y, -9, 52, 0.03, 0.03, '#9aa0a6', { noShadow: 1 });
+    push(T(-7, 0, -6)); for (const a of [-1, 1]) for (const b of [-1, 1]) cyl(a * 0.9, 2.5, b * 0.9, 0.1, 5, '#6d5a3c'); box(0, 5.4, 0, 2.6, 1.6, 2.6, '#7b6a48'); draw(G.roof, M(T(0, 6.7, 0), S(2, 0.8, 2)), '#5d4a30'); pop(); flagAt(7, 7.5, -6, t, 2.4, 1.6); ridge(4); }
+  else if (place === 'airbase') { flatG('#7f8f5a'); box(0, 0.02, -10, 90, 0.04, 7, '#3d3f44'); for (let i = 0; i < 12; i++) box(-30 + i * 5.5, 0.05, -10, 2.4, 0.02, 0.25, '#f2f2f2'); box(-9, 2.6, -20, 12, 5.2, 8, '#8f969e'); box(-9, 2, -15.97, 9, 4, 0.06, '#3a3f46');
+    fighter(4 + Math.sin(t * 0.3) * 0.3, 0.9, -10, Math.PI / 2 + 0.3, 1, '#8a9aa8', 0, 0, { ind: 1 }); for (let i = 0; i < 3; i++) cloud(-8 + i * 8, 13, -30, t); }
+  else if (place === 'airport') { flatG('#8a9a6a'); box(0, 0.02, -5, 60, 0.04, 5, '#55565c'); box(0, 3, -16, 30, 6, 6, '#cfd8dc'); box(0, 3, -12.97, 28, 4.6, 0.06, '#5f8fb0', { emis: 0.15 }); box(0, 6.2, -16, 31, 0.5, 7, '#90a4ae');
+    jet(10 - ((t * 2) % 40), 3 + ((t * 2) % 40) * 0.15, -24, -Math.PI / 2, 1.1, '#f2f2f2'); for (let i = 0; i < 4; i++) person({ x: -8 + i * 3, z: -7, s: 0.9, t: t + i, pose: 'walk', ry: Math.PI / 2, shirt: ['#2e7dd1', '#c62828', '#f9a825', '#6a1b9a'][i] }); }
+  else if (place === 'jungle') { flatG('#4d6b3a'); for (let i = 0; i < 26; i++) tree(-18 + (i % 13) * 3 + (i > 12 ? 1.5 : 0), -6 - (i > 12 ? 5 : 0) - (i % 3), 1.6 + (i % 4) * 0.3, t); for (let i = 0; i < 8; i++) ball(-10 + i * 3, 0.4, -2 - (i % 2) * 2, 1.4, 0.8, 1.2, '#3f5f2f'); }
+  else { flatG('#8a9a62'); sunT(-12, 6, -60, '#ffcf80'); for (let i = 0; i < 10; i++) tree(-30 + i * 6.5, -16, 1.4, t); flagAt(-7, 9, -8, t, 2.6, 1.7); }
+}
+const guideBg = { station: ['#6f9ccf', '#f0d9b0'], academy: ['#5b86c0', '#f3d9a8'], border: ['#4a6fa0', '#e6c38c'], airbase: ['#5b8fd0', '#d8e6f2'], airport: ['#6fa0d8', '#e8eef2'], jungle: ['#2f4a3a', '#a8c08a'], ground: ['#6a8fc0', '#e8d3a8'] };
+Object.assign(TPL, {
+  // one numbered point: character(s) in front of the place, a card pops above. o: {who, place, card:[lines ≤3], num:'1', crowd:n, pose, female}
+  guide: { bg: ['#5b86c0', '#f0d9b0'], bgOf: o => guideBg[o.place || 'ground'], camf(u, t, o) { const s = ease(u), k = (o && o.cam === 'r') ? -1 : 1; return { e: [k * (2.4 - s * 4.8) * 0.6, 3.4, 13.5 - s * 1.2], c: [0, 3.5, 0] }; },
+    fn(u, t, d, o) { guidePlace(o.place || 'ground', t); const n = o.crowd || 0, who = o.who || 'police';
+      guideWho(who, 0, 1.5, t, o.pose || (u > 0.6 ? 'salute' : 'idle'), 1.15, 1, o.female);
+      for (let i = 0; i < n; i++) guideWho(o.crowdWho || who, (i % 2 ? 1 : -1) * (1.6 + Math.floor(i / 2) * 1.4), 0.2 - Math.floor(i / 2) * 0.6, t + i, 'idle', 1.05, 3 + i, o.crowdFemale && i % 2);
+      if (o.num) popSign(u, 0.35, -1.75, 6.3, 1.2, 1.2, 1.2, [o.num], '#b71c1c', '#ffffff', {});
+      if (o.card) popSign(u, 0.5, 0, 4.75, 1, 7, 1.05 * o.card.length + 0.5, o.card, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+  // two forces / two routes side by side. o: {a:{who,card,female}, b:{who,card,female}, place}
+  vs_split: { bg: ['#1d2a4a', '#c98a5a'], camf(u) { const s = ease(u); return { e: [0, 3.6, 17 - s * 1.5], c: [0, 3.6, 0] }; },
+    fn(u, t, d, o) { flatG('#6d7a52'); sunT(0, 5, -60, '#ffcf80'); box(0, 0.03, 0, 0.12, 0.04, 30, '#ffd54f', { emis: 0.5 });
+      const A = o.a || {}, Bb = o.b || {}; guideWho(A.who || 'army', -2.1, 1.2, t, u > 1.2 ? 'salute' : 'idle', 1.15, 2, A.female, 0.25); guideWho(Bb.who || 'police', 2.1, 1.2, t + 1, u > 1.6 ? 'salute' : 'idle', 1.15, 4, Bb.female, -0.25);
+      if (A.card) popSign(u, 0.3, -1.6, 5.9, 1, 4.8, 1.05 * A.card.length + 0.5, A.card, A.bg || '#1b5e20', '#ffffff', {});
+      if (Bb.card) popSign(u, 0.6, 1.6, 5.9, 1, 4.8, 1.05 * Bb.card.length + 0.5, Bb.card, Bb.bg || '#0d47a1', '#ffffff', {});
+      popSign(u, 0.9, 0, 3.6, 2, 1.6, 1.2, ['VS'], '#b71c1c', '#ffd54f', {}); } },
+  // written exam: candidates at desks, board text. o: {sign:[lines]}
+  exam_hall: { bg: ['#d8d2c4', '#f4efe4'], camf(u) { const s = ease(u); return { e: [3 - s * 6, 5.5, 12 - s], c: [0, 2.4, -3] }; },
+    fn(u, t, d, o) { box(0, -0.2, 0, 60, 0.4, 60, '#b9a98a'); box(0, 4, -9, 20, 8, 0.4, '#efe9dc'); box(0, 4.2, -8.75, 9, 3.4, 0.08, '#2f4f3f');
+      for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) { const x = -4.5 + c * 3, z = -4 + r * 3; box(x, 0.95, z + 0.7, 1.6, 0.08, 0.9, '#8a6a44'); box(x, 0.48, z + 1.12, 1.5, 0.9, 0.06, '#6d5232'); person({ x, z, s: 0.85, t: t + r * 4 + c, pose: 'sit', ry: 0, shirt: ['#2e7dd1', '#c62828', '#2e7d32', '#f9a825', '#6a1b9a'][(r + c) % 5] }); box(x, 1.0, z + 0.7, 0.5, 0.02, 0.6, '#ffffff'); }
+      if (o.sign) popSign(u, 0.4, 0, 4.3, -8.6, 9.5, 1.05 * o.sign.length + 0.5, o.sign, '#2f4f3f', '#ffffff', {}); } },
+  // running test on a track: candidates in t-shirts, stopwatch card. o: {sign:[lines], female}
+  run_test: { bg: ['#ff9a5a', '#ffe0b0'], camf(u) { const s = ease(u); return { e: [9 - s * 4, 3.6, 12], c: [-s * 3, 2.2, 0] }; },
+    fn(u, t, d, o) { flatG('#6f8f4a'); sunT(-12, 5, -55, '#ffcf80'); box(0, 0.02, 0, 120, 0.04, 6, '#b5553a'); for (const z of [-1.5, 0, 1.5]) box(0, 0.05, z, 120, 0.02, 0.06, '#f2f2f2');
+      for (let i = 0; i < 6; i++) { const x = 6 - i * 2.3 - ((u * 3) % 30) * 0.4, z = -1.6 + (i % 3) * 1.5; person({ x, z, s: 1, t: t * 1.1 + i, pose: 'run', ry: -Math.PI / 2, shirt: ['#2e7dd1', '#c62828', '#2e7d32', '#f9a825', '#6a1b9a', '#00838f'][i] }); if (o.female && i % 2 === 0) hairF(x, z, 1); }
+      for (let i = 0; i < 8; i++) tree(-30 + i * 7, -12, 1.4, t);
+      if (o.sign) popSign(u, 0.5, -1.5, 5.3, 1, 6.6, 1.05 * o.sign.length + 0.5, o.sign, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+  // height / chest measurement (PST). o: {sign:[lines], female}
+  measure: { bg: ['#6f9ccf', '#f0d9b0'], camf(u) { const s = ease(u); return { e: [2.5 - s * 2, 3, 12], c: [0, 2.8, 0] }; },
+    fn(u, t, d, o) { lawnG('#8f9a6a'); box(0, 2.5, -4, 14, 5, 0.3, '#e8e2d2'); cyl(0.9, 1.6, -0.3, 0.06, 3.2, '#c9c9c9'); for (let i = 0; i < 12; i++) box(0.98, 0.4 + i * 0.22, -0.3, 0.12, 0.02, 0.06, '#b71c1c');
+      const bar = 2.45 + Math.sin(t * 2) * 0.03 + (1 - ease(clamp(u / 1.2))) * 0.7; box(0.45, bar + 0.4, -0.3, 1.0, 0.06, 0.3, '#5f6a72'); person({ x: 0, z: 0, s: 1, t, pose: 'idle', shirt: '#2e7dd1' }); if (o.female) hairF(0, 0, 1);
+      person({ x: -2.4, z: 0.6, s: 1.05, t: t + 2, pose: 'idle', ry: 0.6, khaki: !!o.khakiJudge, shirt: '#4e5b31', pant: '#4e5b31' });
+      if (o.sign) popSign(u, 0.5, 0, 4.35, 0.5, 6, 1.05 * o.sign.length + 0.5, o.sign, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+  // call to action with the right uniform. o: {who, cta, place}
+  guide_cta: { bg: ['#2b3660', '#f2b48a'], camf(u) { const s = ease(u); return { e: [-2 + s * 4, 3.6, 15], c: [0, 3.6, 0] }; },
+    fn(u, t, d, o) { guidePlace(o.place || 'ground', t); const who = o.who || 'police'; for (let i = 0; i < 5; i++) guideWho(i === 2 && o.who2 ? o.who2 : who, -3.4 + i * 1.7, 1.4 + (i % 2) * 0.5, t + i, u > 0.4 + i * 0.12 ? 'salute' : 'idle', 1.1, i, o.female && i % 2 === 1);
+      popSign(u, 0.5, 0, 5.6, 1.5, 7.6, 1.6, [o.cta || 'कमेंट करो'], '#b71c1c', '#ffffff', {}); } },
+});
