@@ -346,7 +346,7 @@
     },
     "8": {
      "slug": "somnath-sharma-1947",
-     "status": "sent",
+     "status": "posted",
      "file": "Somnath_Sharma_1947.mp4",
      "yt_title": "मेजर सोमनाथ शर्मा: पहला परमवीर चक्र | Badgam 1947 #shorts",
      "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Somnath_Sharma_1947.mp4",
@@ -1086,6 +1086,40 @@
      "20.0"
     ]
    }
+  },
+  {
+   "date": "2026-12-11T16:20+05:30",
+   "what": "Somnath_Sharma_1947 (slot 16:07)",
+   "gyan_field_direct": "https://www.instagram.com/reel/DgziM2nOA1m/",
+   "instagram_media_ids": {
+    "gyanfieldofficial": {
+     "reel": "18101935493111856",
+     "story": "18092714636294985"
+    },
+    "gyan.field_2.0": {
+     "reel": "18104132024410419",
+     "story": "17975780118161082"
+    },
+    "rwasscexams": {
+     "reel": "18102359291442037",
+     "story": "18110700370986735"
+    }
+   },
+   "facebook_videos": {
+    "1533055376554455": "1491655766228777",
+    "1493295573863847": "1209589648404159",
+    "1393751717164816": "1001515339263531",
+    "1454275014443464": "1517566187218192"
+   },
+   "youtube": {
+    "pending": [
+     "main",
+     "2.0",
+     "5.0",
+     "19.0",
+     "20.0"
+    ]
+   }
   }
  ],
  "youtube_vidiq_quota": {
@@ -1095,7 +1129,7 @@
   "plan": "0 left until 13:30 IST 11 Dec. Later slots today: Zapier only; if throttled mark main pending too.",
   "used_since_reset_2026-12-11_13:30": 0
  },
- "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0. | 18:15 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 19:13 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED, vidIQ quota 0; missing on ALL 5 channels. | 11 Dec 08:27 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED again; vidIQ quota 0 until 13:30 IST. Missing on ALL 5: Vikram_Batra_v2, Jaswant_Singh_Rawat_v3, Operation_Polo_1948 (+ list above). | 11 Dec 09:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED; vidIQ quota 0 till 13:30. Sardar_Post_1965 missing on ALL 5. | 11 Dec 10:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED again; no slot due (next 12:07), vidIQ quota 0 till 13:30, NDA vs Agniveer TTS waits for 13:30 reset. No new Telegram msgs (>160), tg-inbox empty. | 11 Dec 11:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED again; no slot due at 11:07 (next 12:07 Tangail), NDA vs Agniveer TTS still waits for 13:30 reset. No new Telegram msgs (>160), tg-inbox empty. | 11 Dec 12:15 IST: Tangail_Airdrop_1971 via Zapier execute_zapier_write_action with connection_id -> main, 2.0, 5.0, 19.0 OK; 20.0 THROTTLED -> Tangail missing on 20.0. (Note: earlier runs' 'main throttled' may have been the direct tool; per-channel connection_id via execute_zapier_write_action works.) | 11 Dec 13:14 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. vidIQ quota kept for tonight's slots (resets 13:30). No new Telegram msgs (>162), tg-inbox empty. | 11 Dec 14:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 14:07 (next: schedule_2026-12-11 16:07 Somnath Sharma). vidIQ quota (reset 13:30) kept for tonight's 3 strongest slots. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 15:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 15:07 (next 16:07 CoBRA per schedule_2026-12-12 / Somnath per schedule_2026-12-11). vidIQ quota kept for tonight's strongest slots. No new Telegram msgs (>166), tg-inbox no new items.",
+ "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0. | 18:15 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 19:13 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED, vidIQ quota 0; missing on ALL 5 channels. | 11 Dec 08:27 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED again; vidIQ quota 0 until 13:30 IST. Missing on ALL 5: Vikram_Batra_v2, Jaswant_Singh_Rawat_v3, Operation_Polo_1948 (+ list above). | 11 Dec 09:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED; vidIQ quota 0 till 13:30. Sardar_Post_1965 missing on ALL 5. | 11 Dec 10:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED again; no slot due (next 12:07), vidIQ quota 0 till 13:30, NDA vs Agniveer TTS waits for 13:30 reset. No new Telegram msgs (>160), tg-inbox empty. | 11 Dec 11:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED again; no slot due at 11:07 (next 12:07 Tangail), NDA vs Agniveer TTS still waits for 13:30 reset. No new Telegram msgs (>160), tg-inbox empty. | 11 Dec 12:15 IST: Tangail_Airdrop_1971 via Zapier execute_zapier_write_action with connection_id -> main, 2.0, 5.0, 19.0 OK; 20.0 THROTTLED -> Tangail missing on 20.0. (Note: earlier runs' 'main throttled' may have been the direct tool; per-channel connection_id via execute_zapier_write_action works.) | 11 Dec 13:14 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. vidIQ quota kept for tonight's slots (resets 13:30). No new Telegram msgs (>162), tg-inbox empty. | 11 Dec 14:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 14:07 (next: schedule_2026-12-11 16:07 Somnath Sharma). vidIQ quota (reset 13:30) kept for tonight's 3 strongest slots. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 15:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 15:07 (next 16:07 CoBRA per schedule_2026-12-12 / Somnath per schedule_2026-12-11). vidIQ quota kept for tonight's strongest slots. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 16:20 IST: Somnath_Sharma_1947 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. Somnath missing on ALL 5. vidIQ quota (3) kept for 19:07 NSG, 20:07 BrahMos, 21:07 Safed Sagar. No new Telegram msgs (>166), tg-inbox no new items.",
  "schedule_2026-12-11": {
   "status": "APPROVED - auto-post (owner 2026-12-10 08:12). Night review / Job A may reorder.",
   "day_of_videos": "2026-12-10",
@@ -1125,7 +1159,10 @@
     "n": "8",
     "topic": "Somnath Sharma",
     "file": "Somnath_Sharma_1947.mp4",
-    "ready": true
+    "ready": true,
+    "posted": true,
+    "posted_at": "16:20",
+    "status": "posted: IG x3 reel+story, gyan.field direct, FB x4; YouTube all 5 pending (Zapier throttled; vidIQ quota kept for 19:07/20:07/21:07)"
    },
    {
     "time": "17:07",
