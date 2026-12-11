@@ -32,7 +32,10 @@ const STORY=[
  },
  {
   "tpl": "tank_advance",
-  "o": {}
+  "o": {
+   "foe": true,
+   "label": "दुश्मन के टैंक"
+  }
  },
  {
   "tpl": "defense",

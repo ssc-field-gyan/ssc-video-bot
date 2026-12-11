@@ -174,8 +174,10 @@ Object.assign(TPL, {
   // tanks + infantry advancing across green plains
   tank_advance: { bg: ['#4a6a8a', '#d9c08a'], camf(u) { const s = ease(u); return { e: [14 - s * 14, 7, 21], c: [-s * 4, 1.2, -3] }; },
     fn(u, t, d, o) { const q = clamp(u / d); flatG('#6f8c4a'); sunT(16, 10, -50, '#ffe0a0'); for (let i = 0; i < 12; i++) tree(-30 + i * 5.5, -24 - (i % 3) * 3, 1.2, t);
-      for (let i = 0; i < 3; i++) tank(-8 + i * 7 - q * 6, -4 + (i % 2) * 3, -Math.PI / 2, 0.9, '#5d6b3a', 0, ((t * 0.7 + i * 0.3) % 1) < 0.1 ? 1 : 0, t);
-      for (let i = 0; i < 6; i++) para({ x: -6 + i * 2.6 - q * 6, z: 3 + (i % 2), ry: -Math.PI / 2, s: 1, t: t + i, pose: 'run', kit: 'olive', seed: i * 2.3 });
+      for (let i = 0; i < 3; i++) tank(-8 + i * 7 - q * 6, -4 + (i % 2) * 3, -Math.PI / 2, 0.9, o.foe ? '#5f6b78' : '#5d6b3a', 0, ((t * 0.7 + i * 0.3) % 1) < 0.1 ? 1 : 0, t);
+      // o.foe: ENEMY tank attack (blue-grey tanks + foe infantry, galti #14); default = our olive tanks
+      for (let i = 0; i < 6; i++) { const P = { x: -6 + i * 2.6 - q * 6, z: 3 + (i % 2), ry: -Math.PI / 2, s: 1, t: t + i, pose: 'run', seed: i * 2.3 }; if (o.foe) foe(P); else para({ ...P, kit: 'olive' }); }
+      if (o.label) popSign(u, 0.6, -ease(q) * 4, 5.2, -4, 6, 1.3, [o.label], '#b71c1c', '#ffffff', {});
       for (let i = 0; i < 3; i++) if (((t * 0.7 + i * 0.3) % 1) < 0.12) flash(-8 + i * 7 - q * 6 - 3.4, 1.2, -4 + (i % 2) * 3, t, 1.6); } },
   // city encircled: arrows of troops converging
   city_encircle: { bg: ['#38507a', '#e2b37a'], camf(u) { const s = ease(u); return { e: [Math.sin(s * 1.0 + 0.3) * 30, 20 - s * 4, Math.cos(s * 1.0 + 0.3) * 30], c: [0, 1, 0] }; },
