@@ -10,3 +10,4 @@
 - 2026-12 Longewala 1971 (v2): posted 10 Dec 16:14 (YT main + 4 IG incl. gyan.field + 4 FB)
 - 2026-12 MARCOS (v2): posted 10 Dec 17:15 (YT main + 4 IG incl. gyan.field + 4 FB)
 - 2026-12 Operation Polo 1948: posted on gyan.field 10 Dec 21:11; other platforms pending (Zapier cap)
+- 2026-12-11 Sardar Post 1965 (CRPF) — posted 09:07 IG/FB/gyan.field; YT pending
