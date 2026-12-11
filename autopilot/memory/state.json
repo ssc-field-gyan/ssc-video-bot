@@ -330,7 +330,7 @@
     },
     "6": {
      "slug": "operation-cactus-1988",
-     "status": "sent_for_approval",
+     "status": "posted",
      "file": "Operation_Cactus_1988.mp4",
      "yt_title": "Operation Cactus 1988: मालदीव को भारत ने कैसे बचाया #shorts",
      "description": "3 नवंबर 1988: मालदीव में तख़्तापलट की कोशिश और भारत के पैरा जवानों का ऑपरेशन।\nSources: Wikipedia (1988 Maldives coup attempt), Deccan Herald\n#OperationCactus #Maldives #IndianArmy #IndianNavy #ParaRegiment #Shorts #GyanField",
@@ -1120,6 +1120,40 @@
      "20.0"
     ]
    }
+  },
+  {
+   "date": "2026-12-11T17:13+05:30",
+   "what": "Operation_Cactus_1988 (slot 17:07)",
+   "gyan_field_direct": "https://www.instagram.com/reel/DgzpR5oOaDy/",
+   "instagram_media_ids": {
+    "gyanfieldofficial": {
+     "reel": "18138032797667317",
+     "story": "18359044507268002"
+    },
+    "gyan.field_2.0": {
+     "reel": "17917808496285038",
+     "story": "18133009501888371"
+    },
+    "rwasscexams": {
+     "reel": "18079102313496996",
+     "story": "18158042248534223"
+    }
+   },
+   "facebook_videos": {
+    "1533055376554455": "1161019719973236",
+    "1493295573863847": "1158539110365570",
+    "1393751717164816": "2153657539370431",
+    "1454275014443464": "1165572596070619"
+   },
+   "youtube": {
+    "pending": [
+     "main",
+     "2.0",
+     "5.0",
+     "19.0",
+     "20.0"
+    ]
+   }
   }
  ],
  "youtube_vidiq_quota": {
@@ -1129,7 +1163,7 @@
   "plan": "0 left until 13:30 IST 11 Dec. Later slots today: Zapier only; if throttled mark main pending too.",
   "used_since_reset_2026-12-11_13:30": 0
  },
- "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0. | 18:15 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 19:13 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED, vidIQ quota 0; missing on ALL 5 channels. | 11 Dec 08:27 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED again; vidIQ quota 0 until 13:30 IST. Missing on ALL 5: Vikram_Batra_v2, Jaswant_Singh_Rawat_v3, Operation_Polo_1948 (+ list above). | 11 Dec 09:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED; vidIQ quota 0 till 13:30. Sardar_Post_1965 missing on ALL 5. | 11 Dec 10:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED again; no slot due (next 12:07), vidIQ quota 0 till 13:30, NDA vs Agniveer TTS waits for 13:30 reset. No new Telegram msgs (>160), tg-inbox empty. | 11 Dec 11:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED again; no slot due at 11:07 (next 12:07 Tangail), NDA vs Agniveer TTS still waits for 13:30 reset. No new Telegram msgs (>160), tg-inbox empty. | 11 Dec 12:15 IST: Tangail_Airdrop_1971 via Zapier execute_zapier_write_action with connection_id -> main, 2.0, 5.0, 19.0 OK; 20.0 THROTTLED -> Tangail missing on 20.0. (Note: earlier runs' 'main throttled' may have been the direct tool; per-channel connection_id via execute_zapier_write_action works.) | 11 Dec 13:14 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. vidIQ quota kept for tonight's slots (resets 13:30). No new Telegram msgs (>162), tg-inbox empty. | 11 Dec 14:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 14:07 (next: schedule_2026-12-11 16:07 Somnath Sharma). vidIQ quota (reset 13:30) kept for tonight's 3 strongest slots. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 15:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 15:07 (next 16:07 CoBRA per schedule_2026-12-12 / Somnath per schedule_2026-12-11). vidIQ quota kept for tonight's strongest slots. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 16:20 IST: Somnath_Sharma_1947 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. Somnath missing on ALL 5. vidIQ quota (3) kept for 19:07 NSG, 20:07 BrahMos, 21:07 Safed Sagar. No new Telegram msgs (>166), tg-inbox no new items.",
+ "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0. | 18:15 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 19:13 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED, vidIQ quota 0; missing on ALL 5 channels. | 11 Dec 08:27 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED again; vidIQ quota 0 until 13:30 IST. Missing on ALL 5: Vikram_Batra_v2, Jaswant_Singh_Rawat_v3, Operation_Polo_1948 (+ list above). | 11 Dec 09:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED; vidIQ quota 0 till 13:30. Sardar_Post_1965 missing on ALL 5. | 11 Dec 10:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED again; no slot due (next 12:07), vidIQ quota 0 till 13:30, NDA vs Agniveer TTS waits for 13:30 reset. No new Telegram msgs (>160), tg-inbox empty. | 11 Dec 11:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED again; no slot due at 11:07 (next 12:07 Tangail), NDA vs Agniveer TTS still waits for 13:30 reset. No new Telegram msgs (>160), tg-inbox empty. | 11 Dec 12:15 IST: Tangail_Airdrop_1971 via Zapier execute_zapier_write_action with connection_id -> main, 2.0, 5.0, 19.0 OK; 20.0 THROTTLED -> Tangail missing on 20.0. (Note: earlier runs' 'main throttled' may have been the direct tool; per-channel connection_id via execute_zapier_write_action works.) | 11 Dec 13:14 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. vidIQ quota kept for tonight's slots (resets 13:30). No new Telegram msgs (>162), tg-inbox empty. | 11 Dec 14:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 14:07 (next: schedule_2026-12-11 16:07 Somnath Sharma). vidIQ quota (reset 13:30) kept for tonight's 3 strongest slots. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 15:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 15:07 (next 16:07 CoBRA per schedule_2026-12-12 / Somnath per schedule_2026-12-11). vidIQ quota kept for tonight's strongest slots. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 16:20 IST: Somnath_Sharma_1947 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. Somnath missing on ALL 5. vidIQ quota (3) kept for 19:07 NSG, 20:07 BrahMos, 21:07 Safed Sagar. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 17:12 IST: Operation_Cactus_1988 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. Cactus missing on ALL 5. vidIQ quota (3) kept for 19:07 NSG, 20:07 BrahMos, 21:07 Safed Sagar. No new Telegram msgs (>168), tg-inbox no new items.",
  "schedule_2026-12-11": {
   "status": "APPROVED - auto-post (owner 2026-12-10 08:12). Night review / Job A may reorder.",
   "day_of_videos": "2026-12-10",
@@ -1169,7 +1203,10 @@
     "n": "6",
     "topic": "Operation Cactus",
     "file": "Operation_Cactus_1988.mp4",
-    "ready": true
+    "ready": true,
+    "posted": true,
+    "posted_at": "17:13",
+    "status": "posted: IG x3 reel+story, gyan.field direct, FB x4; YouTube all 5 pending (Zapier throttled; vidIQ quota kept for 19:07 NSG/20:07 BrahMos/21:07 Safed Sagar)"
    },
    {
     "time": "19:07",
