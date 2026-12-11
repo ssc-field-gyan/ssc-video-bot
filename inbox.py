@@ -25,6 +25,12 @@ if os.path.exists('send.json'):
         res = []
         for it in job.get('items', []):
             try:
+                if not it.get('video_url'):  # text-only message (used when the Zapier MCP daily cap is hit)
+                    out = subprocess.run(['curl', '-s', '--form-string', 'chat_id=' + str(it['chat_id']), '--form-string', 'text=' + it.get('text', it.get('caption', ''))[:4000],
+                                          f'https://api.telegram.org/bot{B}/sendMessage'], capture_output=True, text=True, timeout=60).stdout
+                    r = json.loads(out)
+                    res.append({'chat_id': it['chat_id'], 'text': True, 'ok': bool(r.get('ok')), 'message_id': r.get('result', {}).get('message_id'), 'error': None if r.get('ok') else out[:200]})
+                    time.sleep(1); continue
                 fn = 'out_' + it['video_url'].rsplit('/', 1)[-1]
                 if not os.path.exists(fn): urllib.request.urlretrieve(it['video_url'], fn)
                 out = subprocess.run(['curl', '-s', '-F', 'video=@' + fn, '--form-string', 'chat_id=' + str(it['chat_id']),
