@@ -381,10 +381,10 @@ Object.assign(TPL, {
       blizzard(t, 110, 0.9); if (o.name) popSign(u, 0.5, 3.5, 4.6, 3, 5.4, 1.2, o.name, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   bunker_blast: { bg: ['#4a5878', '#c9d4e4'], camf(u, t) { const s = ease(u), sh = Math.sin(t * 33) * (u > 0.45 ? 0.12 : 0.02); return { e: [7 - s * 3 + sh, 5 + sh, 14], c: [0, 1.6, -2] }; },
     fn(u, t, d, o) { const q = clamp(u / d); snowG(0, 0, 120, 120, '#e3ebf4'); ridge(2); bunker(0, 0, -4, 5, 2.6, 3.2);
-      para({ x: -2 + q * 1.5, z: 2.5, ry: Math.PI - 0.4, s: 1.1, t, pose: q < 0.3 ? 'run' : 'hold', kit: 'white', seed: 7 });
+      para({ x: -2 + q * 1.5, z: 2.5, ry: Math.PI - 0.4, s: 1.1, t, pose: q < 0.3 ? 'run' : 'hold', kit: o.kit || 'white', seed: 7 });
       if (q > 0.2 && q < 0.45) { const p = (q - 0.2) / 0.25; ball(-2 + p * 2, 1.8 + Math.sin(p * 3.14) * 1.5, 1 - p * 3.4, 0.25, 0.25, 0.25, '#3b4a2a'); }
       if (q > 0.45) { fire(0, 1.5, -2.4, t, 1.5 + (q < 0.6 ? (0.6 - q) * 6 : 0)); flash(0, 1.6, -2.3, t, 2); }
-      for (let i = 0; i < 2; i++) if (q > 0.6) para({ x: 1.5 + i * 1.8, z: 0.5, ry: Math.PI, s: 1.05, t: t + i, pose: 'hold', kit: 'white', seed: 40 + i }); blizzard(t, 50, 0.6); } },
+      for (let i = 0; i < 2; i++) if (q > 0.6) para({ x: 1.5 + i * 1.8, z: 0.5, ry: Math.PI, s: 1.05, t: t + i, pose: 'hold', kit: o.kit || 'white', seed: 40 + i }); blizzard(t, 50, 0.6); } },
 });
 
 // ---------- special forces training (Para SF, MARCOS, NSG) ----------
