@@ -555,7 +555,16 @@
     },
     "9": {
      "slug": "manoj-pandey-1999",
-     "status": "script_ready_waiting_tts"
+     "status": "ready_scheduled",
+     "file": "Manoj_Pandey_Khalubar_1999.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Manoj_Pandey_Khalubar_1999.mp4",
+     "yt_title": "Captain Manoj Pandey: खालूबार की लड़ाई | Kargil 1999 PVC #shorts",
+     "description": "कैप्टन मनोज कुमार पांडेय (1/11 गोरखा राइफ़ल्स), 2/3 जुलाई 1999, खालूबार, बटालिक सेक्टर। घायल होने के बाद भी दुश्मन के ठिकाने साफ़ किए, आख़िरी ठिकाना ग्रेनेड से उड़ाया। सिर्फ़ 24 साल, परमवीर चक्र (मरणोपरांत)।\nSources: Wikipedia (Manoj Kumar Pandey) with PVC citation; New India Samachar (PIB) 16–30 June 2023 p.8; bharat-rakshak.com.\nजय हिंद कमेंट करो।\n#ManojPandey #Kargil #ParamVirChakra #IndianArmy #Shorts #GyanField",
+     "caption": "कैप्टन मनोज कुमार पांडेय (1/11 गोरखा राइफ़ल्स), 2/3 जुलाई 1999, खालूबार, बटालिक सेक्टर। घायल होने के बाद भी दुश्मन के ठिकाने साफ़ किए, आख़िरी ठिकाना ग्रेनेड से उड़ाया। सिर्फ़ 24 साल, परमवीर चक्र (मरणोपरांत)।\nजय हिंद कमेंट करो।\n#ManojPandey #Kargil #ParamVirChakra #IndianArmy #Shorts #GyanField",
+     "tg_msg": [
+      153,
+      154
+     ]
     },
     "10": {
      "slug": "hoshiar-singh-1971",
@@ -1162,8 +1171,8 @@
     "time": "11:07",
     "n": "9",
     "topic": "Capt Manoj Pandey, Khalubar 1999",
-    "file": null,
-    "ready": false
+    "file": "Manoj_Pandey_Khalubar_1999.mp4",
+    "ready": true
    },
    {
     "time": "12:07",
