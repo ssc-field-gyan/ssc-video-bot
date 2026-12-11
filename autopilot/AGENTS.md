@@ -159,7 +159,7 @@ Reels reach gyan.field through the collab invite on every gyanfieldofficial reel
 
 ## YOUTUBE STATUS UPDATE (2026-12-10 12:52 IST): Zapier upload WORKS AGAIN
 Rezang La uploaded via Zapier youtube_upload_video to 5.0, 2.0, 19.0, 20.0 (one at a time, connection_id per channel). Use Zapier as the PRIMARY
-route for all 5 channels (one call at a time, never parallel). If Zapier says "throttled", stop Zapier for that run and use the vidIQ route for the
+route for all 5 channels (one call at a time, never parallel). HOW (galti #24): the direct `youtube_upload_video` tool has no connection_id and always hits MAIN; for every channel use `execute_zapier_write_action` {selected_api:"YouTubeV4CLIAPI", action:"upload_video", connection_id:<config>, params:{title,description,video,privacy_status:public,made_for_kids:false,category_id:"27",tags}} and verify channelTitle. If Zapier says "throttled", stop Zapier for that run and use the vidIQ route for the
 MAIN channel only (3/day), mark other channels "pending" and retry them next run. Catch-up list is in state.json youtube_catchup.
 
 ## gyan.field DIRECT POSTING (owner 2026-12-10 12:52: "@gyan.field pe direct reels upload, collab nahi karna")
