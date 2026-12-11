@@ -577,7 +577,16 @@
     },
     "10": {
      "slug": "hoshiar-singh-1971",
-     "status": "script_ready_waiting_tts"
+     "status": "ready_scheduled",
+     "file": "Hoshiar_Singh_Basantar_1971.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Hoshiar_Singh_Basantar_1971.mp4",
+     "yt_title": "Major Hoshiar Singh: मशीनगन पर डटे रहे | Basantar 1971 #shorts",
+     "description": "मेजर होशियार सिंह (3 ग्रेनेडियर्स), बसंतर की लड़ाई, शकरगढ़ सेक्टर, 15–17 दिसंबर 1971: जरपाल पर कब्ज़ा, तीन पलटवार नाकाम, घायल होकर भी खुद मशीनगन चलाई। दुश्मन 85 शव छोड़ गया, कमांडिंग ऑफ़िसर समेत। परमवीर चक्र।\nSources: Wikipedia (Hoshiar Singh Dahiya) with PVC citation; ThePrint; bharat-rakshak.com.\nजय हिंद कमेंट करो।\n#HoshiarSingh #1971War #ParamVirChakra #Basantar #Shorts #GyanField",
+     "caption": "मेजर होशियार सिंह (3 ग्रेनेडियर्स), बसंतर की लड़ाई, शकरगढ़ सेक्टर, 15–17 दिसंबर 1971: जरपाल पर कब्ज़ा, तीन पलटवार नाकाम, घायल होकर भी खुद मशीनगन चलाई। दुश्मन 85 शव छोड़ गया, कमांडिंग ऑफ़िसर समेत। परमवीर चक्र।\nजय हिंद कमेंट करो।\n#HoshiarSingh #1971War #ParamVirChakra #Basantar #Shorts #GyanField",
+     "tg_msg": [
+      157,
+      158
+     ]
     }
    },
    "research_note": "Facts verified 11 Dec: UP Police notice PRPB-B-18/2026 (10 Dec 2026, uppbpb.gov.in, read via Gemini doc); UPSC NDA-I 2027 notice 3/2027; SSC GD 2026 notice 01.12.2025; PIB Agnipath PRID 1833747/2213415; Wikipedia for Garud/CoBRA/CISF/CRPF/Manoj Pandey/Hoshiar Singh. Agniveer age: PIB says 17.5-21, news says 22 for 2026-27: not used. ITBP page blocked: ITBP comparison dropped.",
@@ -1240,7 +1249,9 @@
    {
     "n": "10",
     "topic": "Hoshiar Singh, Basantar",
-    "post_on": "2026-12-17 12:07 (anniversary 15-17 Dec)"
+    "post_on": "2026-12-17 12:07 (anniversary 15-17 Dec)",
+    "file": "Hoshiar_Singh_Basantar_1971.mp4",
+    "ready": true
    }
   ],
   "note": "Night plan slot_order: joining guides at 12:07, 19:07, 20:07. vidIQ YT main 3/day: use for 12:07, 19:07, 20:07 if Zapier YT throttles."
