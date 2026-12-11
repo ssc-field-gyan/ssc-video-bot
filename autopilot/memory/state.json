@@ -464,7 +464,7 @@
     9,
     10
    ],
-   "last_update_id": 150,
+   "last_update_id": 160,
    "skipped": [],
    "videos": {
     "1": {
@@ -590,9 +590,10 @@
     }
    },
    "research_note": "Facts verified 11 Dec: UP Police notice PRPB-B-18/2026 (10 Dec 2026, uppbpb.gov.in, read via Gemini doc); UPSC NDA-I 2027 notice 3/2027; SSC GD 2026 notice 01.12.2025; PIB Agnipath PRID 1833747/2213415; Wikipedia for Garud/CoBRA/CISF/CRPF/Manoj Pandey/Hoshiar Singh. Agniveer age: PIB says 17.5-21, news says 22 for 2026-27: not used. ITBP page blocked: ITBP comparison dropped.",
-   "tts_note": "Gemini TTS quota exhausted 07:00 IST after voices 1-5. Videos 6-10 have story.json + tts.txt ready; Job A session resumes 15:30 IST (send_later trig_01EFQJ1oYokoyRD1mbCRHqiJ). A worker run may build them earlier if TTS works.",
+   "tts_note": "11 Dec 09:20 worker: TTS worked for 7,8,9,10 (built + sent msgs 151-158). Only 6 nda-vs-agniveer still needs voice: Gemini free tier 10/day hit again, retry after ~13:30 IST (Job A send_later 15:30 or a worker run).",
    "tg_playable_sent": {
-    "videos 1-5": "msgs 139-148 (both chats), 08:45 IST"
+    "videos 1-5": "msgs 139-148 (both chats), 08:45 IST",
+    "videos 7-10": "msgs 151-158 (both chats), 09:30-10:00 IST"
    }
   }
  },
