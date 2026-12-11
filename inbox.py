@@ -15,6 +15,27 @@ sh('git config --global user.name bot && git config --global user.email bot@user
 subprocess.run(f'git clone -q --depth 1 -b tg-inbox {R} inbox || (mkdir inbox && cd inbox && git init -q -b tg-inbox && echo "[]" > inbox.json)', shell=True)
 inbox = json.load(open('inbox/inbox.json')) if os.path.exists('inbox/inbox.json') else []
 seen = {(i['chat_id'], i['msg_id']) for i in inbox}
+# --- outgoing: send.json = {"batch": "<id>", "items": [{"chat_id", "video_url", "caption"}]} -> sendVideo (playable in chat).
+# Results are appended to sent.json on branch tg-inbox; a batch id already there is never sent twice.
+sent = json.load(open('inbox/sent.json')) if os.path.exists('inbox/sent.json') else []
+done_batches = {x.get('batch') for x in sent}
+if os.path.exists('send.json'):
+    job = json.load(open('send.json'))
+    if job.get('batch') and job['batch'] not in done_batches:
+        res = []
+        for it in job.get('items', []):
+            q = {'chat_id': it['chat_id'], 'video': it['video_url'], 'caption': it.get('caption', '')[:1024], 'supports_streaming': 'true'}
+            try:
+                r = json.load(urllib.request.urlopen(urllib.request.Request(f'https://api.telegram.org/bot{B}/sendVideo', data=urllib.parse.urlencode(q).encode()), timeout=120))
+                res.append({'chat_id': it['chat_id'], 'video_url': it['video_url'], 'ok': True, 'message_id': r['result']['message_id']})
+            except Exception as e:
+                body = e.read().decode()[:200] if hasattr(e, 'read') else str(e)[:200]
+                res.append({'chat_id': it['chat_id'], 'video_url': it['video_url'], 'ok': False, 'error': body})
+            time.sleep(1)
+        sent.append({'batch': job['batch'], 'time': int(time.time()), 'results': res})
+        json.dump(sent, open('inbox/sent.json', 'w'), ensure_ascii=False, indent=1)
+        sh(f'cd inbox && git add sent.json && git commit -q -m "sent {job["batch"]}" && git push -q {R} HEAD:tg-inbox')
+        print('sent batch', job['batch'], sum(1 for x in res if x['ok']), '/', len(res))
 ups = api('getUpdates', allowed_updates=json.dumps(['message']), limit=100).get('result', [])
 new = []
 for u in ups:
