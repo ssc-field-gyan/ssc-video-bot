@@ -193,3 +193,15 @@ After rendering, BEFORE sending/hosting:
 4. Telegram message for each video shows "Rating: x/10" and one line of what was improved.
 Known template issues to fix when used next: guide scene camera can end on an empty building; `obstacle` camera ends on empty desert;
 numbered badge (`num`) must be set on every numbered point scene.
+
+## OWNER DECISION 2026-12-11 22:28 — NO 10-VIDEO LIMIT (starts 12 Dec)
+"Jitna video ho paye utna banao, 10 ka limit nahi — 10, 20, 30, 40. Rating system se check karo, final video Telegram pe final caption likh ke bhejo."
+- Job A (06:35) picks 10 topics as usual, then keeps a READY QUEUE of extra topics (state.json `extra_topics_<date>`, follow night_plan mix).
+- Job A and every worker run keep building: when the day's list is done, take the next extra topic and build it, until the run's time,
+  the Gemini voice quota, or the vidIQ/GitHub limits stop it. No daily cap.
+- EVERY video passes the QUALITY GATE (score ≥ 8, facts verified). Below 8 after 2 rounds → not sent, logged in quality.md.
+- Each FINAL video goes to both owner Telegram chats as ONE message: title, "Rating: x/10", the HD link, then the FINAL ready-to-paste
+  caption (Hindi caption + comment question + hashtags) exactly as it will be posted, then YouTube title. No OK needed.
+- Posting: the 10 daily slots get the 10 best-rated unposted videos (oldest first on ties); extra finished videos wait in
+  state.json `ready_queue` and fill the next days' slots. (Posting the same accounts 30–40×/day risks reach/spam limits — more slots only if owner asks.)
+- Bottleneck to watch: Gemini TTS daily quota (≈7–8 voices/day seen on 10 Dec). When it runs out, note "voice quota" in state and continue after reset.
