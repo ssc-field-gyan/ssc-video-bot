@@ -180,3 +180,15 @@ Job A (06:35) MUST read night_plan_<today> first and follow it (mix + must_do to
 NIGHT REVIEW scoring (owner 2026-12-10 13:05: "YouTube Insta dono mix karke dekhna"): for each video compute ONE combined score =
 YouTube views (all channels) + gyan.field plays (when available) + 20 × Instagram likes (sum of the 3 Zapier accounts, since IG views aren't readable there),
 per hour since posting. Rank categories and topics by this combined score; never decide from one platform alone. Show both platform numbers in the Telegram summary.
+
+## QUALITY GATE — rate every video /10 and improve (owner 2026-12-11 09:51 + 10:00: rule starts 12 Dec 2026)
+After rendering, BEFORE sending/hosting:
+1. `tools/qa_sheet.sh <mp4>` → numbers (duration, loudness, silences, black) + 12-frame contact sheet. LOOK at the sheet.
+2. Score /10: facts correct & match sources (2) · every shot shows what the voice says at that moment (2) · no dead/empty or static shot
+   longer than ~4 s, subject never cut at frame edge (1.5) · text readable, inside safe area, no label overlapping another label/object,
+   same card style, numbered badge for EVERY numbered point (1.5) · hook in first 3 s (1) · audio −14 LUFS ±1, no gaps (1) · CTA (1).
+3. Score < 8 → fix the specific problems (script, card, camera, template) and re-render; max 2 improvement rounds. Fact errors always
+   block posting until fixed. Write each round to memory/quality.md (score, problems, fix). Reusable fixes go into templates.js.
+4. Telegram message for each video shows "Rating: x/10" and one line of what was improved.
+Known template issues to fix when used next: guide scene camera can end on an empty building; `obstacle` camera ends on empty desert;
+numbered badge (`num`) must be set on every numbered point scene.

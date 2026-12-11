@@ -40,7 +40,7 @@ const STORY=[
  {
   "tpl": "obstacle",
   "o": {
-   "sign": "52 हफ़्ते"
+   "sign": "72 हफ़्ते"
   }
  },
  {

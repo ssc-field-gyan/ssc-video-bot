@@ -5,6 +5,7 @@
 set -e; URL=$1; OUT=$(realpath -m "$2"); REPO=$(git -C "$(dirname "$0")" rev-parse --show-toplevel)
 W=/tmp/fa
 if [ ! -e $W/.git ]; then git -C "$REPO" fetch -q origin +refs/heads/fetch-audio:refs/remotes/origin/fetch-audio && git -C "$REPO" worktree add -f $W origin/fetch-audio -B fetch-audio >/dev/null; fi
+git -C "$REPO" fetch -q origin +refs/heads/fetch-audio:refs/remotes/origin/fetch-audio; git -C $W reset -q --hard origin/fetch-audio
 OLD=$(git -C "$REPO" ls-remote origin refs/heads/voice-out | cut -f1)
 cd $W && printf '%s' "$URL" > url.txt && git add url.txt && git commit -q -m "fetch voice $(date +%s)" && git push -q origin HEAD:fetch-audio
 for i in $(seq 1 40); do sleep 6; NEW=$(git -C "$REPO" ls-remote origin refs/heads/voice-out | cut -f1); [ "$NEW" != "$OLD" ] && break; done
