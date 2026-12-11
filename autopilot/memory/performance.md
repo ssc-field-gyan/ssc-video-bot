@@ -15,3 +15,4 @@
 | 2026-12-11 12:15 | Tangail Airdrop 1971 | -kEbiTgkbRA (main), Ql2b6zXEDbE (2.0), WLqRDN547Ww (5.0), 09Q2VPnC78o (19.0) | - | IG x3 + gyan.field DgzGwHuB5K- + FB x4; 20.0 pending |
 | 2026-12-11 19:20 | NSG Black Cat | 6f2A4U44MxI (main, vidIQ) | - | IG x3 reel+story + gyan.field Dgz2ycANTmG + FB x4; YT 2.0/5.0/19.0/20.0 pending (Zapier throttled) |
 | 2026-12-11 20:20 | BrahMos Missile | ASBZQO5zllM (main, vidIQ) | - | IG x3 reel+story + gyan.field Dgz97_6JEti + FB x4; YT 2.0/5.0/19.0/20.0 pending (Zapier throttled) |
+| 2026-12-11 21:15 | Operation Safed Sagar | fFehcGAUSWI (main, vidIQ) | - | gyan.field Dg0EfalNTO_ + FB 2; IG x3, FB 2, YT 2.0/5.0/19.0/20.0 pending (Zapier daily cap) |

@@ -16,3 +16,4 @@
 - Operation Cactus 1988 (posted 2026-12-11 17:13 IST)
 - 2026-12-11 NSG Black Cat commando kaise bante hain (training/selection) — posted 19:07 slot
 - 2026-12-11 BrahMos missile (naam do nadiyon par) — posted 20:20 (20:07 slot)
+- 2026-12-11 Operation Safed Sagar 1999 (Kargil vayusena) — 21:07 slot, gyan.field + YT main + FB 2 posted; IG x3/FB 2/YT 4 pending (Zapier cap)
