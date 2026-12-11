@@ -632,7 +632,7 @@ Object.assign(TPL, {
       if (o.num) popSign(u, 0.35, -1.75, 6.3, 1.2, 1.2, 1.2, [o.num], '#b71c1c', '#ffffff', {});
       if (o.card) popSign(u, 0.5, 0, 4.75, 1, 7, 1.05 * o.card.length + 0.5, o.card, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   // two forces / two routes side by side. o: {a:{who,card,female}, b:{who,card,female}, place}
-  vs_split: { bg: ['#1d2a4a', '#c98a5a'], camf(u) { const s = ease(u); return { e: [0, 3.6, 17 - s * 1.5], c: [0, 3.6, 0] }; },
+  vs_split: { bg: ['#1d2a4a', '#c98a5a'], camf(u) { const s = ease(u); return { e: [0, 3.8, 19.5 - s * 1.5], c: [0, 3.8, 0] }; },
     fn(u, t, d, o) { flatG('#6d7a52'); sunT(0, 5, -60, '#ffcf80'); box(0, 0.03, 0, 0.12, 0.04, 30, '#ffd54f', { emis: 0.5 });
       const A = o.a || {}, Bb = o.b || {}; guideWho(A.who || 'army', -2.1, 1.2, t, u > 1.2 ? 'salute' : 'idle', 1.15, 2, A.female, 0.25); guideWho(Bb.who || 'police', 2.1, 1.2, t + 1, u > 1.6 ? 'salute' : 'idle', 1.15, 4, Bb.female, -0.25);
       if (A.card) popSign(u, 0.3, -1.6, 5.9, 1, 4.8, 1.05 * A.card.length + 0.5, A.card, A.bg || '#1b5e20', '#ffffff', {});

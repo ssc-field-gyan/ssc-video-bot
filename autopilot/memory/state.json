@@ -482,42 +482,43 @@
     },
     "2": {
      "slug": "nda-kaise-bane",
-     "status": "todo"
+     "status": "voice_ready_rendering"
     },
     "3": {
      "slug": "ssc-gd-force-chunein",
-     "status": "todo"
+     "status": "voice_ready_rendering"
     },
     "4": {
      "slug": "crpf-constable-kaise-bane",
-     "status": "todo"
+     "status": "voice_ready_rendering"
     },
     "5": {
      "slug": "cisf-vs-crpf",
-     "status": "todo"
+     "status": "voice_ready_rendering"
     },
     "6": {
      "slug": "nda-vs-agniveer",
-     "status": "todo"
+     "status": "script_ready_waiting_tts"
     },
     "7": {
      "slug": "garud-commando",
-     "status": "todo"
+     "status": "script_ready_waiting_tts"
     },
     "8": {
      "slug": "cobra-commando",
-     "status": "todo"
+     "status": "script_ready_waiting_tts"
     },
     "9": {
      "slug": "manoj-pandey-1999",
-     "status": "todo"
+     "status": "script_ready_waiting_tts"
     },
     "10": {
      "slug": "hoshiar-singh-1971",
-     "status": "todo"
+     "status": "script_ready_waiting_tts"
     }
    },
-   "research_note": "Facts verified 11 Dec: UP Police notice PRPB-B-18/2026 (10 Dec 2026, uppbpb.gov.in, read via Gemini doc); UPSC NDA-I 2027 notice 3/2027; SSC GD 2026 notice 01.12.2025; PIB Agnipath PRID 1833747/2213415; Wikipedia for Garud/CoBRA/CISF/CRPF/Manoj Pandey/Hoshiar Singh. Agniveer age: PIB says 17.5-21, news says 22 for 2026-27: not used. ITBP page blocked: ITBP comparison dropped."
+   "research_note": "Facts verified 11 Dec: UP Police notice PRPB-B-18/2026 (10 Dec 2026, uppbpb.gov.in, read via Gemini doc); UPSC NDA-I 2027 notice 3/2027; SSC GD 2026 notice 01.12.2025; PIB Agnipath PRID 1833747/2213415; Wikipedia for Garud/CoBRA/CISF/CRPF/Manoj Pandey/Hoshiar Singh. Agniveer age: PIB says 17.5-21, news says 22 for 2026-27: not used. ITBP page blocked: ITBP comparison dropped.",
+   "tts_note": "Gemini TTS quota exhausted 07:00 IST after voices 1-5. Videos 6-10 have story.json + tts.txt ready; Job A session resumes 15:30 IST (send_later trig_01EFQJ1oYokoyRD1mbCRHqiJ). A worker run may build them earlier if TTS works."
   }
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
