@@ -120,7 +120,7 @@ Update state.json and push after every video (so a crash never loses work).
 7. Render: `factory/make_video.sh factory/stories/<slug> <Name>` (≈5 min). Check 6 frames from the mp4 + loudness ≈ -14 LUFS.
 8. Host: `tools/host_video.sh factory/stories/<slug>/<Name>.mp4 <Name>.mp4` → public URL.
    Do not commit mp4/mp3 renders to `autopilot` except voice.mp3 (small); the mp4 lives on `post-media`.
-9. Telegram: send the FULL-QUALITY (HD 1080x1920, the posting file, not *_tg.mp4) link (owner 2026-12-10: preview quality was too low) + title + 1-line summary + `kal <slot> baje auto-post hoga | "Change <n>: ..." = badlav | "Skip <n>" = mat daalo`.
+9. Telegram: FIRST send the video itself as a playable Telegram video to both owner chats: `tools/tg_send_video.sh items.json` (owner 2026-12-11, galti #22). Then also send the FULL-QUALITY (HD 1080x1920, the posting file, not *_tg.mp4) link (owner 2026-12-10: preview quality was too low) + title + 1-line summary + `kal <slot> baje auto-post hoga | "Change <n>: ..." = badlav | "Skip <n>" = mat daalo`.
    (Telegram link preview plays the mp4.) Also prepare and store: YouTube title (≤ 70 chars, Hindi + English keywords, ends "#shorts"),
    description (3–4 lines + sources line + 5–8 hashtags), IG/FB caption.
 

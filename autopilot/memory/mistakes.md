@@ -30,3 +30,5 @@
 #20 (2026-12-10, internal) make_video.sh runs 3 renders at once and all wrote the same _page.html, so a part sometimes crashed ("init is not defined"). Fixed: page file now has the process id in its name. If a part is still missing, just re-run make_video.sh.
 
 #21 (2026-12-09 Telegram msg 54, Parliament video) "Car me wheel ka animation galt": wheels were flat discs lying on their side. Fixed: `wheel()` in templates.js stands upright and rolls with distance; use it for every vehicle. Vehicles must also stay inside the frame.
+
+#22 (2026-12-11 Telegram msgs 137/138) "Hd quality ke sath normal video v bhej de" / "Dekhe ke liye baar link se download Krna parta hai": only links were sent, owner had to download each time. Rule: every finished video goes to both owner chats as a PLAYABLE Telegram video (HD file, <= 50 MB) via `tools/tg_send_video.sh items.json` (GitHub Action tg-inbox-run uploads the file with the bot token), with the HD link in the caption/next message. The Zapier telegram_send_video code action is broken (404, no token) and Telegram cannot fetch raw.githubusercontent URLs itself — do not use either.

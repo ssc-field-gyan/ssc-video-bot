@@ -464,7 +464,7 @@
     9,
     10
    ],
-   "last_update_id": 54,
+   "last_update_id": 138,
    "skipped": [],
    "videos": {
     "1": {
@@ -554,7 +554,10 @@
     }
    },
    "research_note": "Facts verified 11 Dec: UP Police notice PRPB-B-18/2026 (10 Dec 2026, uppbpb.gov.in, read via Gemini doc); UPSC NDA-I 2027 notice 3/2027; SSC GD 2026 notice 01.12.2025; PIB Agnipath PRID 1833747/2213415; Wikipedia for Garud/CoBRA/CISF/CRPF/Manoj Pandey/Hoshiar Singh. Agniveer age: PIB says 17.5-21, news says 22 for 2026-27: not used. ITBP page blocked: ITBP comparison dropped.",
-   "tts_note": "Gemini TTS quota exhausted 07:00 IST after voices 1-5. Videos 6-10 have story.json + tts.txt ready; Job A session resumes 15:30 IST (send_later trig_01EFQJ1oYokoyRD1mbCRHqiJ). A worker run may build them earlier if TTS works."
+   "tts_note": "Gemini TTS quota exhausted 07:00 IST after voices 1-5. Videos 6-10 have story.json + tts.txt ready; Job A session resumes 15:30 IST (send_later trig_01EFQJ1oYokoyRD1mbCRHqiJ). A worker run may build them earlier if TTS works.",
+   "tg_playable_sent": {
+    "videos 1-5": "msgs 139-148 (both chats), 08:45 IST"
+   }
   }
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
@@ -968,7 +971,7 @@
   "used_since_reset_2026-12-10_13:30": 3,
   "plan": "0 left until 13:30 IST 11 Dec. Later slots today: Zapier only; if throttled mark main pending too."
  },
- "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0. | 18:15 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 19:13 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED, vidIQ quota 0; missing on ALL 5 channels.",
+ "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0. | 18:15 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 19:13 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED, vidIQ quota 0; missing on ALL 5 channels. | 11 Dec 08:27 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED again; vidIQ quota 0 until 13:30 IST. Missing on ALL 5: Vikram_Batra_v2, Jaswant_Singh_Rawat_v3, Operation_Polo_1948 (+ list above).",
  "schedule_2026-12-11": {
   "status": "APPROVED - auto-post (owner 2026-12-10 08:12). Night review / Job A may reorder.",
   "day_of_videos": "2026-12-10",
