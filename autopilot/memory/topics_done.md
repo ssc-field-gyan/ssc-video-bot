@@ -15,3 +15,4 @@
 - 2026-12-11 Somnath Sharma 1947 (PVC) — posted 16:20 IG x3 + gyan.field + FB x4; YT pending (throttled)
 - Operation Cactus 1988 (posted 2026-12-11 17:13 IST)
 - 2026-12-11 NSG Black Cat commando kaise bante hain (training/selection) — posted 19:07 slot
+- 2026-12-11 BrahMos missile (naam do nadiyon par) — posted 20:20 (20:07 slot)
