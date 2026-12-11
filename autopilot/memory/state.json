@@ -538,7 +538,16 @@
     },
     "7": {
      "slug": "garud-commando",
-     "status": "script_ready_waiting_tts"
+     "status": "ready_scheduled",
+     "file": "Garud_Commando.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Garud_Commando.mp4",
+     "yt_title": "Garud Commando कैसे बनते हैं? Air Force Special Forces #shorts",
+     "description": "गरुड़ कमांडो फ़ोर्स (6 फ़रवरी 2004): एयरबेस सुरक्षा और बचाव मिशन। एयरमैन के रूप में सीधी भर्ती, 3 महीने प्रोबेशन, 52 हफ़्ते बेसिक, आगरा में पैरा ट्रेनिंग, करीब 3 साल में पूरी तरह तैयार। कॉर्पोरल ज्योति प्रकाश निराला — अशोक चक्र (मरणोपरांत), बांदीपोरा 2017।\nSource: Wikipedia (Garud Commando Force).\nगरुड़ बनोगे? कमेंट करो।\n#Garud #GarudCommando #IndianAirForce #SpecialForces #Shorts #GyanField",
+     "caption": "गरुड़ कमांडो फ़ोर्स (6 फ़रवरी 2004): एयरबेस सुरक्षा और बचाव मिशन। एयरमैन के रूप में सीधी भर्ती, 3 महीने प्रोबेशन, 52 हफ़्ते बेसिक, आगरा में पैरा ट्रेनिंग, करीब 3 साल में पूरी तरह तैयार। कॉर्पोरल ज्योति प्रकाश निराला — अशोक चक्र (मरणोपरांत), बांदीपोरा 2017।\nगरुड़ बनोगे? कमेंट करो।\n#Garud #GarudCommando #IndianAirForce #SpecialForces #Shorts #GyanField",
+     "tg_msg": [
+      151,
+      152
+     ]
     },
     "8": {
      "slug": "cobra-commando",
@@ -1146,8 +1155,8 @@
     "time": "09:07",
     "n": "7",
     "topic": "Garud Commando kaise bante hain",
-    "file": null,
-    "ready": false
+    "file": "Garud_Commando.mp4",
+    "ready": true
    },
    {
     "time": "11:07",
