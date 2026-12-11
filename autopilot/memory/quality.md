@@ -11,3 +11,4 @@
 | 2026-12-11 | Manoj_Pandey_Khalubar_1999 | 7.5/10 | strong visuals; explosion blobs cover the frame for ~1 s | not re-rendered |
 | 2026-12-11 | Hoshiar_Singh_Basantar_1971 | 7.5/10 | facts OK (3 Grenadiers, Jarpal, 15–17 Dec, 85 enemy); good battle shots | not re-rendered |
 Engine fixes 2026-12-11: number badge now 2D at a fixed spot for EVERY template (o.num); run_test card lowered; tribute camera orbit. QA lesson: a frame grabbed during the 0.6 s scene transition can look empty — probe ±1 s before calling it a dead shot.
+- 2026-12-11 NDA_vs_Agniveer: 8/10 (45.2 s, -15.0 LUFS, no silences/black). Facts UPSC 3/2027 + PIB. Minor: flag cut at left edge in CTA, border scene uses snow mountains. No re-render.

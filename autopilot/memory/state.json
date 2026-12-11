@@ -464,7 +464,7 @@
     9,
     10
    ],
-   "last_update_id": 162,
+   "last_update_id": 164,
    "skipped": [],
    "videos": {
     "1": {
@@ -534,7 +534,21 @@
     },
     "6": {
      "slug": "nda-vs-agniveer",
-     "status": "script_ready_waiting_tts"
+     "status": "ready_scheduled",
+     "file": "NDA_vs_Agniveer.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/NDA_vs_Agniveer.mp4",
+     "yt_title": "NDA vs Agniveer: 12वीं के बाद कौन सा रास्ता? Officer vs 4 साल #shorts",
+     "description": "NDA: UPSC लिखित + SSB, ऑफ़िसर बनने का रास्ता; NDA-I 2027 में 394 पद, आवेदन 22 दिसंबर 2026 तक। अग्निवीर: 4 साल, पहले साल ₹30,000 पैकेज (हाथ में ₹21,000), चौथे साल ₹40,000, सेवा निधि करीब ₹11.71 लाख, 25% तक नियमित।\nSources: UPSC Notice 3/2027 NDA-I (upsc.gov.in); PIB release PRID 1833747 (Agnipath, 14 June 2022).\nआप कौन सा रास्ता चुनोगे? कमेंट करो।\n#NDA #Agniveer #Agnipath #IndianArmy #Shorts #GyanField",
+     "caption": "NDA: UPSC लिखित + SSB, ऑफ़िसर बनने का रास्ता; NDA-I 2027 में 394 पद, आवेदन 22 दिसंबर 2026 तक। अग्निवीर: 4 साल, पहले साल ₹30,000 पैकेज (हाथ में ₹21,000), चौथे साल ₹40,000, सेवा निधि करीब ₹11.71 लाख, 25% तक नियमित।\nआप कौन सा रास्ता चुनोगे? कमेंट करो।\n#NDA #Agniveer #Agnipath #IndianArmy #Shorts #GyanField",
+     "tags": [
+      "nda",
+      "agniveer",
+      "agnipath",
+      "indian army",
+      "nda vs agniveer"
+     ],
+     "tg_msg": "163/164",
+     "rating": "8/10"
     },
     "7": {
      "slug": "garud-commando",
@@ -594,7 +608,7 @@
     }
    },
    "research_note": "Facts verified 11 Dec: UP Police notice PRPB-B-18/2026 (10 Dec 2026, uppbpb.gov.in, read via Gemini doc); UPSC NDA-I 2027 notice 3/2027; SSC GD 2026 notice 01.12.2025; PIB Agnipath PRID 1833747/2213415; Wikipedia for Garud/CoBRA/CISF/CRPF/Manoj Pandey/Hoshiar Singh. Agniveer age: PIB says 17.5-21, news says 22 for 2026-27: not used. ITBP page blocked: ITBP comparison dropped.",
-   "tts_note": "11 Dec 09:20 worker: TTS worked for 7,8,9,10 (built + sent msgs 151-158). Only 6 nda-vs-agniveer still needs voice: Gemini free tier 10/day hit again, retry after ~13:30 IST (Job A send_later 15:30 or a worker run).",
+   "tts_note": "11 Dec 09:20 worker: TTS worked for 7,8,9,10 (built + sent msgs 151-158). Only 6 nda-vs-agniveer still needs voice: Gemini free tier 10/day hit again, retry after ~13:30 IST (Job A send_later 15:30 or a worker run). | 13:32 worker: NDA vs Agniveer TTS OK, built, QA 8/10, sent msgs 163/164.",
    "tg_playable_sent": {
     "videos 1-5": "msgs 139-148 (both chats), 08:45 IST",
     "videos 7-10": "msgs 151-158 (both chats), 09:30-10:00 IST"
@@ -1280,8 +1294,8 @@
     "time": "21:07",
     "n": "6",
     "topic": "NDA vs Agniveer",
-    "file": null,
-    "ready": false
+    "file": "NDA_vs_Agniveer.mp4",
+    "ready": true
    }
   ],
   "free_slots": [
