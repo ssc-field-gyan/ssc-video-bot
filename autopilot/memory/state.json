@@ -521,7 +521,16 @@
     },
     "5": {
      "slug": "cisf-vs-crpf",
-     "status": "voice_ready_rendering"
+     "status": "ready_scheduled",
+     "file": "CISF_vs_CRPF.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CISF_vs_CRPF.mp4",
+     "yt_title": "CISF vs CRPF: कौन सी Force बेहतर? काम, पद, Salary #shorts",
+     "description": "CISF (1969): एयरपोर्ट, मेट्रो, बंदरगाह, 2024 से संसद भवन, अपनी फ़ायर विंग। CRPF (1939): नक्सल इलाके, J&K, क़ानून व्यवस्था, CoBRA और RAF। SSC GD 2026: CISF 14,595 पद, CRPF 5,490; दोनों Level-3।\nSources: Wikipedia (CISF, CRPF); SSC GD 2026 notice 01.12.2025 (ssc.gov.in) paras 2–3.\nआप कौन सी चुनोगे? कमेंट करो।\n#CISF #CRPF #SSCGD #CAPF #Shorts #GyanField",
+     "caption": "CISF (1969): एयरपोर्ट, मेट्रो, बंदरगाह, 2024 से संसद भवन, अपनी फ़ायर विंग। CRPF (1939): नक्सल इलाके, J&K, क़ानून व्यवस्था, CoBRA और RAF। SSC GD 2026: CISF 14,595 पद, CRPF 5,490; दोनों Level-3।\nआप कौन सी चुनोगे? कमेंट करो।\n#CISF #CRPF #SSCGD #CAPF #Shorts #GyanField",
+     "tg_msg": [
+      135,
+      136
+     ]
     },
     "6": {
      "slug": "nda-vs-agniveer",
@@ -1105,8 +1114,8 @@
     "time": "17:07",
     "n": "5",
     "topic": "CISF vs CRPF",
-    "file": null,
-    "ready": false
+    "file": "CISF_vs_CRPF.mp4",
+    "ready": true
    },
    {
     "time": "19:07",
