@@ -180,6 +180,7 @@ Job A (06:35) MUST read night_plan_<today> first and follow it (mix + must_do to
 NIGHT REVIEW scoring (owner 2026-12-10 13:05: "YouTube Insta dono mix karke dekhna"): for each video compute ONE combined score =
 YouTube views (all channels) + gyan.field plays (when available) + 20 × Instagram likes (sum of the 3 Zapier accounts, since IG views aren't readable there),
 per hour since posting. Rank categories and topics by this combined score; never decide from one platform alone. Show both platform numbers in the Telegram summary.
+ZAPIER BUDGET FOR THE REVIEW (2026-12-11, cap hit at 21:10 on 10 and 11 Dec): worker runs from 18:07 on make NO YouTube catch-up retries, and keep >= 25 Zapier calls for 21:36. If the review still gets no data, Job A pulls the 7-day YT + IG stats first thing after the 05:30 IST reset and updates performance.md. Telegram text can go via tools/tg_send_video.sh items [{chat_id,text}] when Zapier is capped.
 
 ## QUALITY GATE — rate every video /10 and improve (owner 2026-12-11 09:51 + 10:00: rule starts 12 Dec 2026)
 After rendering, BEFORE sending/hosting:

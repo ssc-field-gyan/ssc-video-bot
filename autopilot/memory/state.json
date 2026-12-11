@@ -1507,5 +1507,40 @@
    }
   ],
   "note": "Night plan slot_order: joining guides at 12:07, 19:07, 20:07. vidIQ YT main 3/day: use for 12:07, 19:07, 20:07 if Zapier YT throttles."
+ },
+ "night_plan_2026-12-12": {
+  "made": "2026-12-11 ~21:50 IST",
+  "data_quality": "NO per-video numbers again: Zapier MCP daily cap (250) hit at 21:10, so YouTube/IG reads failed; vidIQ skipped (11 % 3 != 0, and 31 credits were already spent on 11 Dec outside the autopilot; 59 left till 9 Jan). Plan = CONTENT STRATEGY v2 + 10 Dec 12:45 snapshot. Provisional.",
+  "applies_to": "videos BUILT on 12 Dec by Job A (posted 13 Dec). schedule_2026-12-12 (built 11 Dec) stays as is.",
+  "mix": {
+   "joining_guide": 4,
+   "force_comparison": 2,
+   "special_forces": 2,
+   "modern_operation": 1,
+   "anniversary": 1
+  },
+  "mix_note": "Unchanged from v2: no new evidence. 11 Dec posts were mostly old battles/ops (made 10 Dec, before v2) - their numbers will be the first fair test of v2 vs history once data comes in.",
+  "must_do": [
+   "BSF Constable (GD) kaise bane - next force after CRPF constable (series; BSF vs ITBP was 8K)",
+   "Agniveer Army GD kaise bane - follows Agniveervayu 2.8K; verify on joinindianarmy.nic.in",
+   "ITBP vs SSB - next force pair after BSF vs ITBP 8K / CISF vs CRPF",
+   "Ghatak platoon commando kaise bante hain - next in special forces series (Para SF 3K, NSG, MARCOS, Garud, CoBRA done)"
+  ],
+  "must_do_rule": "Verify every recruitment fact on the official notice the same day; drop an idea that cannot be verified.",
+  "avoid": [
+   "old battle histories outside the anniversary slot (Rezang La 534, Longewala 374, Meghdoot 362 plays)",
+   "exam explainers like UP SI (523)",
+   "repeating topics_done (NSG, MARCOS, Garud, CoBRA, Para SF, UP Police, CRPF, NDA, SSC GD force, CISF vs CRPF, NDA vs Agniveer)"
+  ],
+  "slot_order": {
+   "12:07": "joining_guide",
+   "19:07": "joining_guide",
+   "20:07": "joining_guide (or force_comparison)"
+  },
+  "anniversary_note": "13 Dec 12:07 = Parliament_Attack_2001_v3 (held). Sekhon held for 14 Dec, Khetarpal 16 Dec, Hoshiar Singh 17 Dec, Goa 19 Dec - pick an anniversary for 13 Dec posting only if none of these fits.",
+  "notes": [
+   "Zapier cap hit at 21:10 on BOTH 10 and 11 Dec, so the night review got 0 calls twice. Workers: from 18:07 on, skip YouTube catch-up retries (they burn calls on throttle) and keep >= 25 Zapier calls for 21:36.",
+   "Also first thing after the 05:30 IST reset: Job A should pull YT playlist + /videos stats and IG /media likes for the last 7 days and write performance.md, since the night review could not."
+  ]
  }
 }

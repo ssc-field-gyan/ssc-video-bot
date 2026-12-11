@@ -16,3 +16,4 @@
 | 2026-12-11 19:20 | NSG Black Cat | 6f2A4U44MxI (main, vidIQ) | - | IG x3 reel+story + gyan.field Dgz2ycANTmG + FB x4; YT 2.0/5.0/19.0/20.0 pending (Zapier throttled) |
 | 2026-12-11 20:20 | BrahMos Missile | ASBZQO5zllM (main, vidIQ) | - | IG x3 reel+story + gyan.field Dgz97_6JEti + FB x4; YT 2.0/5.0/19.0/20.0 pending (Zapier throttled) |
 | 2026-12-11 21:15 | Operation Safed Sagar | fFehcGAUSWI (main, vidIQ) | - | gyan.field Dg0EfalNTO_ + FB 2; IG x3, FB 2, YT 2.0/5.0/19.0/20.0 pending (Zapier daily cap) |
+| 2026-12-11 21:50 | night review | - | - | NO per-video numbers: Zapier MCP cap (250) hit 21:10 -> YT + IG reads failed; youtube.com pages not fetchable; vidIQ skipped (day 11 % 3 rule; 31 credits already used 11 Dec outside autopilot, 59 left). Last per-video data still the 10 Dec 12:45 snapshot. Job A 12 Dec should pull stats after 05:30 reset |
