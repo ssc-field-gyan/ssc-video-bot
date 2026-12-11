@@ -232,5 +232,25 @@
     "message_id": 164
    }
   ]
+ },
+ {
+  "batch": "b1797003781",
+  "time": 1797003795,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "text": true,
+    "ok": true,
+    "message_id": 175,
+    "error": null
+   },
+   {
+    "chat_id": "1178537259",
+    "text": true,
+    "ok": true,
+    "message_id": 176,
+    "error": null
+   }
+  ]
  }
 ]
