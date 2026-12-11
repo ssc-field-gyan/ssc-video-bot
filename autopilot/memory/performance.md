@@ -12,3 +12,4 @@
 | 2026-12-10 | Vikram Batra v2 | pending | - | posted 19:14 FB x4, gyan.field, rwasscexams; rest pending (Zapier cap) |
 | 2026-12-10 | Operation Polo 1948 | pending | - | posted 21:11 on gyan.field only; rest pending (Zapier cap) |
 | 2026-12-10 21:45 | night review | - | - | NO per-video numbers: Zapier cap blocked YT + IG; gyan.field vidIQ call skipped (day % 3 rule). YT main channel (vidIQ, may lag): 7 subs, 1311 views, 12 videos (9 Dec: 2 subs, 735 views). No ranking by views/hour possible; last per-video data = 12:45 snapshot |
+| 2026-12-11 12:15 | Tangail Airdrop 1971 | -kEbiTgkbRA (main), Ql2b6zXEDbE (2.0), WLqRDN547Ww (5.0), 09Q2VPnC78o (19.0) | - | IG x3 + gyan.field DgzGwHuB5K- + FB x4; 20.0 pending |

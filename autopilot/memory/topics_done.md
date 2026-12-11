@@ -11,3 +11,4 @@
 - 2026-12 MARCOS (v2): posted 10 Dec 17:15 (YT main + 4 IG incl. gyan.field + 4 FB)
 - 2026-12 Operation Polo 1948: posted on gyan.field 10 Dec 21:11; other platforms pending (Zapier cap)
 - 2026-12-11 Sardar Post 1965 (CRPF) — posted 09:07 IG/FB/gyan.field; YT pending
+- 2026-12 Tangail Airdrop 1971 (anniv 11 Dec): posted 11 Dec 12:15 (YT main/2.0/5.0/19.0, IG x3 + gyan.field, FB x4)
