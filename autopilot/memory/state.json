@@ -495,7 +495,16 @@
     },
     "3": {
      "slug": "ssc-gd-force-chunein",
-     "status": "voice_ready_rendering"
+     "status": "ready_scheduled",
+     "file": "SSC_GD_Kaun_Si_Force.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SSC_GD_Kaun_Si_Force.mp4",
+     "yt_title": "SSC GD में कौन सी Force चुनें? CISF 14,595 vs BSF 616 पद #shorts",
+     "description": "SSC GD 2026 नोटिस में किस फ़ोर्स में कितने पद थे: CISF 14,595, CRPF 5,490, SSB 1,764, AR 1,706, ITBP 1,293, BSF 616 (कुल 25,487)। वेतन सबका Level-3 (₹21,700–69,100)।\nSource: SSC Notice for Constable (GD) in CAPFs, SSF & Rifleman (GD) in AR Exam 2026, dated 01.12.2025, ssc.gov.in — paras 2, 3, 14.9.\nआपकी पहली पसंद? कमेंट करो।\n#SSCGD #CISF #CRPF #BSF #ITBP #SSB #Shorts #GyanField",
+     "caption": "SSC GD 2026 नोटिस में किस फ़ोर्स में कितने पद थे: CISF 14,595, CRPF 5,490, SSB 1,764, AR 1,706, ITBP 1,293, BSF 616 (कुल 25,487)। वेतन सबका Level-3 (₹21,700–69,100)।\nआपकी पहली पसंद? कमेंट करो।\n#SSCGD #CISF #CRPF #BSF #ITBP #SSB #Shorts #GyanField",
+     "tg_msg": [
+      131,
+      132
+     ]
     },
     "4": {
      "slug": "crpf-constable-kaise-bane",
@@ -1101,8 +1110,8 @@
     "time": "20:07",
     "n": "3",
     "topic": "SSC GD: kaun si force chunein",
-    "file": null,
-    "ready": false
+    "file": "SSC_GD_Kaun_Si_Force.mp4",
+    "ready": true
    },
    {
     "time": "21:07",
