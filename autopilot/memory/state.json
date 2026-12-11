@@ -1001,14 +1001,15 @@
   "until_reset": "20:07 and 21:07 slots on 10 Dec: post only gyan.field via vidIQ, and list the rest here as pending. No vidIQ YouTube quota left until 13:30 IST 11 Dec.",
   "after_reset_first_job": {
    "Vikram_Batra_v2": {
-    "publish_existing_containers (made 19:11 IST, expire ~24h; check status_code FINISHED; if expired, create new)": {
-     "17841438693905011 reel": "18126561320289797",
-     "17841438693905011 story": "18126561338289797",
-     "17841459373750665 reel": "18018788690979126",
-     "17841459373750665 story": "18018788699979126",
-     "17841468705843588 story": "17960615775290195"
-    },
-    "youtube": "all 5 channels"
+    "publish_existing_containers (made 19:11 IST, expire ~24h; check status_code FINISHED; if expired, create new)": "DONE (published 08:15 11 Dec)",
+    "youtube": "all 5 channels",
+    "instagram_done_2026-12-11_08:15": {
+     "gyanfieldofficial reel": "18030978731928176",
+     "gyanfieldofficial story": "18142801936638572",
+     "gyan.field_2.0 reel": "17954894295356889",
+     "gyan.field_2.0 story": "18006554244001716",
+     "rwasscexams story": "18079479386765735"
+    }
    },
    "Jaswant_Singh_Rawat_v3": {
     "instagram reel+story": [
@@ -1018,7 +1019,21 @@
     ],
     "facebook": "all 4 pages",
     "youtube": "all 5 channels",
-    "note": "nothing created on Zapier yet (cap hit); gyan.field already done"
+    "note": "nothing created on Zapier yet (cap hit); gyan.field already done",
+    "ig_containers_11Dec_0820": {
+     "17841438693905011": {
+      "reel": "18126664541289797",
+      "story": "18126664547289797"
+     },
+     "17841459373750665": {
+      "reel": "18018866699979126",
+      "story": "18018866708979126"
+     },
+     "17841468705843588": {
+      "reel": "17960686599290195",
+      "story": "17960686605290195"
+     }
+    }
    },
    "Operation_Polo_1948": {
     "instagram reel+story": [
@@ -1028,7 +1043,21 @@
     ],
     "facebook": "all 4 pages",
     "youtube": "all 5 channels",
-    "note": "nothing created on Zapier yet (cap); gyan.field already done"
+    "note": "nothing created on Zapier yet (cap); gyan.field already done",
+    "ig_containers_11Dec_0820": {
+     "17841438693905011": {
+      "reel": "18126664583289797",
+      "story": "18126664610289797"
+     },
+     "17841459373750665": {
+      "reel": "18018866756979126",
+      "story": "18018866765979126"
+     },
+     "17841468705843588": {
+      "reel": "17960686614290195",
+      "story": "17960686617290195"
+     }
+    }
    }
   },
   "telegram": "owner NOT yet told on Telegram about the 19:07, 20:07 and 21:07 slots; send one message covering all three after reset. Text messages after update id 54 also unread (Zapier down).",
