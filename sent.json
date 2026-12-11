@@ -64,5 +64,71 @@
     "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
    }
   ]
+ },
+ {
+  "batch": "b1796957207",
+  "time": 1796957262,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/UP_Police_Constable_2026.mp4",
+    "ok": true,
+    "message_id": 139
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/UP_Police_Constable_2026.mp4",
+    "ok": true,
+    "message_id": 140
+   },
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/NDA_Kaise_Bane_2027.mp4",
+    "ok": true,
+    "message_id": 141
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/NDA_Kaise_Bane_2027.mp4",
+    "ok": true,
+    "message_id": 142
+   },
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SSC_GD_Kaun_Si_Force.mp4",
+    "ok": true,
+    "message_id": 143
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SSC_GD_Kaun_Si_Force.mp4",
+    "ok": true,
+    "message_id": 144
+   },
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CRPF_Constable_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 145
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CRPF_Constable_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 146
+   },
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CISF_vs_CRPF.mp4",
+    "ok": true,
+    "message_id": 147
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CISF_vs_CRPF.mp4",
+    "ok": true,
+    "message_id": 148
+   }
+  ]
  }
 ]
