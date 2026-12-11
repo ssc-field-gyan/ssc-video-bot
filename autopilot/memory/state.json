@@ -464,7 +464,7 @@
     9,
     10
    ],
-   "last_update_id": 138,
+   "last_update_id": 150,
    "skipped": [],
    "videos": {
     "1": {
@@ -1045,7 +1045,7 @@
   ]
  },
  "zapier_pending": {
-  "why": "2026-12-10 19:14 IST: Zapier MCP daily limit (250 calls, Pro trial) reached. Resets midnight UTC = 05:30 IST 11 Dec. No Zapier (IG x3, FB, YT, Telegram) works before then: do not retry.",
+  "why": "RESOLVED 11 Dec 08:15: Zapier works again; IG/FB backlog posted. Only YouTube remains (see youtube_catchup).",
   "until_reset": "20:07 and 21:07 slots on 10 Dec: post only gyan.field via vidIQ, and list the rest here as pending. No vidIQ YouTube quota left until 13:30 IST 11 Dec.",
   "after_reset_first_job": {
    "Vikram_Batra_v2": {
@@ -1061,9 +1061,9 @@
     "youtube": "all 5 channels"
    }
   },
-  "telegram": "owner NOT yet told on Telegram about the 19:07, 20:07 and 21:07 slots; send one message covering all three after reset. Text messages after update id 54 also unread (Zapier down).",
+  "telegram": "DONE 11 Dec 08:50 (msgs 149/150): owner told about 10 Dec 19:07-21:07 slots",
   "night_review_telegram": {
-   "status": "PENDING - send to both owner chats after 05:30 IST 11 Dec, together with the slots message",
+   "status": "SENT 11 Dec 08:50 (in msgs 149/150)",
    "text": "Night review (10 Dec): Zapier ki daily limit khatam thi, isliye raat ko naye numbers nahi mile. Dopahar 12:45 ke hisab se gyan.field top 3: Delhi Police 51.8K, BSF vs ITBP 8K, Para SF 3K. Kam chale: Longewala 374, Meghdoot 362. YouTube main: 7 subs, 1,311 total views. Aaj ka plan: 4 kaise bane, 2 comparison, 2 special forces, 1 modern operation, 1 anniversary. Topics: UP Police constable, SSC GD me kaun si force, CISF vs CRPF, Garud commando."
   },
   "night_review_drive": "stats-app Drive file not refreshed on 10 Dec (Zapier cap, no new gyan.field data)"
