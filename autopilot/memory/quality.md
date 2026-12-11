@@ -1,5 +1,13 @@
 # Quality log — every video rated /10 before it is sent (owner 2026-12-11: "har editing ko 10 me rating do, fir improve karo")
 | date | video | score | main problems | fixed in |
 |---|---|---|---|---|
-| 2026-12-11 | UP_Police_Constable_2026 | 7/10 | ~10 s: camera on empty building while "2954 पद" is said; ~43 s officer + "पुलिस थाना" sign cut at right edge; number badges only for 1–2 (3–5 missing); race card tilted/smaller than others | not re-rendered (rule starts 12 Dec) |
+| 2026-12-11 | UP_Police_Constable_2026 | 7/10 → v2 8/10 | number badges only for 1–2 (3–5 missing); race card overlapped header line; (the "empty building" frames were only the 0.6 s scene transition — correction) | v2: 2D badge on every numbered scene, race card lowered |
 | 2026-12-11 | Garud_Commando | 6.5/10 → v2 7.5/10 | FACT: card + voice said 52 weeks, sources say 72-week basic training; memorial 9 s nearly static, name label covered the flag; obstacle scene camera ends on empty desert | v2: 72 weeks (voice + card), tribute camera orbit + flag moved |
+| 2026-12-11 | NDA_Kaise_Bane_2027 | 7.5/10 → v2 8/10 | badge 3 missing (exam scene) | v2 badge |
+| 2026-12-11 | SSC_GD_Kaun_Si_Force | 8/10 | ranks 1–4 shown, numbers add up (25,487 incl. SSF 23); "2" badge half off-screen at one moment (3D badge) | engine now draws badges in 2D for future videos |
+| 2026-12-11 | CRPF_Constable_Kaise_Bane | 7/10 → v2 8/10 | badges 2–4 missing; race card overlapped header line | v2 badges + card lowered |
+| 2026-12-11 | CISF_vs_CRPF | 7.5/10 | facts OK (1969/1939, posts, level-3); two 'guide' scenes look alike; fine | not re-rendered |
+| 2026-12-11 | CoBRA_Commando | 7/10 | facts OK (2008, 201–210 bn, women 2021); lone "1" badge with no list; long similar jungle shots | story fixed (badge removed) for any re-render |
+| 2026-12-11 | Manoj_Pandey_Khalubar_1999 | 7.5/10 | strong visuals; explosion blobs cover the frame for ~1 s | not re-rendered |
+| 2026-12-11 | Hoshiar_Singh_Basantar_1971 | 7.5/10 | facts OK (3 Grenadiers, Jarpal, 15–17 Dec, 85 enemy); good battle shots | not re-rendered |
+Engine fixes 2026-12-11: number badge now 2D at a fixed spot for EVERY template (o.num); run_test card lowered; tribute camera orbit. QA lesson: a frame grabbed during the 0.6 s scene transition can look empty — probe ±1 s before calling it a dead shot.

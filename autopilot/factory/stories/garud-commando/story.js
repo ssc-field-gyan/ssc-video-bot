@@ -30,7 +30,6 @@ const STORY=[
   "o": {
    "who": "airforce",
    "place": "airbase",
-   "num": "1",
    "card": [
     "सीधी भर्ती",
     "एयरमैन के रूप में"

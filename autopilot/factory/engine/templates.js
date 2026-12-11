@@ -631,7 +631,7 @@ Object.assign(TPL, {
     fn(u, t, d, o) { guidePlace(o.place || 'ground', t); const n = o.crowd || 0, who = o.who || 'police';
       guideWho(who, 0, 1.5, t, o.pose || (u > 0.6 ? 'salute' : 'idle'), 1.15, 1, o.female);
       for (let i = 0; i < n; i++) guideWho(o.crowdWho || who, (i % 2 ? 1 : -1) * (1.6 + Math.floor(i / 2) * 1.4), 0.2 - Math.floor(i / 2) * 0.6, t + i, 'idle', 1.05, 3 + i, o.crowdFemale && i % 2);
-      if (o.num) popSign(u, 0.35, -1.75, 6.3, 1.2, 1.2, 1.2, [o.num], '#b71c1c', '#ffffff', {});
+      // number badge is drawn in 2D by frame.js for every template (o.num)
       if (o.card) popSign(u, 0.5, 0, 4.75, 1, 7, 1.05 * o.card.length + 0.5, o.card, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   // two forces / two routes side by side. o: {a:{who,card,female}, b:{who,card,female}, place}
   vs_split: { bg: ['#1d2a4a', '#c98a5a'], camf(u) { const s = ease(u); return { e: [0, 3.8, 19.5 - s * 1.5], c: [0, 3.8, 0] }; },
@@ -650,7 +650,7 @@ Object.assign(TPL, {
     fn(u, t, d, o) { flatG('#6f8f4a'); sunT(-12, 5, -55, '#ffcf80'); box(0, 0.02, 0, 120, 0.04, 6, '#b5553a'); for (const z of [-1.5, 0, 1.5]) box(0, 0.05, z, 120, 0.02, 0.06, '#f2f2f2');
       for (let i = 0; i < 6; i++) { const x = 6 - i * 2.3 - ((u * 3) % 30) * 0.4, z = -1.6 + (i % 3) * 1.5; person({ x, z, s: 1, t: t * 1.1 + i, pose: 'run', ry: -Math.PI / 2, shirt: ['#2e7dd1', '#c62828', '#2e7d32', '#f9a825', '#6a1b9a', '#00838f'][i] }); if (o.female && i % 2 === 0) hairF(x, z, 1); }
       for (let i = 0; i < 8; i++) tree(-30 + i * 7, -12, 1.4, t);
-      if (o.sign) popSign(u, 0.5, -1.5, 5.3, 1, 6.6, 1.05 * o.sign.length + 0.5, o.sign, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+      if (o.sign) popSign(u, 0.5, -1.5, 4.5, 1, 6.6, 1.05 * o.sign.length + 0.5, o.sign, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   // height / chest measurement (PST). o: {sign:[lines], female}
   measure: { bg: ['#6f9ccf', '#f0d9b0'], camf(u) { const s = ease(u); return { e: [2.5 - s * 2, 3, 12], c: [0, 2.8, 0] }; },
     fn(u, t, d, o) { lawnG('#8f9a6a'); box(0, 2.5, -4, 14, 5, 0.3, '#e8e2d2'); cyl(0.9, 1.6, -0.3, 0.06, 3.2, '#c9c9c9'); for (let i = 0; i < 12; i++) box(0.98, 0.4 + i * 0.22, -0.3, 0.12, 0.02, 0.06, '#b71c1c');

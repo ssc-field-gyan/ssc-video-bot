@@ -20,6 +20,8 @@ function frame(t){
  x2.textAlign='center';x2.textBaseline='middle';
  x2.fillStyle='#b71c1c';x2.beginPath();x2.roundRect(340,96,400,70,16);x2.fill();x2.fillStyle='#fff';x2.font='700 38px Pop';x2.fillText('Gyan Field',540,133);
  x2.font='500 24px Pop';x2.fillStyle='rgba(255,255,255,.9)';x2.shadowColor='#000';x2.shadowBlur=6;x2.fillText(''+SUBTITLE+'',540,212);x2.shadowBlur=0;
+ // numbered-point badge (QA 2026-12-11): 2D, same place for every template, shown for the whole scene
+ {const sc=SC[i];if(sc&&sc.num&&!(mix!==null&&Math.abs(t-sc.a)<.3)){const p=back(clamp((t-sc.a)/.35)),fade=clamp((sc.b-t)/.2);x2.save();x2.globalAlpha=fade;x2.translate(120,330);x2.scale(p,p);x2.fillStyle='#b71c1c';x2.strokeStyle='#fff';x2.lineWidth=5;x2.beginPath();x2.roundRect(-52,-52,104,104,20);x2.fill();x2.stroke();x2.fillStyle='#fff';x2.font='800 64px Pop';x2.fillText(''+sc.num,0,6);x2.restore()}}
  for(const[a,b,tx,bg,fg,bd,y]of HUD){if(t<a||t>b)continue;const p=back((t-a)/.4),fade=clamp((b-t)/.25);x2.save();x2.globalAlpha=fade;x2.translate(540,y);x2.scale(p,p);
   x2.font='700 38px Pop';const w=Math.min(1000,x2.measureText(tx).width+56);x2.fillStyle=bg;x2.strokeStyle=bd;x2.lineWidth=5;x2.beginPath();x2.roundRect(-w/2,-32,w,64,16);x2.fill();x2.stroke();x2.fillStyle=fg;x2.fillText(tx,0,4);x2.restore()}
  let gi=-1;GR.forEach((g,k)=>{if(t>=g[0][1]-.04)gi=k});

@@ -54,7 +54,6 @@ const STORY=[
   "o": {
    "who": "capf",
    "place": "jungle",
-   "num": "1",
    "card": [
     "सीधी भर्ती नहीं",
     "CRPF से चयन"
