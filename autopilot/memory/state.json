@@ -384,6 +384,131 @@
    },
    "last_update_id": 54,
    "skipped": []
+  },
+  "2026-12-11": {
+   "ideas": [
+    {
+     "n": 1,
+     "title": "UP Police Constable 2026 kaise bane",
+     "slug": "up-police-constable-2026",
+     "cat": "joining_guide"
+    },
+    {
+     "n": 2,
+     "title": "NDA kaise bane (NDA-I 2027)",
+     "slug": "nda-kaise-bane",
+     "cat": "joining_guide"
+    },
+    {
+     "n": 3,
+     "title": "SSC GD: kaun si force chunein",
+     "slug": "ssc-gd-force-chunein",
+     "cat": "joining_guide"
+    },
+    {
+     "n": 4,
+     "title": "CRPF Constable kaise bane",
+     "slug": "crpf-constable-kaise-bane",
+     "cat": "joining_guide"
+    },
+    {
+     "n": 5,
+     "title": "CISF vs CRPF",
+     "slug": "cisf-vs-crpf",
+     "cat": "force_comparison"
+    },
+    {
+     "n": 6,
+     "title": "NDA vs Agniveer",
+     "slug": "nda-vs-agniveer",
+     "cat": "force_comparison"
+    },
+    {
+     "n": 7,
+     "title": "Garud Commando kaise bante hain",
+     "slug": "garud-commando",
+     "cat": "special_forces"
+    },
+    {
+     "n": 8,
+     "title": "CoBRA Commando (CRPF)",
+     "slug": "cobra-commando",
+     "cat": "special_forces"
+    },
+    {
+     "n": 9,
+     "title": "Capt Manoj Pandey, Khalubar 1999",
+     "slug": "manoj-pandey-1999",
+     "cat": "modern_operation"
+    },
+    {
+     "n": 10,
+     "title": "Maj Hoshiar Singh, Basantar 1971",
+     "slug": "hoshiar-singh-1971",
+     "cat": "anniversary"
+    }
+   ],
+   "ideas_msg_id": [
+    123,
+    124
+   ],
+   "picked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "last_update_id": 54,
+   "skipped": [],
+   "videos": {
+    "1": {
+     "slug": "up-police-constable-2026",
+     "status": "todo"
+    },
+    "2": {
+     "slug": "nda-kaise-bane",
+     "status": "todo"
+    },
+    "3": {
+     "slug": "ssc-gd-force-chunein",
+     "status": "todo"
+    },
+    "4": {
+     "slug": "crpf-constable-kaise-bane",
+     "status": "todo"
+    },
+    "5": {
+     "slug": "cisf-vs-crpf",
+     "status": "todo"
+    },
+    "6": {
+     "slug": "nda-vs-agniveer",
+     "status": "todo"
+    },
+    "7": {
+     "slug": "garud-commando",
+     "status": "todo"
+    },
+    "8": {
+     "slug": "cobra-commando",
+     "status": "todo"
+    },
+    "9": {
+     "slug": "manoj-pandey-1999",
+     "status": "todo"
+    },
+    "10": {
+     "slug": "hoshiar-singh-1971",
+     "status": "todo"
+    }
+   },
+   "research_note": "Facts verified 11 Dec: UP Police notice PRPB-B-18/2026 (10 Dec 2026, uppbpb.gov.in, read via Gemini doc); UPSC NDA-I 2027 notice 3/2027; SSC GD 2026 notice 01.12.2025; PIB Agnipath PRID 1833747/2213415; Wikipedia for Garud/CoBRA/CISF/CRPF/Manoj Pandey/Hoshiar Singh. Agniveer age: PIB says 17.5-21, news says 22 for 2026-27: not used. ITBP page blocked: ITBP comparison dropped."
   }
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
@@ -899,5 +1024,85 @@
    "Zapier 250 calls/day resets 05:30 IST. 7 slots x ~20 + backlog of 3 videos is near the cap: do the 3 backlog videos first, fill no extra slots, at most one YT catch-up try per run, and KEEP 20 calls for the 21:36 night review (it got 0 on 10 Dec).",
    "Parliament_Attack_2001_v3.mp4 is ready and unposted: post it on 13 Dec (anniversary)."
   ]
+ },
+ "schedule_2026-12-12": {
+  "status": "APPROVED - owner rule 2026-12-10 08:12 (auto-post, no OK). Only Change/Skip hold.",
+  "day_of_videos": "2026-12-11",
+  "slots": [
+   {
+    "time": "09:07",
+    "n": "7",
+    "topic": "Garud Commando kaise bante hain",
+    "file": null,
+    "ready": false
+   },
+   {
+    "time": "11:07",
+    "n": "9",
+    "topic": "Capt Manoj Pandey, Khalubar 1999",
+    "file": null,
+    "ready": false
+   },
+   {
+    "time": "12:07",
+    "n": "1",
+    "topic": "UP Police Constable 2026 kaise bane",
+    "file": null,
+    "ready": false
+   },
+   {
+    "time": "13:07",
+    "n": "4",
+    "topic": "CRPF Constable kaise bane",
+    "file": null,
+    "ready": false
+   },
+   {
+    "time": "16:07",
+    "n": "8",
+    "topic": "CoBRA Commando (CRPF)",
+    "file": null,
+    "ready": false
+   },
+   {
+    "time": "17:07",
+    "n": "5",
+    "topic": "CISF vs CRPF",
+    "file": null,
+    "ready": false
+   },
+   {
+    "time": "19:07",
+    "n": "2",
+    "topic": "NDA kaise bane (NDA-I 2027)",
+    "file": null,
+    "ready": false
+   },
+   {
+    "time": "20:07",
+    "n": "3",
+    "topic": "SSC GD: kaun si force chunein",
+    "file": null,
+    "ready": false
+   },
+   {
+    "time": "21:07",
+    "n": "6",
+    "topic": "NDA vs Agniveer",
+    "file": null,
+    "ready": false
+   }
+  ],
+  "free_slots": [
+   "08:07"
+  ],
+  "hold": [
+   {
+    "n": "10",
+    "topic": "Hoshiar Singh, Basantar",
+    "post_on": "2026-12-17 12:07 (anniversary 15-17 Dec)"
+   }
+  ],
+  "note": "Night plan slot_order: joining guides at 12:07, 19:07, 20:07. vidIQ YT main 3/day: use for 12:07, 19:07, 20:07 if Zapier YT throttles."
  }
 }
