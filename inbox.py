@@ -24,13 +24,17 @@ if os.path.exists('send.json'):
     if job.get('batch') and job['batch'] not in done_batches:
         res = []
         for it in job.get('items', []):
-            q = {'chat_id': it['chat_id'], 'video': it['video_url'], 'caption': it.get('caption', '')[:1024], 'supports_streaming': 'true'}
             try:
-                r = json.load(urllib.request.urlopen(urllib.request.Request(f'https://api.telegram.org/bot{B}/sendVideo', data=urllib.parse.urlencode(q).encode()), timeout=120))
-                res.append({'chat_id': it['chat_id'], 'video_url': it['video_url'], 'ok': True, 'message_id': r['result']['message_id']})
+                fn = 'out_' + it['video_url'].rsplit('/', 1)[-1]
+                if not os.path.exists(fn): urllib.request.urlretrieve(it['video_url'], fn)
+                out = subprocess.run(['curl', '-s', '-F', 'video=@' + fn, '--form-string', 'chat_id=' + str(it['chat_id']),
+                                      '--form-string', 'caption=' + it.get('caption', '')[:1024], '--form-string', 'supports_streaming=true',
+                                      f'https://api.telegram.org/bot{B}/sendVideo'], capture_output=True, text=True, timeout=300).stdout
+                r = json.loads(out)
+                if r.get('ok'): res.append({'chat_id': it['chat_id'], 'video_url': it['video_url'], 'ok': True, 'message_id': r['result']['message_id']})
+                else: res.append({'chat_id': it['chat_id'], 'video_url': it['video_url'], 'ok': False, 'error': out[:200]})
             except Exception as e:
-                body = e.read().decode()[:200] if hasattr(e, 'read') else str(e)[:200]
-                res.append({'chat_id': it['chat_id'], 'video_url': it['video_url'], 'ok': False, 'error': body})
+                res.append({'chat_id': it['chat_id'], 'video_url': it['video_url'], 'ok': False, 'error': str(e)[:200]})
             time.sleep(1)
         sent.append({'batch': job['batch'], 'time': int(time.time()), 'results': res})
         json.dump(sent, open('inbox/sent.json', 'w'), ensure_ascii=False, indent=1)
