@@ -16,3 +16,4 @@ Engine fixes 2026-12-11: number badge now 2D at a fixed spot for EVERY template 
 | 2026-12-12 | Agniveer_Army_GD_Kaise_Bane | 8/10 | 45.1 s, -14.0 LUFS, 0 silences/black; facts Agniveer RY-2027 notification; card pops ~1 s after scene start (empty frame at scene start), otherwise clean | not re-rendered |
 | 2026-12-12 | CISF_Constable_Kaise_Bane | 8/10 | 55.0 s, -15.0 LUFS, 0 silences/black; facts SSC GD 2026 notice; sheet 'empty' frame was the 0.6 s transition (probed) | not re-rendered |
 | 2026-12-12 | Agniveer_vs_SSC_GD | 7/10 (stills) → 8/10 | 46.9 s, -14.3 LUFS; first draft was 7 identical vs_split shots (static) → swapped 3 to exam_hall/guide cards before render | fixed pre-render |
+| 2026-12-12 | ITBP_vs_SSB | 7/10 (stills) → 8/10 | 44.3 s, -15.0 LUFS; draft had 5 static vs_split shots → 2 swapped to exam_hall/guide before render; contact-sheet 'empty' frames were transitions (probed) | fixed pre-render |
