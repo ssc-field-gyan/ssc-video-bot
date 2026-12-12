@@ -28,3 +28,4 @@
 - 2026-12-12 CDS (I) 2027 kaise bane — built 8/10 (extra #17), ready_queue FRONT (form closes 22 Dec)
 - 2026-12-12 BSF vs Assam Rifles — built 8/10 (extra #18), in ready_queue
 - 2026-12-12 Major Sandeep Unnikrishnan 26/11 — built 8.5/10 (extra #19), in ready_queue
+- 2026-12-12 posted: CISF vs CRPF (17:07)

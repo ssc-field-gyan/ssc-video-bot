@@ -521,7 +521,7 @@
     },
     "5": {
      "slug": "cisf-vs-crpf",
-     "status": "ready_scheduled",
+     "status": "posted",
      "file": "CISF_vs_CRPF.mp4",
      "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CISF_vs_CRPF.mp4",
      "yt_title": "CISF vs CRPF: कौन सी Force बेहतर? काम, पद, Salary #shorts",
@@ -1748,6 +1748,35 @@
     267,
     268
    ]
+  },
+  {
+   "date": "2026-12-12T17:20+05:30",
+   "what": "CISF_vs_CRPF (slot 17:07)",
+   "gyan_field_direct": "https://www.instagram.com/reel/Dg2N4U7hWkP/",
+   "instagram_media_ids": {
+    "gyanfieldofficial": {
+     "reel": "18139786132660253",
+     "story": "17960450469297854"
+    },
+    "gyan.field_2.0": {
+     "reel": "18142435732638808",
+     "story": "18122313611117928"
+    },
+    "rwasscexams": {
+     "reel": "18086778527413065",
+     "story": "17945630586390137"
+    }
+   },
+   "facebook_videos": {
+    "1533055376554455": "2381083422431570",
+    "1493295573863847": "1188382613716130",
+    "1393751717164816": "1727463085556538",
+    "1454275014443464": "1914883346016623"
+   },
+   "youtube": {
+    "main": "https://www.youtube.com/watch?v=pajje2W7P08",
+    "route": "vidIQ (Zapier throttled 17:12)"
+   }
   }
  ],
  "youtube_vidiq_quota": {
@@ -1964,7 +1993,8 @@
     "n": "5",
     "topic": "CISF vs CRPF",
     "file": "CISF_vs_CRPF.mp4",
-    "ready": true
+    "ready": true,
+    "posted": "2026-12-12T17:20+05:30 (IG x3 reel+story + gyan.field + FB x4 + YT main pajje2W7P08 via vidIQ; Zapier YT throttled)"
    },
    {
     "time": "19:07",
@@ -2320,5 +2350,5 @@
   }
  ],
  "yt_main_queue": [],
- "vidiq_yt_left_2026-12-12": "1 left after 16:12 IST (resets 13:30 IST 13 Dec)"
+ "vidiq_yt_left_2026-12-12": "0 left after 17:15 IST (CISF vs CRPF); resets 13:30 IST 13 Dec"
 }
