@@ -205,3 +205,10 @@ numbered badge (`num`) must be set on every numbered point scene.
 - Posting: the 10 daily slots get the 10 best-rated unposted videos (oldest first on ties); extra finished videos wait in
   state.json `ready_queue` and fill the next days' slots. (Posting the same accounts 30–40×/day risks reach/spam limits — more slots only if owner asks.)
 - Bottleneck to watch: Gemini TTS daily quota (≈7–8 voices/day seen on 10 Dec). When it runs out, note "voice quota" in state and continue after reset.
+
+## YOUTUBE PRIORITY (2026-12-12 11:20, owner: "YouTube pe video upload nahi ho raha")
+Zapier upload is throttled again most of the time (only ~1 upload per run gets through, then "throttled"); vidIQ gives 3/day (resets 13:30 IST).
+5 channels × 10 videos = 50 uploads/day is far above what these free routes allow. Until the owner decides otherwise:
+1. MAIN channel first, always: for each due slot try Zapier main ONCE; if throttled use vidIQ main (if quota left); else add to `yt_main_queue`.
+2. Every run, before anything else on YouTube: upload the oldest item of `yt_main_queue` (Zapier once, then vidIQ).
+3. Channels 2.0/5.0/19.0/20.0 only when main has nothing pending AND Zapier is not throttled in this run.
