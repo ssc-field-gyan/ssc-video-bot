@@ -792,5 +792,37 @@
     "error": null
    }
   ]
+ },
+ {
+  "batch": "b1797085324",
+  "time": 1797085347,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/HAWS_Gulmarg.mp4",
+    "ok": true,
+    "message_id": 287
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/HAWS_Gulmarg.mp4",
+    "ok": true,
+    "message_id": 288
+   },
+   {
+    "chat_id": "7942459919",
+    "text": true,
+    "ok": true,
+    "message_id": 289,
+    "error": null
+   },
+   {
+    "chat_id": "1178537259",
+    "text": true,
+    "ok": true,
+    "message_id": 290,
+    "error": null
+   }
+  ]
  }
 ]
