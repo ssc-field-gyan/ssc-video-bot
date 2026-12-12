@@ -520,5 +520,37 @@
     "error": null
    }
   ]
+ },
+ {
+  "batch": "b1797065687",
+  "time": 1797065715,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Territorial_Army_Officer_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 247
+   },
+   {
+    "chat_id": "7942459919",
+    "text": true,
+    "ok": true,
+    "message_id": 248,
+    "error": null
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Territorial_Army_Officer_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 249
+   },
+   {
+    "chat_id": "1178537259",
+    "text": true,
+    "ok": true,
+    "message_id": 250,
+    "error": null
+   }
+  ]
  }
 ]
