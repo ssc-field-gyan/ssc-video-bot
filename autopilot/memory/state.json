@@ -508,7 +508,7 @@
     },
     "4": {
      "slug": "crpf-constable-kaise-bane",
-     "status": "ready_scheduled",
+     "status": "posted",
      "file": "CRPF_Constable_Kaise_Bane_v2.mp4",
      "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CRPF_Constable_Kaise_Bane_v2.mp4",
      "yt_title": "CRPF Constable कैसे बनें? 10वीं पास, 5 km दौड़ | SSC GD #shorts",
@@ -1598,6 +1598,35 @@
     238
    ],
    "note": "no build this run: Gemini voice quota till ~13:35 IST; Garud/Manoj YT left for 13:32 vidIQ chat plan (avoid duplicates); tg_inbox action did not answer in 2 min, inbox had no new items"
+  },
+  {
+   "date": "2026-12-12T13:15+05:30",
+   "what": "CRPF_Constable_Kaise_Bane_v2 (slot 13:07)",
+   "gyan_field_direct": "https://www.instagram.com/reel/Dg1yVJ_AukU/",
+   "instagram_media_ids": {
+    "gyanfieldofficial": {
+     "reel": "18121364069044167",
+     "story": "17993799777091476"
+    },
+    "gyan.field_2.0": {
+     "reel": "18191407885417984",
+     "story": "18123160546993977"
+    },
+    "rwasscexams": {
+     "reel": "17963808105015260",
+     "story": "17979464400151448"
+    }
+   },
+   "facebook_videos": {
+    "1533055376554455": "2391799744987588",
+    "1493295573863847": "1858715328611477",
+    "1393751717164816": "1182463794730497",
+    "1454275014443464": "1003111242519452"
+   },
+   "youtube": {
+    "main": "https://www.youtube.com/watch?v=UUIZvmvO3pk",
+    "route": "Zapier (not throttled 13:09)"
+   }
   }
  ],
  "youtube_vidiq_quota": {
@@ -1798,7 +1827,8 @@
     "n": "4",
     "topic": "CRPF Constable kaise bane",
     "file": "CRPF_Constable_Kaise_Bane_v2.mp4",
-    "ready": true
+    "ready": true,
+    "posted": "2026-12-12T13:15+05:30 (IG x3 reel+story + gyan.field + FB x4 + YT main UUIZvmvO3pk)"
    },
    {
     "time": "16:07",

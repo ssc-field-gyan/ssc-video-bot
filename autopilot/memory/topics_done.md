@@ -21,3 +21,4 @@
 - 2026-12-12 Garud commando kaise bante hain — posted 09:15 (09:07 slot): IG x3 + gyan.field + FB x4; YT pending (throttled)
 - 2026-12-12 Capt Manoj Pandey, Khalubar 1999 — posted 11:20 (11:07 slot): IG x3 + gyan.field + FB x4; YT pending (throttled)
 - 2026-12-12 UP Police Constable 2026 kaise bane — posted 12:15 (12:07 slot): IG x3 + gyan.field + FB x4 + YT main QzYNz7_Zz5c
+- 2026-12-12 CRPF Constable kaise bane — posted 13:07 everywhere (YT main UUIZvmvO3pk)
