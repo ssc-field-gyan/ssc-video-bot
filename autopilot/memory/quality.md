@@ -20,3 +20,4 @@ Engine fixes 2026-12-11: number badge now 2D at a fixed spot for EVERY template 
 | 2026-12-12 | CAPF_Assistant_Commandant_Kaise_Bane | 7/10 → v2 | 46.3 s, -14.8 LUFS; interview (UPSC) shown at 'पुलिस थाना' — story.js was stale (galti #26); else clean | v2: rebuilt story (academy), re-render |
 | 2026-12-12 | Agniveer_4_Saal_Baad | 7/10 (stills) → 8/10 | 40.7 s (short), -15.0 LUFS; draft had 7 identical guide/ground shots → varied places + lineup before render; render tail broke when make_video.sh was edited mid-run (muxed by hand) | fixed pre-render |
 | 2026-12-12 | Ghatak_Commando | 8/10 | 38.7 s (short), -14.6 LUFS; shoot_range showed black NSG kit → added o.kit to template, olive here; good motion | fixed pre-render |
+| 2026-12-12 | SPG_Commando_Kaise_Bante | 8/10 | 40.0 s (short), -14.2 LUFS; pre-render: 'police station' backdrop for the 1988 Act removed, car_gate convoy for PM-protection line; sheet 'empty' frame = transition (probed) | fixed pre-render |
