@@ -660,5 +660,37 @@
     "error": null
    }
   ]
+ },
+ {
+  "batch": "b1797070398",
+  "time": 1797070419,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/BSF_vs_Assam_Rifles.mp4",
+    "ok": true,
+    "message_id": 263
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/BSF_vs_Assam_Rifles.mp4",
+    "ok": true,
+    "message_id": 264
+   },
+   {
+    "chat_id": "7942459919",
+    "text": true,
+    "ok": true,
+    "message_id": 265,
+    "error": null
+   },
+   {
+    "chat_id": "1178537259",
+    "text": true,
+    "ok": true,
+    "message_id": 266,
+    "error": null
+   }
+  ]
  }
 ]
