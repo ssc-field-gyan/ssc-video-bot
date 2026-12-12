@@ -628,5 +628,37 @@
     "error": null
    }
   ]
+ },
+ {
+  "batch": "b1797069878",
+  "time": 1797069900,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CDS_I_2027_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 259
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CDS_I_2027_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 260
+   },
+   {
+    "chat_id": "7942459919",
+    "text": true,
+    "ok": true,
+    "message_id": 261,
+    "error": null
+   },
+   {
+    "chat_id": "1178537259",
+    "text": true,
+    "ok": true,
+    "message_id": 262,
+    "error": null
+   }
+  ]
  }
 ]
