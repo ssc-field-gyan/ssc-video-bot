@@ -613,6 +613,90 @@
     "videos 1-5": "msgs 139-148 (both chats), 08:45 IST",
     "videos 7-10": "msgs 151-158 (both chats), 09:30-10:00 IST"
    }
+  },
+  "2026-12-12": {
+   "ideas": [
+    {
+     "n": 1,
+     "title": "BSF Constable कैसे बनें? 10वीं पास, 5 km दौड़ | SSC GD",
+     "slug": "bsf-constable-kaise-bane",
+     "cat": "joining_guide"
+    },
+    {
+     "n": 2,
+     "title": "Agniveer Army GD कैसे बनें? उम्र अब 22 तक | 10वीं, दौड़, सैलरी",
+     "slug": "agniveer-army-gd",
+     "cat": "joining_guide"
+    },
+    {
+     "n": 3,
+     "title": "CISF Constable कैसे बनें? सबसे ज़्यादा पद 14,595 | SSC GD",
+     "slug": "cisf-constable-kaise-bane",
+     "cat": "joining_guide"
+    },
+    {
+     "n": 4,
+     "title": "Agniveer vs SSC GD: कौन बेहतर? उम्र, सैलरी, नौकरी",
+     "slug": "agniveer-vs-ssc-gd",
+     "cat": "force_comparison"
+    },
+    {
+     "n": 5,
+     "title": "ITBP vs SSB: कौन सी फ़ोर्स कहाँ? चीन vs नेपाल-भूटान सीमा",
+     "slug": "itbp-vs-ssb",
+     "cat": "force_comparison"
+    },
+    {
+     "n": 6,
+     "title": "CAPF Assistant Commandant कैसे बनें? Graduate के बाद Officer",
+     "slug": "capf-ac-upsc",
+     "cat": "joining_guide"
+    },
+    {
+     "n": 7,
+     "title": "Agniveer के 4 साल बाद क्या मिलता है? ₹10.04 लाख सेवा निधि",
+     "slug": "agniveer-4-saal-baad",
+     "cat": "joining_guide"
+    },
+    {
+     "n": 8,
+     "title": "Ghatak Commando कौन होते हैं? हर बटालियन की घातक प्लाटून",
+     "slug": "ghatak-commando",
+     "cat": "special_forces"
+    },
+    {
+     "n": 9,
+     "title": "SPG Commando कैसे बनते हैं? PM की सुरक्षा, सीधी भर्ती नहीं",
+     "slug": "spg-commando",
+     "cat": "special_forces"
+    },
+    {
+     "n": 10,
+     "title": "Rifleman Sanjay Kumar PVC: Kargil 1999 की मशीनगन कहानी",
+     "slug": "sanjay-kumar-pvc-1999",
+     "cat": "modern_operation"
+    }
+   ],
+   "ideas_msg_id": [
+    179,
+    180
+   ],
+   "picked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "last_update_id": 174,
+   "skipped": [],
+   "videos": {},
+   "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut."
   }
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
@@ -1542,5 +1626,88 @@
    "Zapier cap hit at 21:10 on BOTH 10 and 11 Dec, so the night review got 0 calls twice. Workers: from 18:07 on, skip YouTube catch-up retries (they burn calls on throttle) and keep >= 25 Zapier calls for 21:36.",
    "Also first thing after the 05:30 IST reset: Job A should pull YT playlist + /videos stats and IG /media likes for the last 7 days and write performance.md, since the night review could not."
   ]
- }
+ },
+ "extra_topics_2026-12-12": [
+  {
+   "title": "Assam Rifles Rifleman kaise bane (SSC GD)",
+   "cat": "joining_guide"
+  },
+  {
+   "title": "SSB Constable kaise bane",
+   "cat": "joining_guide"
+  },
+  {
+   "title": "ITBP Constable kaise bane",
+   "cat": "joining_guide"
+  },
+  {
+   "title": "Navy Agniveer SSR/MR kaise bane (verify on joinindiannavy.gov.in)",
+   "cat": "joining_guide"
+  },
+  {
+   "title": "CDS kaise bane (UPSC CDS-I 2027)",
+   "cat": "joining_guide"
+  },
+  {
+   "title": "Territorial Army officer kaise bane",
+   "cat": "joining_guide"
+  },
+  {
+   "title": "Railway RPF Constable kaise bane",
+   "cat": "joining_guide"
+  },
+  {
+   "title": "Agniveervayu (Air Force) kaise bane 2027",
+   "cat": "joining_guide"
+  },
+  {
+   "title": "Delhi Police Head Constable kaise bane",
+   "cat": "joining_guide"
+  },
+  {
+   "title": "BSF vs Assam Rifles",
+   "cat": "force_comparison"
+  },
+  {
+   "title": "Army jawan vs CAPF jawan: kya farq",
+   "cat": "force_comparison"
+  },
+  {
+   "title": "Navy Agniveer vs Air Force Agniveer",
+   "cat": "force_comparison"
+  },
+  {
+   "title": "Para SF vs NSG",
+   "cat": "force_comparison"
+  },
+  {
+   "title": "Bhairav light commando battalion kya hai",
+   "cat": "special_forces"
+  },
+  {
+   "title": "HAWS Gulmarg: high altitude warfare training",
+   "cat": "special_forces"
+  },
+  {
+   "title": "CIJWS Vairengte: jungle warfare school",
+   "cat": "special_forces"
+  },
+  {
+   "title": "MARCOS vs Garud",
+   "cat": "special_forces"
+  },
+  {
+   "title": "Major Sandeep Unnikrishnan, 26/11",
+   "cat": "modern_operation"
+  },
+  {
+   "title": "Surgical strike 2016",
+   "cat": "modern_operation"
+  },
+  {
+   "title": "Capt Anuj Nayyar MVC, Kargil",
+   "cat": "modern_operation"
+  }
+ ],
+ "voice_quota_2026-12-12": "10 voices used 06:50-06:58 IST (all OK, no quota error yet)"
 }
