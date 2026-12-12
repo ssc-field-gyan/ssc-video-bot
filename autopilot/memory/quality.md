@@ -22,3 +22,4 @@ Engine fixes 2026-12-11: number badge now 2D at a fixed spot for EVERY template 
 | 2026-12-12 | Ghatak_Commando | 8/10 | 38.7 s (short), -14.6 LUFS; shoot_range showed black NSG kit → added o.kit to template, olive here; good motion | fixed pre-render |
 | 2026-12-12 | SPG_Commando_Kaise_Bante | 8/10 | 40.0 s (short), -14.2 LUFS; pre-render: 'police station' backdrop for the 1988 Act removed, car_gate convoy for PM-protection line; sheet 'empty' frame = transition (probed) | fixed pre-render |
 | 2026-12-12 | Sanjay_Kumar_PVC_Kargil_1999 | 8/10 | 54.2 s, -15.3 LUFS (0.3 below band); hook line fixed to citation ('picked up the UMG the enemy left', not 'snatched'); hand-to-hand line shown as enemy charge (snow_assault) — loose but OK; MG pickup via crawl_grab | fixed pre-render |
+| 2026-12-12 | Assam_Rifles_Rifleman_Kaise_Bane (extra) | 8/10 | 54.7 s, -14.7 LUFS; same proven SSC GD template, jungle place | - |
