@@ -707,7 +707,7 @@
     9,
     10
    ],
-   "last_update_id": 174,
+   "last_update_id": 228,
    "skipped": [],
    "videos": {
     "1": {
@@ -830,13 +830,24 @@
      "description": "UPSC CAPF (AC) 2026: 349 पद (BSF 108, CRPF 106, CISF 70, SSB 53, ITBP 12)। उम्र 20–25, ग्रेजुएट। पेपर 1 (250) + पेपर 2 (200), फ़िज़िकल 100 m 16 सेकंड / 800 m 3:45, इंटरव्यू 150 अंक, फिर मेडिकल और मेरिट।\nSource: UPSC Examination Notice No. 08/2026-CAPF (as reported by freejobalert.com, careers360.com): posts, age, papers, PET, interview.\nआप CAPF अफ़सर बनोगे? कमेंट करो।\n#CAPF #UPSCCAPF #AssistantCommandant #BSF #CRPF #Shorts #GyanField",
      "caption": "UPSC CAPF (AC) 2026: 349 पद (BSF 108, CRPF 106, CISF 70, SSB 53, ITBP 12)। उम्र 20–25, ग्रेजुएट। पेपर 1 (250) + पेपर 2 (200), फ़िज़िकल 100 m 16 सेकंड / 800 m 3:45, इंटरव्यू 150 अंक, फिर मेडिकल और मेरिट।\nआप CAPF अफ़सर बनोगे? कमेंट करो।\n#CAPF #UPSCCAPF #AssistantCommandant #BSF #CRPF #Shorts #GyanField",
      "tg_video": "ld-gyan/ssc-video-bot/post-media/CAPF_Assistant_Commandant_Kaise_Bane_v2.mp4\", \"ok\": true, \"message_id\": 221}\n{\"chat_id\": \"1178537259\", \"video_url\": \"https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CAPF_Assistant_Commandant_Kaise_Bane_v2.mp4\", \"ok\": true, \"message_id\": 222}"
+    },
+    "12": {
+     "slug": "ssb-constable-kaise-bane",
+     "status": "final_ready",
+     "file": "SSB_Constable_Kaise_Bane_v2.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SSB_Constable_Kaise_Bane_v2.mp4",
+     "rating": 8.0,
+     "yt_title": "SSB Constable कैसे बनें? नेपाल-भूटान सीमा | SSC GD #shorts",
+     "description": "SSB नेपाल (1,751 km) और भूटान (699 km) सीमा पर; नारा: सेवा, सुरक्षा और बंधुत्व। जवान SSC GD से: 2026 में 1,764 पद, 18–23 साल, 10वीं पास, 80 सवाल/160 अंक/60 मिनट, दौड़ पुरुष 5 km 24 मिनट, महिला 1.6 km 8.5 मिनट, लंबाई 170/157 cm, Level-3 (₹21,700–69,100)।\nSource: SSC GD 2026 notice dated 01.12.2025, ssc.gov.in (paras 2, 3, 5, 7, 12); Wikipedia (Sashastra Seema Bal): borders, motto.\nSSB जॉइन करोगे? कमेंट करो।\n#SSB #SashastraSeemaBal #SSCGD #CAPF #Shorts #GyanField",
+     "caption": "SSB नेपाल (1,751 km) और भूटान (699 km) सीमा पर; नारा: सेवा, सुरक्षा और बंधुत्व। जवान SSC GD से: 2026 में 1,764 पद, 18–23 साल, 10वीं पास, 80 सवाल/160 अंक/60 मिनट, दौड़ पुरुष 5 km 24 मिनट, महिला 1.6 km 8.5 मिनट, लंबाई 170/157 cm, Level-3 (₹21,700–69,100)।\nSSB जॉइन करोगे? कमेंट करो।\n#SSB #SashastraSeemaBal #SSCGD #CAPF #Shorts #GyanField",
+     "tg_video": "busercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SSB_Constable_Kaise_Bane_v2.mp4\", \"ok\": true, \"message_id\": 225}\n{\"chat_id\": \"1178537259\", \"video_url\": \"https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SSB_Constable_Kaise_Bane_v2.mp4\", \"ok\": true, \"message_id\": 226}"
     }
    },
    "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut.",
    "pending_voice": [
     "itbp-constable-kaise-bane"
    ],
-   "ready_queue_note": "SSB (n 12) v2 rendering; ITBP constable waits for voice (quota reset ~13:35 IST)."
+   "ready_queue_note": "ITBP constable (extra) story ready, waits for voice (Gemini TTS quota reset ~13:35 IST) — next worker run after 13:35 should voice + build it, then continue extra_topics_2026-12-12."
   }
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
@@ -1974,6 +1985,15 @@
    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Assam_Rifles_Rifleman_Kaise_Bane.mp4",
    "rating": 8.0,
    "yt_title": "Assam Rifles Rifleman कैसे बनें? 10वीं पास | SSC GD #shorts"
+  },
+  {
+   "day": "2026-12-12",
+   "n": "12",
+   "slug": "ssb-constable-kaise-bane",
+   "file": "SSB_Constable_Kaise_Bane_v2.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SSB_Constable_Kaise_Bane_v2.mp4",
+   "rating": 8.0,
+   "yt_title": "SSB Constable कैसे बनें? नेपाल-भूटान सीमा | SSC GD #shorts"
   }
  ]
 }

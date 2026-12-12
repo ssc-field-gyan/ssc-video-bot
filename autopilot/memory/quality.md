@@ -25,3 +25,4 @@ Engine fixes 2026-12-11: number badge now 2D at a fixed spot for EVERY template 
 | 2026-12-12 | Assam_Rifles_Rifleman_Kaise_Bane (extra) | 8/10 | 54.7 s, -14.7 LUFS; same proven SSC GD template, jungle place | - |
 | 2026-12-12 | SSB_Constable_Kaise_Bane (extra) | 7.5/10 → v2 | 59.0 s, -14.7 LUFS; scene 2 one static guide shot ~9.7 s | v2: split into border card + motto salute scene |
 | 2026-12-12 | CAPF_Assistant_Commandant_Kaise_Bane_v2 | 8/10 | interview now at academy; rest unchanged | sent |
+| 2026-12-12 | SSB_Constable_Kaise_Bane_v2 (extra) | 8/10 | split static scene works; sent |
