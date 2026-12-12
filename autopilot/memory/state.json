@@ -916,6 +916,22 @@
       261,
       262
      ]
+    },
+    "18": {
+     "slug": "bsf-vs-assam-rifles",
+     "status": "final_ready",
+     "file": "BSF_vs_Assam_Rifles.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/BSF_vs_Assam_Rifles.mp4",
+     "rating": 8.0,
+     "yt_title": "BSF vs Assam Rifles: कौन सी फ़ोर्स बेहतर? SSC GD #shorts",
+     "description": "BSF vs असम राइफ़ल्स: स्थापना 1965 vs 1835, सीमा पाकिस्तान-बांग्लादेश vs म्यांमार, कंट्रोल गृह मंत्रालय vs (गृह मंत्रालय + सेना ऑपरेशन), SSC GD 2026 में BSF 616 / AR 1,706 पद, पे लेवल-3।\nSource: SSC GD 2026 notice (01.12.2025, ssc.gov.in); Wikipedia – Border Security Force, Assam Rifles.\nआप कौन सी फ़ोर्स चुनेंगे? कमेंट करो।\n#BSF #AssamRifles #SSCGD #CAPF #SarkariNaukri #Shorts #GyanField",
+     "caption": "BSF या असम राइफ़ल्स – दोनों में भर्ती SSC GD से, पर फ़र्क़ बड़ा है 🇮🇳\n🔹 स्थापना: BSF – 1 दिसंबर 1965 | असम राइफ़ल्स – 1835 (देश की सबसे पुरानी पैरामिलिट्री फ़ोर्स)\n🔹 सीमा: BSF – पाकिस्तान और बांग्लादेश | असम राइफ़ल्स – 2002 से भारत-म्यांमार सीमा, 46 बटालियन\n🔹 कंट्रोल: BSF – गृह मंत्रालय | असम राइफ़ल्स – प्रशासन गृह मंत्रालय, ऑपरेशन भारतीय सेना\n🔹 पिछली SSC GD भर्ती: BSF 616 पद, असम राइफ़ल्स 1,706 पद\n🔹 दौड़, लंबाई और सैलरी (पे लेवल-3, ₹21,700 से) दोनों में एक जैसी\nआप कौन सी फ़ोर्स चुनेंगे? कमेंट करो 👇\n#BSF #AssamRifles #SSCGD #CAPF #BSFvsAssamRifles #SarkariNaukri #Shorts #GyanField",
+     "telegram": [
+      263,
+      264,
+      265,
+      266
+     ]
     }
    },
    "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut.",
@@ -924,7 +940,7 @@
    ],
    "ready_queue_note": "ITBP constable (extra) story ready, waits for voice (Gemini TTS quota reset ~13:35 IST) — next worker run after 13:35 should voice + build it, then continue extra_topics_2026-12-12.",
    "extra_note_14h": "14:07 worker: built TA officer (#14) + RPF constable (#15). Para SF vs NSG researched but Para SF facts not verified (Wikipedia blocked for fetch) - redo with sources. Exam split for TA conflicted -> left out.",
-   "extra_note_15h": "15:07 worker: built Agniveervayu (#16) + CDS (I) 2027 (#17, urgent: form 22 Dec, front of ready_queue). Telegram: no new owner msgs."
+   "extra_note_15h": "15:07 worker: built Agniveervayu (#16), CDS (I) 2027 (#17, urgent: form 22 Dec, front of ready_queue), BSF vs Assam Rifles (#18). Telegram: no new owner msgs, no inbox items. Nothing due to post (16:07 next)."
   }
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
@@ -2052,7 +2068,7 @@
    "cat": "modern_operation"
   }
  ],
- "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK. | RPF voice OK. | 15:1x IST: Agniveervayu voice OK. CDS voice OK.",
+ "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK. | RPF voice OK. | 15:1x IST: Agniveervayu voice OK. CDS voice OK. BSF vs AR voice OK.",
  "schedule_2026-12-13": {
   "status": "APPROVED - owner rule 2026-12-10 08:12 (auto-post, no OK). Only Change/Skip hold.",
   "day_of_videos": "2026-12-12",
@@ -2232,6 +2248,15 @@
    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Agniveervayu_Kaise_Bane.mp4",
    "rating": 8.0,
    "yt_title": "Agniveer Vayu कैसे बनें? 12वीं के बाद Air Force, सैलरी #shorts"
+  },
+  {
+   "day": "2026-12-12",
+   "n": "18",
+   "slug": "bsf-vs-assam-rifles",
+   "file": "BSF_vs_Assam_Rifles.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/BSF_vs_Assam_Rifles.mp4",
+   "rating": 8.0,
+   "yt_title": "BSF vs Assam Rifles: कौन सी फ़ोर्स बेहतर? SSC GD #shorts"
   }
  ],
  "yt_main_queue": [],

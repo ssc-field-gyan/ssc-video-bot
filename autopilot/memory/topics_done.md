@@ -26,3 +26,4 @@
 - 2026-12-12 RPF Constable kaise bane — built 8/10 (extra #15), in ready_queue
 - 2026-12-12 Agniveer Vayu (Air Force) kaise bane — built 8/10 (extra #16), in ready_queue
 - 2026-12-12 CDS (I) 2027 kaise bane — built 8/10 (extra #17), ready_queue FRONT (form closes 22 Dec)
+- 2026-12-12 BSF vs Assam Rifles — built 8/10 (extra #18), in ready_queue
