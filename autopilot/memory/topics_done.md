@@ -24,3 +24,4 @@
 - 2026-12-12 CRPF Constable kaise bane — posted 13:07 everywhere (YT main UUIZvmvO3pk)
 - 2026-12-12 Territorial Army Officer kaise bane — built 8/10 (extra #14), in ready_queue
 - 2026-12-12 RPF Constable kaise bane — built 8/10 (extra #15), in ready_queue
+- 2026-12-12 Agniveer Vayu (Air Force) kaise bane — built 8/10 (extra #16), in ready_queue

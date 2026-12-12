@@ -400,7 +400,7 @@ Object.assign(TPL, {
       if (o.sign) popSign(u, 0.6, 0, 4.4, 2, 5.4, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   training_run: { bg: ['#ff9a5a', '#ffe0b0'], camf(u) { const s = ease(u); return { e: [12 - s * 6, 3.5, 10], c: [-s * 6, 1.6, 0] }; },
     fn(u, t, d, o) { const q = clamp(u / d); flatG(o.beach ? '#e3cf9a' : '#a8925f'); if (o.beach) box(0, -0.1, -30, 160, 0.4, 50, '#2f6fa8'); sunT(-12, 4, -50, '#ffcf80'); box(0, 0.01, 0, 120, 0.04, 4, o.beach ? '#d8c28a' : '#8a7650');
-      for (let i = 0; i < 7; i++) para({ x: 8 - i * 2.6 - q * 10, z: (i % 2) * 1.2 - 0.6, ry: -Math.PI / 2, s: 1, t: t * 1.1 + i, pose: 'run', kit: 'olive', seed: i * 3.7 });
+      for (let i = 0; i < 7; i++) { const R = { x: 8 - i * 2.6 - q * 10, z: (i % 2) * 1.2 - 0.6, ry: -Math.PI / 2, s: 1, t: t * 1.1 + i, pose: 'run' }; if (o.civil) person({ ...R, shirt: ['#2e7dd1', '#c62828', '#2e7d32', '#f9a825', '#6a1b9a', '#f4f4ee', '#00838f'][i], pant: '#263238' }); else para({ ...R, kit: o.kit || 'olive', seed: i * 3.7 }); } // o.civil: candidates in sports kit (recruitment PFT)
       for (let i = 0; i < 12; i++) { const p = ((t * 0.5 + i / 12) % 1); ball(10 - p * 30, 0.3 + p * 0.8, (i % 3) - 1, 0.8 + p, 0.4 + p * 0.5, 0.8 + p, '#cbb488', { noShadow: 1, alpha: 0.5 * (1 - p) }); }
       if (o.sign) popSign(u, 0.6, -q * 6, 4.4, 2, 5.4, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   para_jump: { bg: ['#4f86c8', '#cfe3f5'], camf(u) { const s = ease(u); return { e: [14, 12 - s * 4, 22], c: [0, 10 - s * 4, 0] }; },

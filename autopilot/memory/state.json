@@ -883,6 +883,22 @@
       253,
       254
      ]
+    },
+    "16": {
+     "slug": "agniveervayu-kaise-bane",
+     "status": "final_ready",
+     "file": "Agniveervayu_Kaise_Bane.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Agniveervayu_Kaise_Bane.mp4",
+     "rating": 8.0,
+     "yt_title": "Agniveer Vayu कैसे बनें? 12वीं के बाद Air Force, सैलरी #shorts",
+     "description": "अग्निवीर वायु कैसे बनें: 12वीं 50% + इंग्लिश 50%, उम्र ~17½–21, लंबाई 152 cm, ऑनलाइन टेस्ट (−0.25), 1.6 km दौड़ 7 मिनट (लड़कियाँ 8), 10 पुश-अप/10 सिट-अप/20 स्क्वाट, सैलरी ₹30,000–40,000, सेवा निधि ~₹10.04 लाख, 25% तक रेगुलर।\nSource: IAF Agniveervayu Intake 01/2027 advertisement (paras 5, 13, 14, 19 + PFT annexure); Intake 02/2027 notice (agnipathvayu.cdac.in). ताज़ा नोटिस ज़रूर देखें।\nक्या आप एयरफ़ोर्स जॉइन करेंगे? कमेंट करो।\n#Agniveervayu #IndianAirForce #Agnipath #AirForceJobs #12thPassJobs #SarkariNaukri #Shorts #GyanField",
+     "caption": "एयरफ़ोर्स में अग्निवीर वायु बनना है? 12वीं के बाद पूरा तरीका (IAF अग्निवीरवायु नोटिस के हिसाब से):\n1️⃣ 12वीं पास – कम से कम 50% अंक और इंग्लिश में भी 50% (साइंस: मैथ्स-फ़िज़िक्स-इंग्लिश; नॉन-साइंस: कोई भी स्ट्रीम)\n2️⃣ उम्र लगभग 17½–21 साल (हर इंटेक की जन्म-तिथि नोटिस में देखें), लंबाई कम से कम 152 cm\n3️⃣ ऑनलाइन परीक्षा – हर गलत जवाब पर 0.25 अंक कटेगा\n4️⃣ फ़िज़िकल: 1.6 km दौड़ – लड़के 7 मिनट, लड़कियाँ 8 मिनट; लड़कों के लिए 10 पुश-अप, 10 सिट-अप, 20 स्क्वाट (1-1 मिनट); फिर एडैप्टेबिलिटी टेस्ट और मेडिकल\n5️⃣ सैलरी ₹30,000 (पहला साल) से ₹40,000 (चौथा साल) महीना; 4 साल बाद लगभग ₹10.04 लाख सेवा निधि, 25% तक रेगुलर एयरफ़ोर्स में\nक्या आप एयरफ़ोर्स जॉइन करेंगे? कमेंट करो 👇\n#Agniveervayu #AgniveerVayu #IndianAirForce #Agnipath #AirForceJobs #12thPassJobs #Shorts #GyanField",
+     "telegram": [
+      255,
+      256,
+      257,
+      258
+     ]
     }
    },
    "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut.",
@@ -996,7 +1012,7 @@
     "file": "Parliament_Attack_2001_v3.mp4"
    }
   ],
-  "note": "All files rendered + hosted on post-media (full file for posting, *_tg.mp4 preview). Awaiting owner 'OK all'. Saragarhi (4) already posted on IG+FB at 00:10 as owner's test; YouTube pending."
+  "note": "All files rendered + hosted on post-media (full file for posting, *.mp4 preview). Awaiting owner 'OK all'. Saragarhi (4) already posted on IG+FB at 00:10 as owner's test; YouTube pending."
  },
  "posts": [
   {
@@ -2018,7 +2034,7 @@
    "cat": "modern_operation"
   }
  ],
- "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK. | RPF voice OK.",
+ "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK. | RPF voice OK. | 15:1x IST: Agniveervayu voice OK.",
  "schedule_2026-12-13": {
   "status": "APPROVED - owner rule 2026-12-10 08:12 (auto-post, no OK). Only Change/Skip hold.",
   "day_of_videos": "2026-12-12",
@@ -2179,6 +2195,15 @@
    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/RPF_Constable_Kaise_Bane.mp4",
    "rating": 8.0,
    "yt_title": "RPF Constable कैसे बनें? 10वीं पास, रेलवे पुलिस भर्ती #shorts"
+  },
+  {
+   "day": "2026-12-12",
+   "n": "16",
+   "slug": "agniveervayu-kaise-bane",
+   "file": "Agniveervayu_Kaise_Bane.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Agniveervayu_Kaise_Bane.mp4",
+   "rating": 8.0,
+   "yt_title": "Agniveer Vayu कैसे बनें? 12वीं के बाद Air Force, सैलरी #shorts"
   }
  ],
  "yt_main_queue": [],
