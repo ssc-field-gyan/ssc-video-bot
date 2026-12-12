@@ -482,7 +482,7 @@
     },
     "2": {
      "slug": "nda-kaise-bane",
-     "status": "ready_scheduled",
+     "status": "posted",
      "file": "NDA_Kaise_Bane_2027_v2.mp4",
      "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/NDA_Kaise_Bane_2027_v2.mp4",
      "yt_title": "NDA कैसे बनें? 12वीं के बाद Officer | NDA-I 2027, 394 पद #shorts",
@@ -1807,6 +1807,35 @@
     "main": "https://www.youtube.com/watch?v=pajje2W7P08",
     "route": "vidIQ (Zapier throttled 17:12)"
    }
+  },
+  {
+   "date": "2026-12-12T19:15+05:30",
+   "what": "NDA_Kaise_Bane_2027_v2 (slot 19:07)",
+   "gyan_field_direct": "https://www.instagram.com/reel/Dg2bptJpDdx/",
+   "instagram_media_ids": {
+    "gyanfieldofficial": {
+     "reel": "18150116932598178",
+     "story": "18018616925967153"
+    },
+    "gyan.field_2.0": {
+     "reel": "17924556621531533",
+     "story": "18086037449720509"
+    },
+    "rwasscexams": {
+     "reel": "18207514498336347",
+     "story": "18118002803149223"
+    }
+   },
+   "facebook_videos": {
+    "1533055376554455": "1727586312317517",
+    "1493295573863847": "1557828429502543",
+    "1393751717164816": "1485965459536486",
+    "1454275014443464": "1577830450830274"
+   },
+   "youtube": {
+    "main": "pending (yt_main_queue)",
+    "route": "Zapier throttled 19:12; vidIQ 0 left until 13:30 IST 13 Dec"
+   }
   }
  ],
  "youtube_vidiq_quota": {
@@ -2031,7 +2060,8 @@
     "n": "2",
     "topic": "NDA kaise bane (NDA-I 2027)",
     "file": "NDA_Kaise_Bane_2027_v2.mp4",
-    "ready": true
+    "ready": true,
+    "posted": "2026-12-12T19:15+05:30 (IG x3 reel+story + gyan.field + FB x4; YT main queued: Zapier throttled, vidIQ 0 left)"
    },
    {
     "time": "20:07",
@@ -2397,6 +2427,14 @@
    "yt_title": "Capt Anuj Nayyar MVC: 9 दुश्मन, 3 बंकर | Kargil 1999 #shorts"
   }
  ],
- "yt_main_queue": [],
+ "yt_main_queue": [
+  {
+   "file": "NDA_Kaise_Bane_2027_v2.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/NDA_Kaise_Bane_2027_v2.mp4",
+   "title": "NDA कैसे बनें? 12वीं के बाद Officer | NDA-I 2027, 394 पद #shorts",
+   "description": "NDA-I 2027: 394 पद, जन्म 1 जुलाई 2008 से 1 जुलाई 2011 के बीच, अविवाहित। आर्मी: 12वीं, नेवी/एयर फ़ोर्स: PCM। परीक्षा 11 अप्रैल 2027, आवेदन 22 दिसंबर 2026 शाम 6 बजे तक।\nSource: UPSC Notice No. 3/2027 NDA-I (02.12.2026), upsc.gov.in — paras 1, 3, 4 and Appendix I.\nआप फ़ॉर्म भरोगे? कमेंट करो।\n#NDA #NDA2027 #UPSC #IndianArmy #DefenceJobs #Shorts #GyanField",
+   "added": "2026-12-12T19:12+05:30"
+  }
+ ],
  "vidiq_yt_left_2026-12-12": "0 left after 17:15 IST (CISF vs CRPF); resets 13:30 IST 13 Dec"
 }
