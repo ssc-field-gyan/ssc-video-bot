@@ -552,5 +552,37 @@
     "error": null
    }
   ]
+ },
+ {
+  "batch": "b1797066288",
+  "time": 1797066307,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/RPF_Constable_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 251
+   },
+   {
+    "chat_id": "7942459919",
+    "text": true,
+    "ok": true,
+    "message_id": 252,
+    "error": null
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/RPF_Constable_Kaise_Bane.mp4",
+    "ok": false,
+    "error": "Expecting value: line 1 column 1 (char 0)"
+   },
+   {
+    "chat_id": "1178537259",
+    "text": true,
+    "ok": true,
+    "message_id": 253,
+    "error": null
+   }
+  ]
  }
 ]
