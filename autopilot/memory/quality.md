@@ -23,3 +23,5 @@ Engine fixes 2026-12-11: number badge now 2D at a fixed spot for EVERY template 
 | 2026-12-12 | SPG_Commando_Kaise_Bante | 8/10 | 40.0 s (short), -14.2 LUFS; pre-render: 'police station' backdrop for the 1988 Act removed, car_gate convoy for PM-protection line; sheet 'empty' frame = transition (probed) | fixed pre-render |
 | 2026-12-12 | Sanjay_Kumar_PVC_Kargil_1999 | 8/10 | 54.2 s, -15.3 LUFS (0.3 below band); hook line fixed to citation ('picked up the UMG the enemy left', not 'snatched'); hand-to-hand line shown as enemy charge (snow_assault) — loose but OK; MG pickup via crawl_grab | fixed pre-render |
 | 2026-12-12 | Assam_Rifles_Rifleman_Kaise_Bane (extra) | 8/10 | 54.7 s, -14.7 LUFS; same proven SSC GD template, jungle place | - |
+| 2026-12-12 | SSB_Constable_Kaise_Bane (extra) | 7.5/10 → v2 | 59.0 s, -14.7 LUFS; scene 2 one static guide shot ~9.7 s | v2: split into border card + motto salute scene |
+| 2026-12-12 | CAPF_Assistant_Commandant_Kaise_Bane_v2 | 8/10 | interview now at academy; rest unchanged | sent |

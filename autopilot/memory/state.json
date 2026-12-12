@@ -819,12 +819,24 @@
      "description": "असम राइफ़ल्स (उत्तर पूर्व के प्रहरी) 2002 से भारत–म्यांमार सीमा पर, 46 बटालियन। राइफ़लमैन SSC GD से: 2026 में 1,706 पद, 18–23 साल, 10वीं पास, 80 सवाल/160 अंक/60 मिनट, दौड़ पुरुष 5 km 24 मिनट, महिला 1.6 km 8.5 मिनट, लंबाई 170/157 cm, Level-3 (₹21,700–69,100)।\nSource: SSC GD 2026 notice dated 01.12.2025, ssc.gov.in (paras 2, 3, 5, 7, 12); Wikipedia (Assam Rifles): Myanmar border since 2002, 46 battalions, nickname.\nअसम राइफ़ल्स जॉइन करोगे? कमेंट करो।\n#AssamRifles #SSCGD #Rifleman #CAPF #Shorts #GyanField",
      "caption": "असम राइफ़ल्स (उत्तर पूर्व के प्रहरी) 2002 से भारत–म्यांमार सीमा पर, 46 बटालियन। राइफ़लमैन SSC GD से: 2026 में 1,706 पद, 18–23 साल, 10वीं पास, 80 सवाल/160 अंक/60 मिनट, दौड़ पुरुष 5 km 24 मिनट, महिला 1.6 km 8.5 मिनट, लंबाई 170/157 cm, Level-3 (₹21,700–69,100)।\nअसम राइफ़ल्स जॉइन करोगे? कमेंट करो।\n#AssamRifles #SSCGD #Rifleman #CAPF #Shorts #GyanField",
      "tg_video": "nt.com/ssc-field-gyan/ssc-video-bot/post-media/Assam_Rifles_Rifleman_Kaise_Bane.mp4\", \"ok\": true, \"message_id\": 217}\n{\"chat_id\": \"1178537259\", \"video_url\": \"https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Assam_Rifles_Rifleman_Kaise_Bane.mp4\", \"ok\": true, \"message_id\": 218}"
+    },
+    "6": {
+     "slug": "capf-ac-upsc",
+     "status": "final_ready",
+     "file": "CAPF_Assistant_Commandant_Kaise_Bane_v2.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CAPF_Assistant_Commandant_Kaise_Bane_v2.mp4",
+     "rating": 8.0,
+     "yt_title": "CAPF Assistant Commandant कैसे बनें? Graduate के बाद Officer #shorts",
+     "description": "UPSC CAPF (AC) 2026: 349 पद (BSF 108, CRPF 106, CISF 70, SSB 53, ITBP 12)। उम्र 20–25, ग्रेजुएट। पेपर 1 (250) + पेपर 2 (200), फ़िज़िकल 100 m 16 सेकंड / 800 m 3:45, इंटरव्यू 150 अंक, फिर मेडिकल और मेरिट।\nSource: UPSC Examination Notice No. 08/2026-CAPF (as reported by freejobalert.com, careers360.com): posts, age, papers, PET, interview.\nआप CAPF अफ़सर बनोगे? कमेंट करो।\n#CAPF #UPSCCAPF #AssistantCommandant #BSF #CRPF #Shorts #GyanField",
+     "caption": "UPSC CAPF (AC) 2026: 349 पद (BSF 108, CRPF 106, CISF 70, SSB 53, ITBP 12)। उम्र 20–25, ग्रेजुएट। पेपर 1 (250) + पेपर 2 (200), फ़िज़िकल 100 m 16 सेकंड / 800 m 3:45, इंटरव्यू 150 अंक, फिर मेडिकल और मेरिट।\nआप CAPF अफ़सर बनोगे? कमेंट करो।\n#CAPF #UPSCCAPF #AssistantCommandant #BSF #CRPF #Shorts #GyanField",
+     "tg_video": "ld-gyan/ssc-video-bot/post-media/CAPF_Assistant_Commandant_Kaise_Bane_v2.mp4\", \"ok\": true, \"message_id\": 221}\n{\"chat_id\": \"1178537259\", \"video_url\": \"https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CAPF_Assistant_Commandant_Kaise_Bane_v2.mp4\", \"ok\": true, \"message_id\": 222}"
     }
    },
    "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut.",
    "pending_voice": [
     "itbp-constable-kaise-bane"
-   ]
+   ],
+   "ready_queue_note": "SSB (n 12) v2 rendering; ITBP constable waits for voice (quota reset ~13:35 IST)."
   }
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
@@ -1837,5 +1849,131 @@
    "cat": "modern_operation"
   }
  ],
- "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready."
+ "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready.",
+ "schedule_2026-12-13": {
+  "status": "APPROVED - owner rule 2026-12-10 08:12 (auto-post, no OK). Only Change/Skip hold.",
+  "day_of_videos": "2026-12-12",
+  "slots": [
+   {
+    "time": "08:07",
+    "n": "7",
+    "day": "2026-12-12",
+    "topic": "Agniveer 4 saal baad",
+    "file": "Agniveer_4_Saal_Baad.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Agniveer_4_Saal_Baad.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "09:07",
+    "n": "8",
+    "day": "2026-12-12",
+    "topic": "Ghatak commando",
+    "file": "Ghatak_Commando.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Ghatak_Commando.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "11:07",
+    "n": "9",
+    "day": "2026-12-12",
+    "topic": "SPG commando",
+    "file": "SPG_Commando_Kaise_Bante.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SPG_Commando_Kaise_Bante.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "12:07",
+    "n": "3",
+    "day": "2026-12-10",
+    "topic": "Sansad hamla 2001 (anniversary 13 Dec)",
+    "file": "Parliament_Attack_2001_v3.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Parliament_Attack_2001_v3.mp4",
+    "ready": true
+   },
+   {
+    "time": "13:07",
+    "n": "6",
+    "day": "2026-12-12",
+    "topic": "CAPF Assistant Commandant (UPSC)",
+    "file": "CAPF_Assistant_Commandant_Kaise_Bane_v2.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CAPF_Assistant_Commandant_Kaise_Bane_v2.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "16:07",
+    "n": "5",
+    "day": "2026-12-12",
+    "topic": "ITBP vs SSB",
+    "file": "ITBP_vs_SSB.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/ITBP_vs_SSB.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "17:07",
+    "n": "4",
+    "day": "2026-12-12",
+    "topic": "Agniveer vs SSC GD",
+    "file": "Agniveer_vs_SSC_GD.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Agniveer_vs_SSC_GD.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "19:07",
+    "n": "1",
+    "day": "2026-12-12",
+    "topic": "BSF Constable kaise bane",
+    "file": "BSF_Constable_Kaise_Bane.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/BSF_Constable_Kaise_Bane.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "20:07",
+    "n": "2",
+    "day": "2026-12-12",
+    "topic": "Agniveer Army GD kaise bane",
+    "file": "Agniveer_Army_GD_Kaise_Bane.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Agniveer_Army_GD_Kaise_Bane.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "21:07",
+    "n": "3",
+    "day": "2026-12-12",
+    "topic": "CISF Constable kaise bane",
+    "file": "CISF_Constable_Kaise_Bane.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CISF_Constable_Kaise_Bane.mp4",
+    "rating": 8.0,
+    "ready": true
+   }
+  ],
+  "note": "All 10 rated 8/10, so ranking = topic order (joining guides at 19:07/20:07/21:07 peak; 12:07 kept for the Parliament anniversary per night_plan). vidIQ YT main 3/day: 12:07, 19:07, 20:07 if Zapier YT throttles."
+ },
+ "ready_queue": [
+  {
+   "day": "2026-12-12",
+   "n": "10",
+   "slug": "sanjay-kumar-pvc-1999",
+   "file": "Sanjay_Kumar_PVC_Kargil_1999.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Sanjay_Kumar_PVC_Kargil_1999.mp4",
+   "rating": 8.0,
+   "yt_title": "Rifleman Sanjay Kumar PVC: Kargil 1999 की मशीनगन कहानी #shorts"
+  },
+  {
+   "day": "2026-12-12",
+   "n": "11",
+   "slug": "assam-rifles-rifleman",
+   "file": "Assam_Rifles_Rifleman_Kaise_Bane.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Assam_Rifles_Rifleman_Kaise_Bane.mp4",
+   "rating": 8.0,
+   "yt_title": "Assam Rifles Rifleman कैसे बनें? 10वीं पास | SSC GD #shorts"
+  }
+ ]
 }
