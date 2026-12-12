@@ -851,6 +851,22 @@
      "yt_title": "ITBP Constable कैसे बनें? 10वीं पास, चीन सीमा | SSC GD #shorts",
      "description": "ITBP भारत-चीन की 3,488 km सीमा की रखवाली करती है (स्थापना: 24 अक्टूबर 1962)। जवान SSC GD से: 2026 में 1,293 पद, 18–23 साल, 10वीं पास, 80 सवाल/160 अंक/60 मिनट, दौड़ पुरुष 5 km 24 मिनट, महिला 1.6 km 8.5 मिनट, लंबाई 170/157 cm, Level-3 (₹21,700–69,100)।\nSource: SSC GD 2026 notice dated 01.12.2025, ssc.gov.in (paras 2, 3, 5, 7, 12); Wikipedia (Indo-Tibetan Border Police): border length, raising date.\nITBP जॉइन करोगे? कमेंट करो।\n#ITBP #SSCGD #ITBPConstable #CAPF #Himveer #Shorts #GyanField",
      "caption": "ITBP भारत-चीन की 3,488 km सीमा की रखवाली करती है (स्थापना: 24 अक्टूबर 1962)। जवान SSC GD से: 2026 में 1,293 पद, 18–23 साल, 10वीं पास, 80 सवाल/160 अंक/60 मिनट, दौड़ पुरुष 5 km 24 मिनट, महिला 1.6 km 8.5 मिनट, लंबाई 170/157 cm, Level-3 (₹21,700–69,100)।\nITBP जॉइन करोगे? कमेंट करो।\n#ITBP #SSCGD #ITBPConstable #CAPF #Himveer #Shorts #GyanField"
+    },
+    "14": {
+     "slug": "territorial-army-officer",
+     "status": "final_ready",
+     "file": "Territorial_Army_Officer_Kaise_Bane.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Territorial_Army_Officer_Kaise_Bane.mp4",
+     "rating": 8.0,
+     "yt_title": "Territorial Army Officer कैसे बनें? नौकरी के साथ आर्मी अफ़सर #shorts",
+     "description": "टेरिटोरियल आर्मी (TA) ऑफ़िसर: उम्र 18–42, ग्रेजुएट, नौकरी/अपना काम ज़रूरी, सेवारत सेना/पुलिस/पैरामिलिट्री वाले नहीं। लिखित परीक्षा (रीज़निंग, GK, इंग्लिश) → SSB इंटरव्यू → मेडिकल → लेफ्टिनेंट। हर साल 2 महीने ट्रेनिंग कैंप; ड्यूटी (embodied) के दिनों में पे लेवल-10 ₹56,100–1,77,500।\nSource: TA Officer notification 2026 (indianarmy.nic.in, applications 20 Apr–19 May 2026); TA ASB notice 2024 (cbcindia.gov.in); MS Dhoni honorary Lt Col TA (2011).\nक्या आप TA जॉइन करेंगे? कमेंट करो।\n#TerritorialArmy #IndianArmy #ArmyOfficer #TAOfficer #SSB #DefenceJobs #Shorts #GyanField",
+     "caption": "नौकरी के साथ आर्मी अफ़सर बनना है? टेरिटोरियल आर्मी (TA) में ये मुमकिन है — MS धोनी को भी TA में मानद लेफ्टिनेंट कर्नल की रैंक मिली है।\n1️⃣ उम्र 18–42 साल, किसी भी विषय में ग्रेजुएट\n2️⃣ नौकरी या अपना काम ज़रूरी (सेवारत सेना/पुलिस/पैरामिलिट्री वाले आवेदन नहीं कर सकते)\n3️⃣ लिखित परीक्षा: रीज़निंग, GK, इंग्लिश\n4️⃣ SSB इंटरव्यू + मेडिकल\n5️⃣ लेफ्टिनेंट बनते हैं, हर साल 2 महीने का ट्रेनिंग कैंप; ड्यूटी के दिनों में पे लेवल-10 (₹56,100–1,77,500)\nक्या आप TA जॉइन करेंगे? कमेंट करो 👇\n#TerritorialArmy #IndianArmy #ArmyOfficer #TAOfficer #SSB #DefenceJobs #Shorts #GyanField",
+     "telegram": [
+      247,
+      248,
+      249,
+      250
+     ]
     }
    },
    "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut.",
@@ -1985,7 +2001,7 @@
    "cat": "modern_operation"
   }
  ],
- "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK.",
+ "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK.",
  "schedule_2026-12-13": {
   "status": "APPROVED - owner rule 2026-12-10 08:12 (auto-post, no OK). Only Change/Skip hold.",
   "day_of_videos": "2026-12-12",
@@ -2128,6 +2144,15 @@
    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/ITBP_Constable_Kaise_Bane.mp4",
    "rating": 8.0,
    "yt_title": "ITBP Constable कैसे बनें? 10वीं पास, चीन सीमा | SSC GD #shorts"
+  },
+  {
+   "day": "2026-12-12",
+   "n": "14",
+   "slug": "territorial-army-officer",
+   "file": "Territorial_Army_Officer_Kaise_Bane.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Territorial_Army_Officer_Kaise_Bane.mp4",
+   "rating": 8.0,
+   "yt_title": "Territorial Army Officer कैसे बनें? नौकरी के साथ आर्मी अफ़सर #shorts"
   }
  ],
  "yt_main_queue": [],
