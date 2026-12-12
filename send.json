@@ -1,13 +1,15 @@
 {
- "batch": "b1797005584",
+ "batch": "b1797039565",
  "items": [
   {
    "chat_id": "7942459919",
-   "text": "Night review (11 Dec):\nAaj raat bhi video-wise numbers nahi mile - Zapier ki daily limit 21:10 pe khatam ho gayi (21:07 wala slot posting ke baad). YouTube/Insta stats subah 05:30 reset ke baad Job A nikalega.\nvidIQ: aaj 31 credits pehle hi kharch ho chuke the (b-roll/reel watch), 59 bache hain 9 Jan tak - isliye gyan.field call skip kiya.\n\nPichhla data (10 Dec): Delhi Police 51.8K, BSF vs ITBP 8K, Para SF 3K top. Kam chale: Longewala 374, Meghdoot 362.\n\nKal (12 Dec) banenge -> 13 Dec post:\nMix: 4 kaise bane, 2 comparison, 2 special forces, 1 modern op, 1 anniversary\nTopics: BSF constable kaise bane, Agniveer Army GD kaise bane, ITBP vs SSB, Ghatak commando\n12:07/19:07/20:07 = kaise bane videos. 13 Dec 12:07 = Sansad hamla (anniversary).\nKal ke 12 Dec slots pehle jaise hi chalenge (UP Police 12:07, NDA 19:07, SSC GD 20:07).\n\nFix: shaam ko YouTube retry band, taaki raat ke review ke liye Zapier calls bachein."
+   "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/BSF_Constable_Kaise_Bane.mp4",
+   "caption": "#1 BSF Constable कैसे बनें? 10वीं पास, 5 km दौड़ | SSC GD\nRating: 8/10\n(final caption agle message me)"
   },
   {
    "chat_id": "1178537259",
-   "text": "Night review (11 Dec):\nAaj raat bhi video-wise numbers nahi mile - Zapier ki daily limit 21:10 pe khatam ho gayi (21:07 wala slot posting ke baad). YouTube/Insta stats subah 05:30 reset ke baad Job A nikalega.\nvidIQ: aaj 31 credits pehle hi kharch ho chuke the (b-roll/reel watch), 59 bache hain 9 Jan tak - isliye gyan.field call skip kiya.\n\nPichhla data (10 Dec): Delhi Police 51.8K, BSF vs ITBP 8K, Para SF 3K top. Kam chale: Longewala 374, Meghdoot 362.\n\nKal (12 Dec) banenge -> 13 Dec post:\nMix: 4 kaise bane, 2 comparison, 2 special forces, 1 modern op, 1 anniversary\nTopics: BSF constable kaise bane, Agniveer Army GD kaise bane, ITBP vs SSB, Ghatak commando\n12:07/19:07/20:07 = kaise bane videos. 13 Dec 12:07 = Sansad hamla (anniversary).\nKal ke 12 Dec slots pehle jaise hi chalenge (UP Police 12:07, NDA 19:07, SSC GD 20:07).\n\nFix: shaam ko YouTube retry band, taaki raat ke review ke liye Zapier calls bachein."
+   "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/BSF_Constable_Kaise_Bane.mp4",
+   "caption": "#1 BSF Constable कैसे बनें? 10वीं पास, 5 km दौड़ | SSC GD\nRating: 8/10\n(final caption agle message me)"
   }
  ]
 }
