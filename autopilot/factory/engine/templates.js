@@ -597,7 +597,7 @@ Object.assign(TPL, {
 // ---------- JOINING GUIDES ("<post> kaise bane", force comparisons) — added 2026-12-11 ----------
 // Generic uniforms only (no emblems/logos/real photos). Options shared by guide templates:
 //   who: 'police' (khaki) | 'army' | 'capf' (olive soldier) | 'cadet' (white shirt, navy trousers) | 'airforce' (blue-grey) | 'civil' (candidate in t-shirt) | 'black' (commando)
-//   place: 'station' | 'academy' | 'border' | 'airbase' | 'jungle' | 'airport' | 'ground'
+//   place: 'station' | 'academy' | 'border' | 'airbase' | 'jungle' | 'airport' | 'ground' | 'snow'
 //   female: true -> long hair + bun (galti #12)
 function hairF(x, z, s) { const hy = s * 2.28; push(T(x, 0, z)); for (const k of [-1, 1]) ball(k * 0.33 * s, hy - 0.25 * s, -0.05 * s, 0.22 * s, 0.75 * s, 0.3 * s, '#1d1411'); ball(0, hy + 0.05 * s, -0.38 * s, 0.45 * s, 0.45 * s, 0.4 * s, '#1d1411'); pop(); }
 function guideWho(who, x, z, t, pose, s = 1.15, seed = 0, female = false, ry = 0) {
@@ -621,10 +621,11 @@ function guidePlace(place, t, placeSign) {
     fighter(4 + Math.sin(t * 0.3) * 0.3, 0.9, -10, Math.PI / 2 + 0.3, 1, '#8a9aa8', 0, 0, { ind: 1 }); for (let i = 0; i < 3; i++) cloud(-8 + i * 8, 13, -30, t); }
   else if (place === 'airport') { flatG('#8a9a6a'); box(0, 0.02, -5, 60, 0.04, 5, '#55565c'); box(0, 3, -16, 30, 6, 6, '#cfd8dc'); box(0, 3, -12.97, 28, 4.6, 0.06, '#5f8fb0', { emis: 0.15 }); box(0, 6.2, -16, 31, 0.5, 7, '#90a4ae');
     jet(10 - ((t * 2) % 40), 3 + ((t * 2) % 40) * 0.15, -24, -Math.PI / 2, 1.1, '#f2f2f2'); for (let i = 0; i < 4; i++) person({ x: -8 + i * 3, z: -7, s: 0.9, t: t + i, pose: 'walk', ry: Math.PI / 2, shirt: ['#2e7dd1', '#c62828', '#f9a825', '#6a1b9a'][i] }); }
+  else if (place === 'snow') { snowG(0, 0, 120, 120, '#e3ebf4'); ridge(1); for (let i = 0; i < 10; i++) { const x = -18 + i * 4; draw(G.cone, M(T(x, 1.6, -9 - (i % 3) * 2), S(1.1, 3.2, 1.1)), '#2f5a44'); ball(x, 2.6, -9 - (i % 3) * 2, 0.7, 0.3, 0.7, '#f4f8fc', { noShadow: 1 }); } box(-7, 1.4, -6, 4, 2.8, 3, '#7b6a48'); draw(G.roof, M(T(-7, 3.3, -6), S(2.6, 1, 2)), '#eef3f8'); flagAt(7, 7.5, -6, t, 2.4, 1.6); blizzard(t, 30, 0.5); } // 2026-12-12: snow camp (HAWS, Siachen guides)
   else if (place === 'jungle') { flatG('#4d6b3a'); for (let i = 0; i < 26; i++) tree(-18 + (i % 13) * 3 + (i > 12 ? 1.5 : 0), -6 - (i > 12 ? 5 : 0) - (i % 3), 1.6 + (i % 4) * 0.3, t); for (let i = 0; i < 8; i++) ball(-10 + i * 3, 0.4, -2 - (i % 2) * 2, 1.4, 0.8, 1.2, '#3f5f2f'); }
   else { flatG('#8a9a62'); sunT(-12, 6, -60, '#ffcf80'); for (let i = 0; i < 10; i++) tree(-30 + i * 6.5, -16, 1.4, t); flagAt(-7, 9, -8, t, 2.6, 1.7); }
 }
-const guideBg = { station: ['#6f9ccf', '#f0d9b0'], academy: ['#5b86c0', '#f3d9a8'], border: ['#4a6fa0', '#e6c38c'], airbase: ['#5b8fd0', '#d8e6f2'], airport: ['#6fa0d8', '#e8eef2'], jungle: ['#2f4a3a', '#a8c08a'], ground: ['#6a8fc0', '#e8d3a8'] };
+const guideBg = { station: ['#6f9ccf', '#f0d9b0'], academy: ['#5b86c0', '#f3d9a8'], border: ['#4a6fa0', '#e6c38c'], airbase: ['#5b8fd0', '#d8e6f2'], airport: ['#6fa0d8', '#e8eef2'], jungle: ['#2f4a3a', '#a8c08a'], snow: ['#4e6c98', '#d8e2ee'], ground: ['#6a8fc0', '#e8d3a8'] };
 Object.assign(TPL, {
   // one numbered point: character(s) in front of the place, a card pops above. o: {who, place, card:[lines ≤3], num:'1', crowd:n, pose, female}
   guide: { bg: ['#5b86c0', '#f0d9b0'], bgOf: o => guideBg[o.place || 'ground'], camf(u, t, o) { const s = ease(u), k = (o && o.cam === 'r') ? -1 : 1; return { e: [k * (2.4 - s * 4.8) * 0.6, 3.4, 13.5 - s * 1.2], c: [0, 3.5, 0] }; },

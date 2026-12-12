@@ -1,0 +1,4 @@
+# Sources (read 2026-12-12 19:3x IST)
+- Wikipedia, High Altitude Warfare School: founded 11 Dec 1948 by Brig K S Thimayya as 19 Infantry Division Ski School; Winter Warfare School 1949–50; Category A + current name 8 April 1962; Gulmarg; Mountain Warfare course Sonamarg May–Oct, Winter Warfare course Gulmarg Jan–Apr; Siachen/high-altitude personnel go through the courses; open to friendly countries.
+- EurAsian Times (11 Feb 2021): Dec 1948, ski school, April 1962; winter + mountain warfare series; survival course incl. avalanche rescue; friendly nations' personnel trained.
+- The Statesman (11 Dec 2024, platinum jubilee): pivotal role in Operation Meghdoot (1984) and Operation Vijay, Kargil (1999); friendly foreign countries trained. (Its original name "Army Ski Training School" conflicts → video says only "स्की स्कूल".)
