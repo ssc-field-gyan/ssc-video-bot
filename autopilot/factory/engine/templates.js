@@ -662,3 +662,30 @@ Object.assign(TPL, {
     fn(u, t, d, o) { guidePlace(o.place || 'ground', t, o.placeSign); const who = o.who || 'police'; for (let i = 0; i < 5; i++) guideWho(i === 2 && o.who2 ? o.who2 : who, -3.4 + i * 1.7, 1.4 + (i % 2) * 0.5, t + i, u > 0.4 + i * 0.12 ? 'salute' : 'idle', 1.1, i, o.female && i % 2 === 1);
       popSign(u, 0.5, 0, 5.6, 1.5, 7.6, 1.6, [o.cta || 'कमेंट करो'], '#b71c1c', '#ffffff', {}); } },
 });
+
+// ---------- 2026-12-12: hotel corridor (indoor CQB at night) — modes: fight | rescue | solo | intro ----------
+// fight: commandos (backs to camera) exchange fire with foes at the far end; rescue: two commandos carry a wounded
+// comrade (lying face-up at waist height) toward camera while one covers; solo: one commando advances alone;
+// intro: one commando faces camera, o.sign = name board (<= 3 words per line).
+Object.assign(TPL, {
+  hotel_corridor: { bg: ['#0a0a12', '#3a2a20'], camf(u, t) { const s = ease(u), sh = Math.sin(t * 29) * 0.03; return { e: [2.4 - s * 2 + sh, 3.0 + sh, 11 - s * 4], c: [0, 1.7, -8] }; },
+    fn(u, t, d, o) { const q = clamp(u / d), m = o.mode || 'fight', K = o.kit || 'black';
+      box(0, -0.2, -6, 8.6, 0.4, 52, '#5a1e22'); box(0, -0.15, -6, 3, 0.32, 52, '#7a2a2e');
+      box(-4.3, 3, -6, 0.3, 6.4, 52, '#cbb48c'); box(4.3, 3, -6, 0.3, 6.4, 52, '#cbb48c'); box(0, 6.3, -6, 8.9, 0.3, 52, '#3a3026');
+      for (let i = 0; i < 9; i++) { const z = 14 - i * 5; ball(0, 6.05, z, 0.5, 0.18, 0.5, '#ffe2a0', { emis: 1, noShadow: 1 });
+        box(-4.12, 2.1, z - 2.4, 0.08, 4.2, 1.6, '#5b3a22'); box(4.12, 2.1, z - 2.4, 0.08, 4.2, 1.6, '#5b3a22'); }
+      box(0, 3, -31.6, 8.6, 6.4, 0.3, '#2a2018'); smoke(0.5, 0.5, -24, t, 6, 0.8);
+      const foes = n => { for (let i = 0; i < n; i++) { const x = -1.6 + i * 3.2; foe({ x, z: -20 - i, ry: 0, s: 1, t: t + i, pose: 'hold', seed: 60 + i }); flash(x, 1.6, -19.2 - i, t + i * 0.6, 0.9); } };
+      if (m === 'fight') { foes(2);
+        for (let i = 0; i < 3; i++) { const x = -2.2 + i * 2.2, z = 1 - (i % 2) * 1.2 - q * 2; para({ x, z, ry: Math.PI, s: 1.05, t: t + i, pose: 'hold', kit: K, seed: i * 5 }); flash(x, 1.8, z - 0.9, t + i * 0.7, 0.8); }
+        for (let i = 0; i < 6; i++) { const p = ((t * 2.2 + i * 0.17) % 1); if (i % 2) tracer(-2.2 + (i % 3) * 2.2, 1.8, -0.5, -1.6 + (i % 2) * 3.2, 1.6, -19.5, p, 1.4); else tracer(-1.6 + (i % 4 > 1) * 3.2, 1.6, -19.5, -2.2 + (i % 3) * 2.2, 1.8, 0, p, 1.4); } }
+      if (m === 'rescue') { foes(1); const z = -7 + q * 4;
+        para({ x: -1.6, z, ry: 0, s: 1.05, t, pose: 'walk', kit: K, seed: 7 }); para({ x: 1.6, z: z - 0.3, ry: 0, s: 1.05, t: t + 0.5, pose: 'walk', kit: K, seed: 8 });
+        push(M(T(0.9, 1.25, z + 0.35), RY(Math.PI / 2), RX(-Math.PI / 2))); para({ s: 1.0, t: 0, pose: 'idle', kit: K, seed: 9 }); pop(); // wounded lies across, seen side-on
+        para({ x: 2.4, z: z - 4, ry: Math.PI, s: 1.05, t: t + 1, pose: 'hold', kit: K, seed: 10 }); flash(2.4, 1.8, z - 4.9, t, 0.8);
+        for (let i = 0; i < 3; i++) tracer(2.4, 1.8, z - 5, -1.6, 1.6, -19.5, (t * 2.3 + i * 0.33) % 1, 1.4); }
+      if (m === 'solo') { foes(2); const z = 1 - q * 7; para({ x: 0, z, ry: Math.PI, s: 1.1, t, pose: q < 0.5 ? 'run' : 'hold', kit: K, seed: 3 }); flash(0, 1.85, z - 0.9, t, 0.9);
+        for (let i = 0; i < 5; i++) { const p = ((t * 2.4 + i * 0.2) % 1); if (i % 2) tracer(0, 1.85, z - 1, -1.6 + (i % 4 > 1) * 3.2, 1.6, -19.5, p, 1.4); else tracer(-1.6 + (i % 3 > 0) * 3.2, 1.6, -19.5, 0.6, 1.8, z + 2, p, 1.4); } }
+      if (m === 'intro') { para({ x: 0, z: 1.2, ry: 0, s: 1.15, t, pose: 'idle', kit: K, seed: 2 });
+        if (o.sign) popSign(u, 0.5, 0, 4.4, -4, 3.6, 0.3 + 0.75 * [].concat(o.sign).length, [].concat(o.sign), '#14141c', '#ffd54f', { border: '#ffd54f' }); } } },
+});
