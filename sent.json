@@ -760,5 +760,37 @@
     "error": null
    }
   ]
+ },
+ {
+  "batch": "b1797083956",
+  "time": 1797083978,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CIJWS_Jungle_Warfare_School.mp4",
+    "ok": true,
+    "message_id": 283
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CIJWS_Jungle_Warfare_School.mp4",
+    "ok": true,
+    "message_id": 284
+   },
+   {
+    "chat_id": "7942459919",
+    "text": true,
+    "ok": true,
+    "message_id": 285,
+    "error": null
+   },
+   {
+    "chat_id": "1178537259",
+    "text": true,
+    "ok": true,
+    "message_id": 286,
+    "error": null
+   }
+  ]
  }
 ]
