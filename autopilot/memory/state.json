@@ -986,7 +986,8 @@
    ],
    "ready_queue_note": "ITBP constable (extra) story ready, waits for voice (Gemini TTS quota reset ~13:35 IST) — next worker run after 13:35 should voice + build it, then continue extra_topics_2026-12-12.",
    "extra_note_14h": "14:07 worker: built TA officer (#14) + RPF constable (#15). Para SF vs NSG researched but Para SF facts not verified (Wikipedia blocked for fetch) - redo with sources. Exam split for TA conflicted -> left out.",
-   "extra_note_15h": "15:07 worker: built Agniveervayu (#16), CDS (I) 2027 (#17, urgent: form 22 Dec, front of ready_queue), BSF vs Assam Rifles (#18). Telegram: no new owner msgs, no inbox items. Nothing due to post (16:07 next)."
+   "extra_note_15h": "15:07 worker: built Agniveervayu (#16), CDS (I) 2027 (#17, urgent: form 22 Dec, front of ready_queue), BSF vs Assam Rifles (#18). Telegram: no new owner msgs, no inbox items. Nothing due to post (16:07 next).",
+   "extra_note_18h": "18:07 run: no slot due, no new Telegram msgs/inbox items. Built #21 Anuj Nayyar (8/10). Tried Surgical strike 2016 next: web fetch of Wikipedia not permitted in this unattended run -> facts unverified, not built (do it next run if fetch works)."
   }
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
