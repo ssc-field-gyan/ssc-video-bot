@@ -949,6 +949,21 @@
       271,
       272
      ]
+    },
+    "20": {
+     "slug": "para-sf-vs-nsg",
+     "status": "final_ready",
+     "rating": 8.0,
+     "file": "Para_SF_vs_NSG.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Para_SF_vs_NSG.mp4",
+     "yt_title": "Para SF vs NSG: कौन से कमांडो ज़्यादा ख़तरनाक? काम, ट्रेनिंग #shorts",
+     "caption": "पैरा एसएफ और एनएसजी, दोनों देश के सबसे ख़तरनाक कमांडो। पैरा SF: भारतीय सेना, सिर्फ़ वॉलंटियर, 90 दिन प्रोबेशन, 2016 सर्जिकल स्ट्राइक। NSG: 1984, गृह मंत्रालय, सेना + CAPF से जवान, मानेसर ट्रेनिंग, 26/11।\nआप किसमें जाना चाहोगे? कमेंट करो।\n#ParaSF #NSG #BlackCat #IndianArmy #Commando #Shorts #GyanField",
+     "description": "पैरा एसएफ और एनएसजी, दोनों देश के सबसे ख़तरनाक कमांडो। पैरा SF: भारतीय सेना, सिर्फ़ वॉलंटियर, 90 दिन प्रोबेशन, 2016 सर्जिकल स्ट्राइक। NSG: 1984, गृह मंत्रालय, सेना + CAPF से जवान, मानेसर ट्रेनिंग, 26/11।\nSources: Wikipedia (National Security Guard, Para (Special Forces)); drishtiias NSG.\nआप किसमें जाना चाहोगे? कमेंट करो।\n#ParaSF #NSG #BlackCat #IndianArmy #Commando #Shorts #GyanField",
+     "tg_msg": [
+      275,
+      276
+     ],
+     "extra": true
     }
    },
    "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut.",
@@ -2149,7 +2164,7 @@
    "cat": "modern_operation"
   }
  ],
- "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK. | RPF voice OK. | 15:1x IST: Agniveervayu voice OK. CDS voice OK. BSF vs AR voice OK.",
+ "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK. | RPF voice OK. | 15:1x IST: Agniveervayu voice OK. CDS voice OK. BSF vs AR voice OK. | 17:3x IST: Para SF vs NSG voice OK.",
  "schedule_2026-12-13": {
   "status": "APPROVED - owner rule 2026-12-10 08:12 (auto-post, no OK). Only Change/Skip hold.",
   "day_of_videos": "2026-12-12",
@@ -2347,6 +2362,15 @@
    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Sandeep_Unnikrishnan_2611.mp4",
    "rating": 8.5,
    "yt_title": "Major Sandeep Unnikrishnan: 26/11 ताज होटल के हीरो | NSG #shorts"
+  },
+  {
+   "day": "2026-12-12",
+   "n": "20",
+   "slug": "para-sf-vs-nsg",
+   "file": "Para_SF_vs_NSG.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Para_SF_vs_NSG.mp4",
+   "rating": 8.0,
+   "yt_title": "Para SF vs NSG: कौन से कमांडो ज़्यादा ख़तरनाक? काम, ट्रेनिंग #shorts"
   }
  ],
  "yt_main_queue": [],

@@ -17,7 +17,7 @@
 - 2026-12-11 NSG Black Cat commando kaise bante hain (training/selection) — posted 19:07 slot
 - 2026-12-11 BrahMos missile (naam do nadiyon par) — posted 20:20 (20:07 slot)
 - 2026-12-11 Operation Safed Sagar 1999 (Kargil vayusena) — 21:07 slot, gyan.field + YT main + FB 2 posted; IG x3/FB 2/YT 4 pending (Zapier cap)
-- 2026-12-12 built (post 13 Dec+): BSF constable, Agniveer Army GD, CISF constable, Agniveer vs SSC GD, ITBP vs SSB, CAPF AC (UPSC), Agniveer 4 saal baad, Ghatak commando, SPG commando, Rifleman Sanjay Kumar PVC (Kargil), Assam Rifles rifleman, SSB constable
+- 2026-12-12 built (post 13 Dec+): BSF constable, Agniveer Army GD, CISF constable, Agniveer vs SSC GD, ITBP vs SSB, CAPF AC (UPSC), Agniveer 4 saal baad, Ghatak commando, SPG commando, Rifleman Sanjay Kumar PVC (Kargil), Assam Rifles rifleman, SSB constable, Para SF vs NSG
 - 2026-12-12 Garud commando kaise bante hain — posted 09:15 (09:07 slot): IG x3 + gyan.field + FB x4; YT pending (throttled)
 - 2026-12-12 Capt Manoj Pandey, Khalubar 1999 — posted 11:20 (11:07 slot): IG x3 + gyan.field + FB x4; YT pending (throttled)
 - 2026-12-12 UP Police Constable 2026 kaise bane — posted 12:15 (12:07 slot): IG x3 + gyan.field + FB x4 + YT main QzYNz7_Zz5c
