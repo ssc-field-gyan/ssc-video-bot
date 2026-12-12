@@ -1347,13 +1347,8 @@
     "1454275014443464": "1517566187218192"
    },
    "youtube": {
-    "pending": [
-     "main",
-     "2.0",
-     "5.0",
-     "19.0",
-     "20.0"
-    ]
+    "pending": [],
+    "main": "https://www.youtube.com/watch?v=SA6SkSR-Sfg"
    }
   },
   {
@@ -1381,13 +1376,8 @@
     "1454275014443464": "1165572596070619"
    },
    "youtube": {
-    "pending": [
-     "main",
-     "2.0",
-     "5.0",
-     "19.0",
-     "20.0"
-    ]
+    "pending": [],
+    "main": "https://www.youtube.com/watch?v=uhFH_h__fLc"
    }
   },
   {
@@ -1519,14 +1509,8 @@
     "1454275014443464": "1206733061685979"
    },
    "youtube": {
-    "pending": [
-     "main",
-     "2.0",
-     "5.0",
-     "19.0",
-     "20.0"
-    ],
-    "why": "Zapier main THROTTLED 09:12; vidIQ quota 0 till 13:30 IST"
+    "pending": [],
+    "main": "https://www.youtube.com/watch?v=-bw2OKcTmF4 (vidIQ)"
    },
    "note": "caption fixed 52->72 hafte (stored caption had old wrong fact)"
   },
@@ -1555,14 +1539,8 @@
     "1454275014443464": "1898896371249707"
    },
    "youtube": {
-    "pending": [
-     "main",
-     "2.0",
-     "5.0",
-     "19.0",
-     "20.0"
-    ],
-    "why": "Zapier main THROTTLED 11:18; vidIQ quota 0 till 13:30 IST"
+    "pending": [],
+    "main": "https://www.youtube.com/watch?v=Q98pHDARlbw"
    }
   },
   {
@@ -2134,5 +2112,5 @@
   }
  ],
  "yt_main_queue": [],
- "vidiq_reserved_2026-12-12": "Claude chat publishes at 13:32 IST: Garud draft aa409923 (rev a989b18b) + Manoj Pandey + oldest queue item. Workers: don't use vidIQ YouTube before 14:00 today."
+ "vidiq_yt_left_2026-12-12": "2 left after 13:34 IST"
 }
