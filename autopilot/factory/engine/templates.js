@@ -689,3 +689,28 @@ Object.assign(TPL, {
       if (m === 'intro') { para({ x: 0, z: 1.2, ry: 0, s: 1.15, t, pose: 'idle', kit: K, seed: 2 });
         if (o.sign) popSign(u, 0.5, 0, 4.4, -4, 3.6, 0.3 + 0.75 * [].concat(o.sign).length, [].concat(o.sign), '#14141c', '#ffd54f', { border: '#ffd54f' }); } } },
 });
+
+// ---------- 2026-12-12 19:xx: jungle_patrol (dense jungle, mist) — modes: patrol | ambush | track | river ----------
+// patrol: single file of soldiers walks toward camera between dense trees; ambush: soldiers kneel in the undergrowth and fire
+// at foes crossing a trail (foe colours, galti #23); track: lead soldier points at footprints on the trail, others follow;
+// river: soldiers wade a jungle stream holding rifles high. o.kit (default olive), o.sign (<= 3 words/line), o.female.
+function jungleBed(t, dense = 1, zMax = 99) { flatG('#3f5a30'); box(0, 0.01, 0, 2.4, 0.04, 80, '#6b5a3a'); // zMax: no trees/bushes nearer than this (keeps the camera out of canopies)
+  for (let i = 0; i < 34 * dense; i++) { const side = i % 2 ? 1 : -1, x = side * (2.6 + (i * 1.7) % 9), z = 10 - (i * 2.3) % 46; if (z < zMax) tree(x, z, 1.5 + (i % 5) * 0.35, t); }
+  for (let i = 0; i < 16; i++) { const side = i % 2 ? 1 : -1, z = 8 - i * 2.6; if (z < zMax) ball(side * (1.8 + (i % 3) * 0.6), 0.35, z, 1.1, 0.7, 1.0, i % 3 ? '#2f5a2a' : '#3d6b33'); }
+  for (let i = 0; i < 6; i++) { const p = ((t * 0.05 + i / 6) % 1); ball(-12 + i * 5, 1.2, -26 + p * 4, 9, 1.6, 4, '#cfe0d0', { noShadow: 1, alpha: 0.18 }); } }
+Object.assign(TPL, {
+  jungle_patrol: { bg: ['#1f3a2c', '#9fbf8a'], camf(u, t, o) { const s = ease(u), m = (o && o.mode) || 'patrol';
+      return m === 'ambush' ? { e: [3 - s * 4, 3.6, 8.5 - s * 1.5], c: [0, 1.0, -8] } : m === 'river' ? { e: [6 - s * 7, 3.6, 13 - s * 2], c: [0, 1, -3] } : m === 'track' ? { e: [4 - s * 3, 3.4, 9 - s * 1.5], c: [0, 1.0, -2] } : { e: [2.2 - s * 4.4, 3.0, 13 - s * 2], c: [0, 1.6, -6] }; },
+    fn(u, t, d, o) { const q = clamp(u / d), m = o.mode || 'patrol', K = o.kit || 'olive';
+      if (m === 'river') { flatG('#3f5a30'); box(0, 0.0, -3, 60, 0.12, 7, '#3f6f7a'); for (let i = 0; i < 24; i++) tree((i % 2 ? 1 : -1) * (3 + (i * 1.3) % 12), -10 - (i % 6) * 2.5, 1.7 + (i % 4) * 0.3, t); for (let i = 0; i < 12; i++) tree((i % 2 ? 1 : -1) * (9 + (i >> 1) * 1.6), 3 + (i % 3) * 1.6, 1.5, t);
+        for (let i = 0; i < 5; i++) { const x = -6 + i * 2.6 + q * 4; para({ x, y: -0.55, z: -3 + Math.sin(i) * 0.6, ry: Math.PI / 2, s: 1, t: t + i, pose: 'hold', kit: K, seed: i * 4 }); }
+        for (let i = 0; i < 5; i++) { const p = ((t * 0.7 + i / 5) % 1); draw(G.cyl, M(T(-6 + i * 2.6 + q * 4, 0.08, -3), S(0.5 + p * 1.4, 0.03, 0.5 + p * 1.4)), '#bfe3ea', { noShadow: 1, alpha: 0.6 * (1 - p) }); } }
+      else { jungleBed(t, 1, m === 'patrol' ? 99 : -1.5);
+        if (m === 'patrol') for (let i = 0; i < 6; i++) { const z = -14 + i * 2.2 + q * 8; para({ x: Math.sin(i * 1.7) * 0.3, z, ry: 0, s: 1, t: t * 0.9 + i, pose: 'walk', kit: K, seed: i * 3.3 }); if (o.female && i === 1) hairF(Math.sin(1.7) * 0.3, z, 1); }
+        if (m === 'track') { for (let i = 0; i < 9; i++) box((i % 2 ? 0.18 : -0.18), 0.04, -1 - i * 0.7, 0.16, 0.02, 0.34, '#3a2e1c', { noShadow: 1 });
+          para({ x: 1.5, z: 0.4, ry: -0.6, s: 1, t, pose: 'hold', kit: K, seed: 2 }); for (let i = 0; i < 3; i++) para({ x: 0.3 * (i % 2) - 0.6, z: -3.5 - i * 1.8 + q * 1.5, ry: 0, s: 1, t: t + i, pose: 'walk', kit: K, seed: 10 + i }); }
+        if (m === 'ambush') { const fx = -10 + q * 12; for (let i = 0; i < 3; i++) foe({ x: fx + i * 1.8, z: -9, ry: Math.PI / 2, s: 0.95, t: t + i, pose: q > 0.45 ? 'run' : 'walk', seed: 70 + i });
+          for (let i = 0; i < 4; i++) { const x = -3 + i * 2, z = 1 + (i % 2) * 0.8; push(M(T(x, -0.55, z))); para({ ry: Math.PI + 0.1, s: 1, t: t + i, pose: 'hold', kit: K, seed: 30 + i }); pop(); ball(x, 0.4, z - 0.9, 1.2, 0.8, 0.6, '#2f5a2a');
+            if (q > 0.35) { flash(x, 1.3, z - 1, t + i * 0.7, 0.8); tracer(x, 1.3, z - 1, fx + (i % 3) * 1.8, 1.4, -9, (t * 2.3 + i * 0.27) % 1, 1.4); } } } }
+      if (o.sign) popSign(u, 0.6, 0, 4.6, -2, 6, 1.05 * [].concat(o.sign).length + 0.3, [].concat(o.sign), '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
+});
