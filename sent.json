@@ -380,5 +380,23 @@
     "message_id": 202
    }
   ]
+ },
+ {
+  "batch": "b1797041506",
+  "time": 1797041528,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Ghatak_Commando.mp4",
+    "ok": true,
+    "message_id": 205
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Ghatak_Commando.mp4",
+    "ok": true,
+    "message_id": 206
+   }
+  ]
  }
 ]
