@@ -26,3 +26,4 @@ Engine fixes 2026-12-11: number badge now 2D at a fixed spot for EVERY template 
 | 2026-12-12 | SSB_Constable_Kaise_Bane (extra) | 7.5/10 → v2 | 59.0 s, -14.7 LUFS; scene 2 one static guide shot ~9.7 s | v2: split into border card + motto salute scene |
 | 2026-12-12 | CAPF_Assistant_Commandant_Kaise_Bane_v2 | 8/10 | interview now at academy; rest unchanged | sent |
 | 2026-12-12 | SSB_Constable_Kaise_Bane_v2 (extra) | 8/10 | split static scene works; sent |
+| 2026-12-12 | ITBP_Constable_Kaise_Bane (extra) | 8/10 | 65.6 s, -14.6 LUFS, 0 silences/black; facts SSC GD 2026 notice (1,293 ITBP posts same as itbp-vs-ssb) + Wikipedia; minor: guide camera ends ~1 s on empty fence (known template issue), 1,293 card shot ~7 s | not re-rendered |

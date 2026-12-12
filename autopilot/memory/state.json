@@ -841,6 +841,16 @@
      "description": "SSB नेपाल (1,751 km) और भूटान (699 km) सीमा पर; नारा: सेवा, सुरक्षा और बंधुत्व। जवान SSC GD से: 2026 में 1,764 पद, 18–23 साल, 10वीं पास, 80 सवाल/160 अंक/60 मिनट, दौड़ पुरुष 5 km 24 मिनट, महिला 1.6 km 8.5 मिनट, लंबाई 170/157 cm, Level-3 (₹21,700–69,100)।\nSource: SSC GD 2026 notice dated 01.12.2025, ssc.gov.in (paras 2, 3, 5, 7, 12); Wikipedia (Sashastra Seema Bal): borders, motto.\nSSB जॉइन करोगे? कमेंट करो।\n#SSB #SashastraSeemaBal #SSCGD #CAPF #Shorts #GyanField",
      "caption": "SSB नेपाल (1,751 km) और भूटान (699 km) सीमा पर; नारा: सेवा, सुरक्षा और बंधुत्व। जवान SSC GD से: 2026 में 1,764 पद, 18–23 साल, 10वीं पास, 80 सवाल/160 अंक/60 मिनट, दौड़ पुरुष 5 km 24 मिनट, महिला 1.6 km 8.5 मिनट, लंबाई 170/157 cm, Level-3 (₹21,700–69,100)।\nSSB जॉइन करोगे? कमेंट करो।\n#SSB #SashastraSeemaBal #SSCGD #CAPF #Shorts #GyanField",
      "tg_video": "busercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SSB_Constable_Kaise_Bane_v2.mp4\", \"ok\": true, \"message_id\": 225}\n{\"chat_id\": \"1178537259\", \"video_url\": \"https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SSB_Constable_Kaise_Bane_v2.mp4\", \"ok\": true, \"message_id\": 226}"
+    },
+    "13": {
+     "slug": "itbp-constable-kaise-bane",
+     "status": "final_ready",
+     "file": "ITBP_Constable_Kaise_Bane.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/ITBP_Constable_Kaise_Bane.mp4",
+     "rating": 8.0,
+     "yt_title": "ITBP Constable कैसे बनें? 10वीं पास, चीन सीमा | SSC GD #shorts",
+     "description": "ITBP भारत-चीन की 3,488 km सीमा की रखवाली करती है (स्थापना: 24 अक्टूबर 1962)। जवान SSC GD से: 2026 में 1,293 पद, 18–23 साल, 10वीं पास, 80 सवाल/160 अंक/60 मिनट, दौड़ पुरुष 5 km 24 मिनट, महिला 1.6 km 8.5 मिनट, लंबाई 170/157 cm, Level-3 (₹21,700–69,100)।\nSource: SSC GD 2026 notice dated 01.12.2025, ssc.gov.in (paras 2, 3, 5, 7, 12); Wikipedia (Indo-Tibetan Border Police): border length, raising date.\nITBP जॉइन करोगे? कमेंट करो।\n#ITBP #SSCGD #ITBPConstable #CAPF #Himveer #Shorts #GyanField",
+     "caption": "ITBP भारत-चीन की 3,488 km सीमा की रखवाली करती है (स्थापना: 24 अक्टूबर 1962)। जवान SSC GD से: 2026 में 1,293 पद, 18–23 साल, 10वीं पास, 80 सवाल/160 अंक/60 मिनट, दौड़ पुरुष 5 km 24 मिनट, महिला 1.6 km 8.5 मिनट, लंबाई 170/157 cm, Level-3 (₹21,700–69,100)।\nITBP जॉइन करोगे? कमेंट करो।\n#ITBP #SSCGD #ITBPConstable #CAPF #Himveer #Shorts #GyanField"
     }
    },
    "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut.",
@@ -1975,7 +1985,7 @@
    "cat": "modern_operation"
   }
  ],
- "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready.",
+ "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK.",
  "schedule_2026-12-13": {
   "status": "APPROVED - owner rule 2026-12-10 08:12 (auto-post, no OK). Only Change/Skip hold.",
   "day_of_videos": "2026-12-12",
@@ -2109,6 +2119,15 @@
    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SSB_Constable_Kaise_Bane_v2.mp4",
    "rating": 8.0,
    "yt_title": "SSB Constable कैसे बनें? नेपाल-भूटान सीमा | SSC GD #shorts"
+  },
+  {
+   "day": "2026-12-12",
+   "n": "13",
+   "slug": "itbp-constable-kaise-bane",
+   "file": "ITBP_Constable_Kaise_Bane.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/ITBP_Constable_Kaise_Bane.mp4",
+   "rating": 8.0,
+   "yt_title": "ITBP Constable कैसे बनें? 10वीं पास, चीन सीमा | SSC GD #shorts"
   }
  ],
  "yt_main_queue": [],
