@@ -1,6 +1,7 @@
 #!/bin/bash
 # usage: factory/make_video.sh stories/<slug> <OutName>   (needs data.js, story.js, voice.mp3 in the story dir)
 set -e; D=$(realpath "$1"); OUT=$2; cd "$(dirname "$0")"
+python3 ../tools/build_story.py "$D" > /dev/null  # galti #26: always rebuild story.js from story.json before rendering
 TOTAL=$(grep -o 'const TOTAL=[0-9.]*' "$D/data.js" | cut -d= -f2)
 TOT=$(python3 -c "import math;print(math.ceil($TOTAL*30))"); per=$(( (TOT+2)/3 ))
 for k in 0 1 2; do a=$((k*per)); z=$(((k+1)*per)); [ $z -gt $TOT ] && z=$TOT; node render.js "$D" video $a $z part$k > "$D/r$k.log" 2>&1 & done

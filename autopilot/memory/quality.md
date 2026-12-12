@@ -17,3 +17,4 @@ Engine fixes 2026-12-11: number badge now 2D at a fixed spot for EVERY template 
 | 2026-12-12 | CISF_Constable_Kaise_Bane | 8/10 | 55.0 s, -15.0 LUFS, 0 silences/black; facts SSC GD 2026 notice; sheet 'empty' frame was the 0.6 s transition (probed) | not re-rendered |
 | 2026-12-12 | Agniveer_vs_SSC_GD | 7/10 (stills) → 8/10 | 46.9 s, -14.3 LUFS; first draft was 7 identical vs_split shots (static) → swapped 3 to exam_hall/guide cards before render | fixed pre-render |
 | 2026-12-12 | ITBP_vs_SSB | 7/10 (stills) → 8/10 | 44.3 s, -15.0 LUFS; draft had 5 static vs_split shots → 2 swapped to exam_hall/guide before render; contact-sheet 'empty' frames were transitions (probed) | fixed pre-render |
+| 2026-12-12 | CAPF_Assistant_Commandant_Kaise_Bane | 7/10 → v2 | 46.3 s, -14.8 LUFS; interview (UPSC) shown at 'पुलिस थाना' — story.js was stale (galti #26); else clean | v2: rebuilt story (academy), re-render |
