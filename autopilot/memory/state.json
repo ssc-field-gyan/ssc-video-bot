@@ -569,7 +569,7 @@
     },
     "8": {
      "slug": "cobra-commando",
-     "status": "ready_scheduled",
+     "status": "posted",
      "file": "CoBRA_Commando.mp4",
      "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CoBRA_Commando.mp4",
      "yt_title": "CoBRA Commando कौन होते हैं? CRPF की जंगल फ़ोर्स #shorts",
@@ -1698,6 +1698,35 @@
     "main": "https://www.youtube.com/watch?v=UUIZvmvO3pk",
     "route": "Zapier (not throttled 13:09)"
    }
+  },
+  {
+   "date": "2026-12-12T16:15+05:30",
+   "what": "CoBRA_Commando (slot 16:07)",
+   "gyan_field_direct": "https://www.instagram.com/reel/Dg2G_CexEIk/",
+   "instagram_media_ids": {
+    "gyanfieldofficial": {
+     "reel": "18447207193183365",
+     "story": "18049580621833694"
+    },
+    "gyan.field_2.0": {
+     "reel": "18123398674786018",
+     "story": "17960113002301021"
+    },
+    "rwasscexams": {
+     "reel": "18393646768238175",
+     "story": "18008233671036017"
+    }
+   },
+   "facebook_videos": {
+    "1533055376554455": "2056220515043248",
+    "1493295573863847": "1973162036984038",
+    "1393751717164816": "1170948185430080",
+    "1454275014443464": "1182245831010401"
+   },
+   "youtube": {
+    "main": "https://www.youtube.com/watch?v=USOW_3kT4pE",
+    "route": "vidIQ (Zapier throttled 16:10)"
+   }
   }
  ],
  "youtube_vidiq_quota": {
@@ -1906,7 +1935,8 @@
     "n": "8",
     "topic": "CoBRA Commando (CRPF)",
     "file": "CoBRA_Commando.mp4",
-    "ready": true
+    "ready": true,
+    "posted": "2026-12-12T16:15+05:30 (IG x3 reel+story + gyan.field + FB x4 + YT main USOW_3kT4pE via vidIQ; Zapier YT throttled)"
    },
    {
     "time": "17:07",
@@ -2260,5 +2290,5 @@
   }
  ],
  "yt_main_queue": [],
- "vidiq_yt_left_2026-12-12": "2 left after 13:34 IST"
+ "vidiq_yt_left_2026-12-12": "1 left after 16:12 IST (resets 13:30 IST 13 Dec)"
 }

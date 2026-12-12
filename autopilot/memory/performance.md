@@ -22,3 +22,4 @@
 | 2026-12-12 11:20 | Manoj Pandey Khalubar | - (YT throttled, pending all 5) | - | gyan.field Dg1krgGPrJ8 + IG x3 reel+story + FB x4 |
 | 2026-12-12 12:15 | UP Police Constable 2026 v2 | QzYNz7_Zz5c (main, Zapier) | - | gyan.field Dg1ri2NBVtR + IG x3 reel+story + FB x4 |
 | 2026-12-12 13:15 | CRPF Constable Kaise Bane v2 | UUIZvmvO3pk (main, Zapier) | - | gyan.field Dg1yVJ_AukU + IG x3 reel+story + FB x4 |
+| 2026-12-12 16:15 | CoBRA Commando | USOW_3kT4pE (main, vidIQ) | - | gyan.field Dg2G_CexEIk + IG x3 reel+story + FB x4 |
