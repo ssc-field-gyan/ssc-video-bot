@@ -1,0 +1,2 @@
+# Sources (read 2026-12-12)
+- RRB CEN 02/2024 Constable (Exe) RPF/RPSF official notice (Hindi), rrbsecunderabad.gov.in: 4,208 posts (Sl.1); age 18–25 normal, 28 with one-time relaxation (para 5.0); 10th/matric level exam (12.1); Level-3, ₹21,700 (para 1); CBT 120 Q, 90 min, 1/3 negative (12.1a); PET men 1600 m 5:45, women 800 m 3:40 (12.2 ii); height UR 165/157 cm (12.2 iii); spectacle wearers not eligible (para 3.0).

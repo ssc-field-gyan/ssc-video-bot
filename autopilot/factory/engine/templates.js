@@ -609,9 +609,9 @@ function guideWho(who, x, z, t, pose, s = 1.15, seed = 0, female = false, ry = 0
   else person({ ...P, shirt: ['#2e7dd1', '#c62828', '#2e7d32', '#f9a825', '#6a1b9a'][seed % 5], pant: '#37474f' });
   if (female) hairF(x, z, s);
 }
-function guidePlace(place, t) {
+function guidePlace(place, t, placeSign) {
   if (place === 'station') { lawnG('#8f9a6a'); box(0, 0.02, -2, 60, 0.04, 6, '#55565c'); box(0, 2.2, -10, 13, 4.4, 5, '#efe6d2'); box(0, 4.5, -10, 13.3, 0.4, 5.3, '#b71c1c'); box(0, 1.2, -7.47, 2, 2.4, 0.06, '#5d3a22');
-    for (const k of [-4.5, -2.8, 2.8, 4.5]) box(k, 2.6, -7.47, 1.1, 1.1, 0.06, '#8ecae6'); sign(0, 3.4, -7.4, 4.4, 0.8, ['पुलिस थाना'], '#1d3a7a', '#ffffff', { noShadow: 1 }); car(6.5, -2, 0.2, '#f2f2ee'); sirenLight(6.5, 1.75, -2, t); for (let i = 0; i < 6; i++) tree(-24 + i * 3.2, -12, 1.3, t); }
+    for (const k of [-4.5, -2.8, 2.8, 4.5]) box(k, 2.6, -7.47, 1.1, 1.1, 0.06, '#8ecae6'); sign(0, 3.4, -7.4, 4.4, 0.8, [placeSign || 'पुलिस थाना'], '#1d3a7a', '#ffffff', { noShadow: 1 }); car(6.5, -2, 0.2, '#f2f2ee'); sirenLight(6.5, 1.75, -2, t); for (let i = 0; i < 6; i++) tree(-24 + i * 3.2, -12, 1.3, t); }
   else if (place === 'academy') { flatG('#a59a74'); box(0, 0.01, -4, 40, 0.03, 14, '#c9b98e'); box(0, 2.4, -17, 30, 4.8, 4, '#e8dcc4'); for (let i = 0; i < 9; i++) box(-12 + i * 3, 1.6, -14.97, 1.4, 2.6, 0.06, '#6b5a44');
     box(0, 7, -17, 3.4, 9.5, 3.4, '#d9c9a8'); ball(0, 9.6, -15.25, 1.1, 1.1, 0.1, '#ffffff', { noShadow: 1 }); draw(G.roof, M(T(0, 12.3, -17), S(2.4, 1.2, 2.4)), '#a8442f'); flagAt(-9, 10.4, -12, t, 2.6, 1.7);
     for (let i = 0; i < 6; i++) person({ x: -7 + i * 1.4 + ((t * 0.6) % 4), z: -8, s: 0.9, t: t * 0.8 + i, pose: 'walk', ry: Math.PI / 2, shirt: '#f4f4ee', pant: '#1d2a44' }); }
@@ -628,7 +628,7 @@ const guideBg = { station: ['#6f9ccf', '#f0d9b0'], academy: ['#5b86c0', '#f3d9a8
 Object.assign(TPL, {
   // one numbered point: character(s) in front of the place, a card pops above. o: {who, place, card:[lines ≤3], num:'1', crowd:n, pose, female}
   guide: { bg: ['#5b86c0', '#f0d9b0'], bgOf: o => guideBg[o.place || 'ground'], camf(u, t, o) { const s = ease(u), k = (o && o.cam === 'r') ? -1 : 1; return { e: [k * (2.4 - s * 4.8) * 0.6, 3.4, 13.5 - s * 1.2], c: [0, 3.5, 0] }; },
-    fn(u, t, d, o) { guidePlace(o.place || 'ground', t); const n = o.crowd || 0, who = o.who || 'police';
+    fn(u, t, d, o) { guidePlace(o.place || 'ground', t, o.placeSign); const n = o.crowd || 0, who = o.who || 'police';
       guideWho(who, 0, 1.5, t, o.pose || (u > 0.6 ? 'salute' : 'idle'), 1.15, 1, o.female);
       for (let i = 0; i < n; i++) guideWho(o.crowdWho || who, (i % 2 ? 1 : -1) * (1.6 + Math.floor(i / 2) * 1.4), 0.2 - Math.floor(i / 2) * 0.6, t + i, 'idle', 1.05, 3 + i, o.crowdFemale && i % 2);
       // number badge is drawn in 2D by frame.js for every template (o.num)
@@ -659,6 +659,6 @@ Object.assign(TPL, {
       if (o.sign) popSign(u, 0.5, 0, 4.35, 0.5, 6, 1.05 * o.sign.length + 0.5, o.sign, '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   // call to action with the right uniform. o: {who, cta, place}
   guide_cta: { bg: ['#2b3660', '#f2b48a'], camf(u) { const s = ease(u); return { e: [-2 + s * 4, 3.6, 15], c: [0, 3.6, 0] }; },
-    fn(u, t, d, o) { guidePlace(o.place || 'ground', t); const who = o.who || 'police'; for (let i = 0; i < 5; i++) guideWho(i === 2 && o.who2 ? o.who2 : who, -3.4 + i * 1.7, 1.4 + (i % 2) * 0.5, t + i, u > 0.4 + i * 0.12 ? 'salute' : 'idle', 1.1, i, o.female && i % 2 === 1);
+    fn(u, t, d, o) { guidePlace(o.place || 'ground', t, o.placeSign); const who = o.who || 'police'; for (let i = 0; i < 5; i++) guideWho(i === 2 && o.who2 ? o.who2 : who, -3.4 + i * 1.7, 1.4 + (i % 2) * 0.5, t + i, u > 0.4 + i * 0.12 ? 'salute' : 'idle', 1.1, i, o.female && i % 2 === 1);
       popSign(u, 0.5, 0, 5.6, 1.5, 7.6, 1.6, [o.cta || 'कमेंट करो'], '#b71c1c', '#ffffff', {}); } },
 });
