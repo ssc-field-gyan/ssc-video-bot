@@ -488,5 +488,37 @@
     "message_id": 226
    }
   ]
+ },
+ {
+  "batch": "b1797063357",
+  "time": 1797063379,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/ITBP_Constable_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 243
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/ITBP_Constable_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 244
+   },
+   {
+    "chat_id": "7942459919",
+    "text": true,
+    "ok": true,
+    "message_id": 245,
+    "error": null
+   },
+   {
+    "chat_id": "1178537259",
+    "text": true,
+    "ok": true,
+    "message_id": 246,
+    "error": null
+   }
+  ]
  }
 ]
