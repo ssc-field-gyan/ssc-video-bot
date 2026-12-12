@@ -272,5 +272,23 @@
     "error": null
    }
   ]
+ },
+ {
+  "batch": "b1797039565",
+  "time": 1797039585,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/BSF_Constable_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 181
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/BSF_Constable_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 182
+   }
+  ]
  }
 ]
