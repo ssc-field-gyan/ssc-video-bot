@@ -964,6 +964,20 @@
       276
      ],
      "extra": true
+    },
+    "21": {
+     "slug": "anuj-nayyar-1999",
+     "status": "final_ready",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Anuj_Nayyar_MVC_Kargil_1999.mp4",
+     "file": "Anuj_Nayyar_MVC_Kargil_1999.mp4",
+     "rating": 8.0,
+     "tg_msgs": [
+      277,
+      278,
+      279,
+      280
+     ],
+     "extra": true
     }
    },
    "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut.",
@@ -2164,7 +2178,7 @@
    "cat": "modern_operation"
   }
  ],
- "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK. | RPF voice OK. | 15:1x IST: Agniveervayu voice OK. CDS voice OK. BSF vs AR voice OK. | 17:3x IST: Para SF vs NSG voice OK.",
+ "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK. | RPF voice OK. | 15:1x IST: Agniveervayu voice OK. CDS voice OK. BSF vs AR voice OK. | 17:3x IST: Para SF vs NSG voice OK. | 18:1x IST: Anuj Nayyar voice OK.",
  "schedule_2026-12-13": {
   "status": "APPROVED - owner rule 2026-12-10 08:12 (auto-post, no OK). Only Change/Skip hold.",
   "day_of_videos": "2026-12-12",
@@ -2371,6 +2385,15 @@
    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Para_SF_vs_NSG.mp4",
    "rating": 8.0,
    "yt_title": "Para SF vs NSG: कौन से कमांडो ज़्यादा ख़तरनाक? काम, ट्रेनिंग #shorts"
+  },
+  {
+   "day": "2026-12-12",
+   "n": "21",
+   "slug": "anuj-nayyar-1999",
+   "file": "Anuj_Nayyar_MVC_Kargil_1999.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Anuj_Nayyar_MVC_Kargil_1999.mp4",
+   "rating": 8.0,
+   "yt_title": "Capt Anuj Nayyar MVC: 9 दुश्मन, 3 बंकर | Kargil 1999 #shorts"
   }
  ],
  "yt_main_queue": [],

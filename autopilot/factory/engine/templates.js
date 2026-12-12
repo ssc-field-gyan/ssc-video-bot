@@ -254,7 +254,7 @@ Object.assign(TPL, {
       for (let i = 0; i < n; i++) { const f = clamp((q * 2.2 - i * 0.18)); push(M(T(-6 + i * 3, 0.2 * f, -5 + (i % 2) * 1.5), RZ((i % 2 ? 1 : -1) * 1.5 * ease(f)))); foe({ s: 1, t: 0, pose: 'idle', seed: i }); pop(); }
       for (let i = 0; i < 3; i++) para({ x: -4 + i * 4, z: 2.5, ry: Math.PI, s: 1.1, t: t + i, pose: 'hold', kit: 'olive', seed: 20 + i }); } },
   tribute: { bg: ['#141a33', '#6b4a6a'], camf(u) { const s = ease(u); return { e: [-2.2 + s * 4.4, 5.6 + s * 1.2, 18.5 - s * 4], c: [0, 2.2, -2] }; }, // QA 2026-12-11: stronger orbit, no 9 s static shot
-    fn(u, t, d, o) { lawnG('#3b4a33'); starsT(t); const n = o.n || 9; for (let i = 0; i < n; i++) { const x = (i - (n - 1) / 2) * (n > 5 ? 1.3 : 1.8); helmetGrave(x, -2); diya(x, -1.2, t); diya(x + 0.4, -1.1, t + 1); }
+    fn(u, t, d, o) { if (o.snow) snowG(0, 0, 120, 120, '#dfe8f2'); else lawnG('#3b4a33'); starsT(t); const n = o.n || 9; for (let i = 0; i < n; i++) { const x = (i - (n - 1) / 2) * (n > 5 ? 1.3 : 1.8); helmetGrave(x, -2); diya(x, -1.2, t); diya(x + 0.4, -1.1, t + 1); }
       flagAt(o.flagX ?? 1.6, 6.3, -5, t, 2.4, 1.6); if (o.count) popSign(u, 0.6, 0.4, 3.2, -2, 5.5, 1.3, [o.count], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
   medal_wheel: { bg: ['#10142a', '#b7835a'], camf(u) { const s = ease(u); return { e: [0, 6.5, 26 - s * 6], c: [0, 6, 0] }; },
     fn(u, t, d, o) { lawnG('#556b45'); wheelMedal(t); if (o.honour) popSign(u, o.honourAt || 2.5, 0, 2.7, 1.5, 8, 1.3, [o.honour], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
