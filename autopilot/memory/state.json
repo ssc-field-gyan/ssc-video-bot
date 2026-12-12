@@ -899,6 +899,23 @@
       257,
       258
      ]
+    },
+    "17": {
+     "slug": "cds-kaise-bane",
+     "status": "final_ready",
+     "file": "CDS_I_2027_Kaise_Bane.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CDS_I_2027_Kaise_Bane.mp4",
+     "rating": 8.0,
+     "yt_title": "CDS 2027 नोटिस: 451 पद, ग्रेजुएट के लिए आर्मी अफ़सर #shorts",
+     "description": "UPSC CDS (I) 2027: 451 पद (IMA 100, INA 26, AFA 32, OTA 275, OTA महिला 18)। ग्रेजुएट, उम्र IMA 19–24 / OTA 19–25, अविवाहित। परीक्षा 11 अप्रैल 2027, गलत पर 1/3 कटेगा। आख़िरी तारीख़ 22 दिसंबर 2026, शाम 6 बजे। फ़ीस ₹200 (महिला/SC/ST फ़्री)।\nSource: UPSC Notice No. 4/2027-CDS-I (2 Dec 2026), upsconline.nic.in.\nक्या आप CDS देंगे? कमेंट करो।\n#CDS #CDS2027 #UPSC #IMA #OTA #IndianArmy #DefenceJobs #Shorts #GyanField",
+     "caption": "ग्रेजुएशन के बाद आर्मी/नेवी/एयरफ़ोर्स अफ़सर बनना है? UPSC CDS (I) 2027 का नोटिस आ गया – 451 पद 🇮🇳\n1️⃣ पद: IMA 100, OTA 275, नेवी (INA) 26, एयरफ़ोर्स अकादमी 32, OTA महिला 18\n2️⃣ योग्यता: कोई भी ग्रेजुएशन (फ़ाइनल ईयर भी भर सकते हैं); नेवी – BE या फ़िज़िक्स वाली B.Sc; एयरफ़ोर्स – 12वीं में फ़िज़िक्स-मैथ्स\n3️⃣ उम्र: IMA 19–24, OTA 19–25 साल; अविवाहित\n4️⃣ लिखित परीक्षा 11 अप्रैल 2027: इंग्लिश, GK, मैथ्स (OTA में मैथ्स नहीं), गलत जवाब पर 1/3 अंक कटेगा\n5️⃣ फिर SSB इंटरव्यू + मेडिकल, 2028 से अकादमी में ट्रेनिंग\n📅 आख़िरी तारीख़: 22 दिसंबर 2026, शाम 6 बजे (upsconline.nic.in) | फ़ीस ₹200, महिला/SC/ST के लिए फ़्री\nक्या आप CDS देंगे? कमेंट करो 👇\n#CDS #CDS2027 #UPSC #IMA #OTA #IndianArmy #DefenceJobs #Shorts #GyanField",
+     "urgent": "form last date 22 Dec 2026 - post within days",
+     "telegram": [
+      259,
+      260,
+      261,
+      262
+     ]
     }
    },
    "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut.",
@@ -906,7 +923,8 @@
     "itbp-constable-kaise-bane"
    ],
    "ready_queue_note": "ITBP constable (extra) story ready, waits for voice (Gemini TTS quota reset ~13:35 IST) — next worker run after 13:35 should voice + build it, then continue extra_topics_2026-12-12.",
-   "extra_note_14h": "14:07 worker: built TA officer (#14) + RPF constable (#15). Para SF vs NSG researched but Para SF facts not verified (Wikipedia blocked for fetch) - redo with sources. Exam split for TA conflicted -> left out."
+   "extra_note_14h": "14:07 worker: built TA officer (#14) + RPF constable (#15). Para SF vs NSG researched but Para SF facts not verified (Wikipedia blocked for fetch) - redo with sources. Exam split for TA conflicted -> left out.",
+   "extra_note_15h": "15:07 worker: built Agniveervayu (#16) + CDS (I) 2027 (#17, urgent: form 22 Dec, front of ready_queue). Telegram: no new owner msgs."
   }
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
@@ -2034,7 +2052,7 @@
    "cat": "modern_operation"
   }
  ],
- "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK. | RPF voice OK. | 15:1x IST: Agniveervayu voice OK.",
+ "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK. | RPF voice OK. | 15:1x IST: Agniveervayu voice OK. CDS voice OK.",
  "schedule_2026-12-13": {
   "status": "APPROVED - owner rule 2026-12-10 08:12 (auto-post, no OK). Only Change/Skip hold.",
   "day_of_videos": "2026-12-12",
@@ -2142,6 +2160,16 @@
   "note": "All 10 rated 8/10, so ranking = topic order (joining guides at 19:07/20:07/21:07 peak; 12:07 kept for the Parliament anniversary per night_plan). vidIQ YT main 3/day: 12:07, 19:07, 20:07 if Zapier YT throttles."
  },
  "ready_queue": [
+  {
+   "day": "2026-12-12",
+   "n": "17",
+   "slug": "cds-kaise-bane",
+   "file": "CDS_I_2027_Kaise_Bane.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CDS_I_2027_Kaise_Bane.mp4",
+   "rating": 8.0,
+   "yt_title": "CDS 2027 नोटिस: 451 पद, ग्रेजुएट के लिए आर्मी अफ़सर #shorts",
+   "urgent": "CDS form closes 22 Dec 2026 - give it the next free slot (13/14 Dec)"
+  },
   {
    "day": "2026-12-12",
    "n": "10",
