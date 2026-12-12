@@ -552,12 +552,12 @@
     },
     "7": {
      "slug": "garud-commando",
-     "status": "ready_scheduled",
+     "status": "posted_partial",
      "file": "Garud_Commando_v2.mp4",
      "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Garud_Commando_v2.mp4",
      "yt_title": "Garud Commando कैसे बनते हैं? Air Force Special Forces #shorts",
      "description": "गरुड़ कमांडो फ़ोर्स (6 फ़रवरी 2004): एयरबेस सुरक्षा और बचाव मिशन। एयरमैन के रूप में सीधी भर्ती, 3 महीने प्रोबेशन, 72 हफ़्ते बेसिक, आगरा में पैरा ट्रेनिंग, करीब 3 साल में पूरी तरह तैयार। कॉर्पोरल ज्योति प्रकाश निराला — अशोक चक्र (मरणोपरांत), बांदीपोरा 2017।\nSource: Wikipedia (Garud Commando Force).\nगरुड़ बनोगे? कमेंट करो।\n#Garud #GarudCommando #IndianAirForce #SpecialForces #Shorts #GyanField",
-     "caption": "गरुड़ कमांडो फ़ोर्स (6 फ़रवरी 2004): एयरबेस सुरक्षा और बचाव मिशन। एयरमैन के रूप में सीधी भर्ती, 3 महीने प्रोबेशन, 52 हफ़्ते बेसिक, आगरा में पैरा ट्रेनिंग, करीब 3 साल में पूरी तरह तैयार। कॉर्पोरल ज्योति प्रकाश निराला — अशोक चक्र (मरणोपरांत), बांदीपोरा 2017।\nगरुड़ बनोगे? कमेंट करो।\n#Garud #GarudCommando #IndianAirForce #SpecialForces #Shorts #GyanField",
+     "caption": "गरुड़ कमांडो फ़ोर्स (6 फ़रवरी 2004): एयरबेस सुरक्षा और बचाव मिशन। एयरमैन के रूप में सीधी भर्ती, 3 महीने प्रोबेशन, 72 हफ़्ते बेसिक, आगरा में पैरा ट्रेनिंग, करीब 3 साल में पूरी तरह तैयार। कॉर्पोरल ज्योति प्रकाश निराला — अशोक चक्र (मरणोपरांत), बांदीपोरा 2017।\nगरुड़ बनोगे? कमेंट करो।\n#Garud #GarudCommando #IndianAirForce #SpecialForces #Shorts #GyanField",
      "tg_msg": [
       151,
       152
@@ -1493,6 +1493,42 @@
     }
    },
    "backlog_done": "12 Dec 08:20 IST (job B): IG reels+stories x3 published, FB 2 remaining pages posted"
+  },
+  {
+   "date": "2026-12-12T09:15+05:30",
+   "what": "Garud_Commando_v2 (slot 09:07)",
+   "gyan_field_direct": "https://www.instagram.com/reel/Dg1W9ewBiGh/",
+   "instagram_media_ids": {
+    "gyanfieldofficial": {
+     "reel": "18029070089930518",
+     "story": "18024712838952724"
+    },
+    "gyan.field_2.0": {
+     "reel": "18080927327473270",
+     "story": "18186788860428604"
+    },
+    "rwasscexams": {
+     "reel": "18379877254211261",
+     "story": "18133148902848044"
+    }
+   },
+   "facebook_videos": {
+    "1533055376554455": "1516176600429719",
+    "1493295573863847": "1735948264721315",
+    "1393751717164816": "2910892095978579",
+    "1454275014443464": "1206733061685979"
+   },
+   "youtube": {
+    "pending": [
+     "main",
+     "2.0",
+     "5.0",
+     "19.0",
+     "20.0"
+    ],
+    "why": "Zapier main THROTTLED 09:12; vidIQ quota 0 till 13:30 IST"
+   },
+   "note": "caption fixed 52->72 hafte (stored caption had old wrong fact)"
   }
  ],
  "youtube_vidiq_quota": {
@@ -1502,7 +1538,7 @@
   "plan": "0 left until 13:30 IST 12 Dec.",
   "used_since_reset_2026-12-11_13:30": 3
  },
- "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0. | 18:15 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 19:13 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED, vidIQ quota 0; missing on ALL 5 channels. | 11 Dec 08:27 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED again; vidIQ quota 0 until 13:30 IST. Missing on ALL 5: Vikram_Batra_v2, Jaswant_Singh_Rawat_v3, Operation_Polo_1948 (+ list above). | 11 Dec 09:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED; vidIQ quota 0 till 13:30. Sardar_Post_1965 missing on ALL 5. | 11 Dec 10:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED again; no slot due (next 12:07), vidIQ quota 0 till 13:30, NDA vs Agniveer TTS waits for 13:30 reset. No new Telegram msgs (>160), tg-inbox empty. | 11 Dec 11:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED again; no slot due at 11:07 (next 12:07 Tangail), NDA vs Agniveer TTS still waits for 13:30 reset. No new Telegram msgs (>160), tg-inbox empty. | 11 Dec 12:15 IST: Tangail_Airdrop_1971 via Zapier execute_zapier_write_action with connection_id -> main, 2.0, 5.0, 19.0 OK; 20.0 THROTTLED -> Tangail missing on 20.0. (Note: earlier runs' 'main throttled' may have been the direct tool; per-channel connection_id via execute_zapier_write_action works.) | 11 Dec 13:14 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. vidIQ quota kept for tonight's slots (resets 13:30). No new Telegram msgs (>162), tg-inbox empty. | 11 Dec 14:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 14:07 (next: schedule_2026-12-11 16:07 Somnath Sharma). vidIQ quota (reset 13:30) kept for tonight's 3 strongest slots. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 15:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 15:07 (next 16:07 CoBRA per schedule_2026-12-12 / Somnath per schedule_2026-12-11). vidIQ quota kept for tonight's strongest slots. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 16:20 IST: Somnath_Sharma_1947 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. Somnath missing on ALL 5. vidIQ quota (3) kept for 19:07 NSG, 20:07 BrahMos, 21:07 Safed Sagar. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 17:12 IST: Operation_Cactus_1988 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. Cactus missing on ALL 5. vidIQ quota (3) kept for 19:07 NSG, 20:07 BrahMos, 21:07 Safed Sagar. No new Telegram msgs (>168), tg-inbox no new items. | 11 Dec 18:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 18:07 (next 19:07 NSG). vidIQ quota (3) kept for 19:07/20:07/21:07. No new Telegram msgs (>170), tg-inbox no new items. | 11 Dec 19:20 IST: NSG_Black_Cat -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. NSG posted to main via vidIQ (6f2A4U44MxI, vidIQ quota 2 left for 20:07 BrahMos, 21:07 Safed Sagar). NSG missing on 2.0,5.0,19.0,20.0. No new Telegram msgs (>170), tg-inbox no new items. | 11 Dec 20:15 IST: BrahMos_Missile -> main via execute_zapier_write_action THROTTLED; posted main via vidIQ (ASBZQO5zllM, quota 2/3 used, 1 left for 21:07). BrahMos missing on 2.0,5.0,19.0,20.0. Zapier YT stopped for this run. No new Telegram msgs (>172), tg-inbox no new items. | 11 Dec 21:15 IST: Zapier MCP DAILY CAP (250 calls, Pro trial) hit -> no Zapier at all until 05:30 IST. Safed Sagar -> YT main via vidIQ (fFehcGAUSWI, quota now 0 till 13:30 12 Dec); Safed Sagar missing on 2.0,5.0,19.0,20.0. Telegram text read skipped (Zapier). | 12 Dec 08:20 IST: Safed Sagar -> 2.0 via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 08:07 (free). Lock held by Job A -> no build. No new Telegram msgs, tg-inbox no new items.",
+ "youtube_catchup": "Zapier YT 13:13 IST: main OK, then 2.0 THROTTLED (only ~1 upload passes per run). Missing: Siachen + Para SF + Vijay Diwas + Saragarhi_1897_v2 -> 2.0,5.0,19.0,20.0 (main done for all). | 14:12 IST: first Zapier upload of the run (Siachen -> 2.0) THROTTLED, nothing uploaded, list unchanged. Owner told on Telegram at 14:12; do not repeat the same message unless something changes. | 15:10 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 16:10 IST: Longewala_1971_v2 -> main via Zapier THROTTLED (posted to main via vidIQ instead); Longewala_1971_v2 now also missing on 2.0,5.0,19.0,20.0. | 17:12 IST: MARCOS_v2 -> main via Zapier THROTTLED (posted to main via vidIQ, quota now used up); MARCOS_v2 also missing on 2.0,5.0,19.0,20.0. | 18:15 IST: Siachen -> 2.0 again THROTTLED, list unchanged. | 19:13 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED, vidIQ quota 0; missing on ALL 5 channels. | 11 Dec 08:27 IST: Vikram_Batra_v2 -> main via Zapier THROTTLED again; vidIQ quota 0 until 13:30 IST. Missing on ALL 5: Vikram_Batra_v2, Jaswant_Singh_Rawat_v3, Operation_Polo_1948 (+ list above). | 11 Dec 09:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED; vidIQ quota 0 till 13:30. Sardar_Post_1965 missing on ALL 5. | 11 Dec 10:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED again; no slot due (next 12:07), vidIQ quota 0 till 13:30, NDA vs Agniveer TTS waits for 13:30 reset. No new Telegram msgs (>160), tg-inbox empty. | 11 Dec 11:10 IST: Sardar_Post_1965 -> main via Zapier THROTTLED again; no slot due at 11:07 (next 12:07 Tangail), NDA vs Agniveer TTS still waits for 13:30 reset. No new Telegram msgs (>160), tg-inbox empty. | 11 Dec 12:15 IST: Tangail_Airdrop_1971 via Zapier execute_zapier_write_action with connection_id -> main, 2.0, 5.0, 19.0 OK; 20.0 THROTTLED -> Tangail missing on 20.0. (Note: earlier runs' 'main throttled' may have been the direct tool; per-channel connection_id via execute_zapier_write_action works.) | 11 Dec 13:14 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. vidIQ quota kept for tonight's slots (resets 13:30). No new Telegram msgs (>162), tg-inbox empty. | 11 Dec 14:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 14:07 (next: schedule_2026-12-11 16:07 Somnath Sharma). vidIQ quota (reset 13:30) kept for tonight's 3 strongest slots. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 15:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 15:07 (next 16:07 CoBRA per schedule_2026-12-12 / Somnath per schedule_2026-12-11). vidIQ quota kept for tonight's strongest slots. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 16:20 IST: Somnath_Sharma_1947 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. Somnath missing on ALL 5. vidIQ quota (3) kept for 19:07 NSG, 20:07 BrahMos, 21:07 Safed Sagar. No new Telegram msgs (>166), tg-inbox no new items. | 11 Dec 17:12 IST: Operation_Cactus_1988 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. Cactus missing on ALL 5. vidIQ quota (3) kept for 19:07 NSG, 20:07 BrahMos, 21:07 Safed Sagar. No new Telegram msgs (>168), tg-inbox no new items. | 11 Dec 18:10 IST: Sardar_Post_1965 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 18:07 (next 19:07 NSG). vidIQ quota (3) kept for 19:07/20:07/21:07. No new Telegram msgs (>170), tg-inbox no new items. | 11 Dec 19:20 IST: NSG_Black_Cat -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. NSG posted to main via vidIQ (6f2A4U44MxI, vidIQ quota 2 left for 20:07 BrahMos, 21:07 Safed Sagar). NSG missing on 2.0,5.0,19.0,20.0. No new Telegram msgs (>170), tg-inbox no new items. | 11 Dec 20:15 IST: BrahMos_Missile -> main via execute_zapier_write_action THROTTLED; posted main via vidIQ (ASBZQO5zllM, quota 2/3 used, 1 left for 21:07). BrahMos missing on 2.0,5.0,19.0,20.0. Zapier YT stopped for this run. No new Telegram msgs (>172), tg-inbox no new items. | 11 Dec 21:15 IST: Zapier MCP DAILY CAP (250 calls, Pro trial) hit -> no Zapier at all until 05:30 IST. Safed Sagar -> YT main via vidIQ (fFehcGAUSWI, quota now 0 till 13:30 12 Dec); Safed Sagar missing on 2.0,5.0,19.0,20.0. Telegram text read skipped (Zapier). | 12 Dec 08:20 IST: Safed Sagar -> 2.0 via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run. No slot due at 08:07 (free). Lock held by Job A -> no build. No new Telegram msgs, tg-inbox no new items. | 12 Dec 09:12 IST: Garud_Commando_v2 -> main via execute_zapier_write_action THROTTLED; Zapier YT stopped for this run; vidIQ quota 0 till 13:30. Garud missing on ALL 5. No new Telegram msgs, tg-inbox no new items. No build: Gemini voice quota (429 at 07:25) till ~13:35.",
  "schedule_2026-12-11": {
   "status": "APPROVED - auto-post (owner 2026-12-10 08:12). Night review / Job A may reorder.",
   "day_of_videos": "2026-12-10",
@@ -1669,7 +1705,8 @@
     "n": "7",
     "topic": "Garud Commando kaise bante hain",
     "file": "Garud_Commando_v2.mp4",
-    "ready": true
+    "ready": true,
+    "posted": "2026-12-12T09:15+05:30 (IG x3 + gyan.field + FB x4; YT pending)"
    },
    {
     "time": "11:07",

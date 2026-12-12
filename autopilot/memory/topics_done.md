@@ -18,3 +18,4 @@
 - 2026-12-11 BrahMos missile (naam do nadiyon par) — posted 20:20 (20:07 slot)
 - 2026-12-11 Operation Safed Sagar 1999 (Kargil vayusena) — 21:07 slot, gyan.field + YT main + FB 2 posted; IG x3/FB 2/YT 4 pending (Zapier cap)
 - 2026-12-12 built (post 13 Dec+): BSF constable, Agniveer Army GD, CISF constable, Agniveer vs SSC GD, ITBP vs SSB, CAPF AC (UPSC), Agniveer 4 saal baad, Ghatak commando, SPG commando, Rifleman Sanjay Kumar PVC (Kargil), Assam Rifles rifleman, SSB constable
+- 2026-12-12 Garud commando kaise bante hain — posted 09:15 (09:07 slot): IG x3 + gyan.field + FB x4; YT pending (throttled)
