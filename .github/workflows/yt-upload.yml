@@ -1,0 +1,31 @@
+name: YouTube upload (own Google API)
+on:
+  push:
+    branches: [yt-upload-run]
+permissions:
+  contents: write
+concurrency:
+  group: yt-upload
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload jobs in job.json, write results to result.json on branch yt-upload-out
+        env:
+          CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          RT_MAIN: ${{ secrets.YT_RT_MAIN }}
+          RT_2: ${{ secrets.YT_RT_2 }}
+          RT_5: ${{ secrets.YT_RT_5 }}
+          RT_19: ${{ secrets.YT_RT_19 }}
+          RT_20: ${{ secrets.YT_RT_20 }}
+        run: python3 upload.py
+      - name: Publish result
+        run: |
+          git config user.name autopilot; git config user.email autopilot@users.noreply.github.com
+          git fetch origin yt-upload-out || true
+          mkdir -p /tmp/out && cp result.json /tmp/out/
+          git checkout --orphan out && git rm -rqf . && cp /tmp/out/result.json . && git add result.json && git commit -qm "result $(date -u +%FT%TZ)" && git push -f origin out:yt-upload-out
