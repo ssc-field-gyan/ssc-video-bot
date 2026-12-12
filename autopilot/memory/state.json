@@ -675,6 +675,20 @@
      "title": "Rifleman Sanjay Kumar PVC: Kargil 1999 की मशीनगन कहानी",
      "slug": "sanjay-kumar-pvc-1999",
      "cat": "modern_operation"
+    },
+    {
+     "n": 11,
+     "title": "Assam Rifles Rifleman कैसे बनें? 10वीं पास | SSC GD",
+     "slug": "assam-rifles-rifleman",
+     "cat": "joining_guide",
+     "extra": true
+    },
+    {
+     "n": 12,
+     "title": "SSB Constable कैसे बनें? नेपाल-भूटान सीमा | SSC GD",
+     "slug": "ssb-constable-kaise-bane",
+     "cat": "joining_guide",
+     "extra": true
     }
    ],
    "ideas_msg_id": [
@@ -728,9 +742,23 @@
      "description": "CISF जवान SSC GD से: पिछली भर्ती (2026) में सबसे ज़्यादा 14,595 पद। 18–23 साल, 10वीं पास, 80 सवाल/160 अंक/60 मिनट, दौड़ पुरुष 5 km 24 मिनट, महिला 1.6 km 8.5 मिनट, लंबाई 170/157 cm, Level-3 (₹21,700–69,100)।\nSource: SSC GD 2026 notice dated 01.12.2025, ssc.gov.in (paras 2, 3, 5, 7, 12); CISF role: Wikipedia (Central Industrial Security Force).\nCISF जॉइन करोगे? कमेंट करो।\n#CISF #SSCGD #CISFConstable #CAPF #Shorts #GyanField",
      "caption": "CISF जवान SSC GD से: पिछली भर्ती (2026) में सबसे ज़्यादा 14,595 पद। 18–23 साल, 10वीं पास, 80 सवाल/160 अंक/60 मिनट, दौड़ पुरुष 5 km 24 मिनट, महिला 1.6 km 8.5 मिनट, लंबाई 170/157 cm, Level-3 (₹21,700–69,100)।\nCISF जॉइन करोगे? कमेंट करो।\n#CISF #SSCGD #CISFConstable #CAPF #Shorts #GyanField",
      "tg_video": "ithubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CISF_Constable_Kaise_Bane.mp4\", \"ok\": true, \"message_id\": 189}\n{\"chat_id\": \"1178537259\", \"video_url\": \"https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CISF_Constable_Kaise_Bane.mp4\", \"ok\": true, \"message_id\": 190}"
+    },
+    "4": {
+     "slug": "agniveer-vs-ssc-gd",
+     "status": "final_ready",
+     "file": "Agniveer_vs_SSC_GD.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Agniveer_vs_SSC_GD.mp4",
+     "rating": 8.0,
+     "yt_title": "Agniveer vs SSC GD: कौन बेहतर? उम्र, सैलरी, नौकरी #shorts",
+     "description": "अग्निवीर vs SSC GD: उम्र 17½–22 vs 18–23; 10वीं 45% vs 10वीं पास; पहले साल ₹30,000 पैकेज vs Level-3 ₹21,700 से; 4 साल (25% तक स्थायी) vs रिटायरमेंट तक नौकरी; 4 साल बाद ~₹10 लाख सेवा निधि।\nSource: Indian Army Agniveer notification, Recruiting Year 2027 (ARO notice, Feb 2026; telangana.gov.in copy) paras 7, 8, 14, 21, 24, 25; age cap 22: ssbcrack.com 02.09.2026; SSC GD 2026 notice dated 01.12.2025, ssc.gov.in (paras 2, 3, 5, 7, 12).\nआप किसे चुनोगे? कमेंट करो।\n#Agniveer #SSCGD #IndianArmy #CAPF #ArmyVsCAPF #Shorts #GyanField",
+     "caption": "अग्निवीर vs SSC GD: उम्र 17½–22 vs 18–23; 10वीं 45% vs 10वीं पास; पहले साल ₹30,000 पैकेज vs Level-3 ₹21,700 से; 4 साल (25% तक स्थायी) vs रिटायरमेंट तक नौकरी; 4 साल बाद ~₹10 लाख सेवा निधि।\nआप किसे चुनोगे? कमेंट करो।\n#Agniveer #SSCGD #IndianArmy #CAPF #ArmyVsCAPF #Shorts #GyanField",
+     "tg_video": "\"https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Agniveer_vs_SSC_GD.mp4\", \"ok\": true, \"message_id\": 193}\n{\"chat_id\": \"1178537259\", \"video_url\": \"https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Agniveer_vs_SSC_GD.mp4\", \"ok\": true, \"message_id\": 194}"
     }
    },
-   "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut."
+   "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut.",
+   "pending_voice": [
+    "itbp-constable-kaise-bane"
+   ]
   }
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
@@ -1743,5 +1771,5 @@
    "cat": "modern_operation"
   }
  ],
- "voice_quota_2026-12-12": "10 voices used 06:50-06:58 IST (all OK, no quota error yet)"
+ "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready."
 }
