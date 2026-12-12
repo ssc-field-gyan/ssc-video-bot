@@ -434,5 +434,23 @@
     "message_id": 214
    }
   ]
+ },
+ {
+  "batch": "b1797042393",
+  "time": 1797042411,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Assam_Rifles_Rifleman_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 217
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Assam_Rifles_Rifleman_Kaise_Bane.mp4",
+    "ok": true,
+    "message_id": 218
+   }
+  ]
  }
 ]
