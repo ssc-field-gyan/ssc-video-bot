@@ -469,7 +469,7 @@
    "videos": {
     "1": {
      "slug": "up-police-constable-2026",
-     "status": "ready_scheduled",
+     "status": "posted",
      "file": "UP_Police_Constable_2026_v2.mp4",
      "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/UP_Police_Constable_2026_v2.mp4",
      "yt_title": "UP Police Constable 2026 कैसे बनें? 2954 पद | Age, Race #shorts",
@@ -1564,6 +1564,35 @@
     ],
     "why": "Zapier main THROTTLED 11:18; vidIQ quota 0 till 13:30 IST"
    }
+  },
+  {
+   "date": "2026-12-12T12:15+05:30",
+   "what": "UP_Police_Constable_2026_v2 (slot 12:07)",
+   "gyan_field_direct": "https://www.instagram.com/reel/Dg1ri2NBVtR/",
+   "instagram_media_ids": {
+    "gyanfieldofficial": {
+     "reel": "18125265971058803",
+     "story_container": "18126860942289797"
+    },
+    "gyan.field_2.0": {
+     "reel": "18103528769540680",
+     "story_container": "18019015964979126"
+    },
+    "rwasscexams": {
+     "reel": "18144321619624964",
+     "story_container": "17960837436290195"
+    }
+   },
+   "facebook_videos": {
+    "1533055376554455": "1165168109469302",
+    "1493295573863847": "1476653134625951",
+    "1393751717164816": "1933568237779501",
+    "1454275014443464": "1786366502466433"
+   },
+   "youtube": {
+    "main": "https://www.youtube.com/watch?v=QzYNz7_Zz5c",
+    "route": "Zapier (not throttled 12:09)"
+   }
   }
  ],
  "youtube_vidiq_quota": {
@@ -1756,7 +1785,8 @@
     "n": "1",
     "topic": "UP Police Constable 2026 kaise bane",
     "file": "UP_Police_Constable_2026_v2.mp4",
-    "ready": true
+    "ready": true,
+    "posted": "2026-12-12T12:15+05:30 (IG x3 reel+story + gyan.field + FB x4 + YT main QzYNz7_Zz5c)"
    },
    {
     "time": "13:07",
