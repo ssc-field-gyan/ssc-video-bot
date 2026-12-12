@@ -31,3 +31,4 @@
 - 2026-12-12 posted: CISF vs CRPF (17:07)
 - 2026-12-12 Capt Anuj Nayyar MVC, Kargil (Pimple II) — built 8/10 (extra #21), in ready_queue
 - 2026-12-12 CIJWS Vairengte jungle warfare school (special_forces) — built, ready_queue
+- 2026-12-12 HAWS Gulmarg high altitude warfare school (special_forces) — built, ready_queue

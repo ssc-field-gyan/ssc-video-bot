@@ -8,7 +8,8 @@ const STORY=[
   "tpl": "location",
   "o": {
    "place": "गुलमर्ग",
-   "near": "जम्मू-कश्मीर"
+   "near": "जम्मू-कश्मीर",
+   "plains": true
   }
  },
  {
