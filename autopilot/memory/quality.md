@@ -14,3 +14,4 @@ Engine fixes 2026-12-11: number badge now 2D at a fixed spot for EVERY template 
 - 2026-12-11 NDA_vs_Agniveer: 8/10 (45.2 s, -15.0 LUFS, no silences/black). Facts UPSC 3/2027 + PIB. Minor: flag cut at left edge in CTA, border scene uses snow mountains. No re-render.
 | 2026-12-12 | BSF_Constable_Kaise_Bane | 8/10 | 50.6 s, -14.8 LUFS, 0 silences/black; facts SSC GD 2026 notice; badges 1–5 OK; guide card disappears ~1 s early at scene 2 end (flag-only frame) | not re-rendered |
 | 2026-12-12 | Agniveer_Army_GD_Kaise_Bane | 8/10 | 45.1 s, -14.0 LUFS, 0 silences/black; facts Agniveer RY-2027 notification; card pops ~1 s after scene start (empty frame at scene start), otherwise clean | not re-rendered |
+| 2026-12-12 | CISF_Constable_Kaise_Bane | 8/10 | 55.0 s, -15.0 LUFS, 0 silences/black; facts SSC GD 2026 notice; sheet 'empty' frame was the 0.6 s transition (probed) | not re-rendered |
