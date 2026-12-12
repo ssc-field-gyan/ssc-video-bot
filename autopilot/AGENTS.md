@@ -212,3 +212,10 @@ Zapier upload is throttled again most of the time (only ~1 upload per run gets t
 1. MAIN channel first, always: for each due slot try Zapier main ONCE; if throttled use vidIQ main (if quota left); else add to `yt_main_queue`.
 2. Every run, before anything else on YouTube: upload the oldest item of `yt_main_queue` (Zapier once, then vidIQ).
 3. Channels 2.0/5.0/19.0/20.0 only when main has nothing pending AND Zapier is not throttled in this run.
+
+## OWNER DECISION 2026-12-12 11:24 — YouTube "dono karo"
+(1) NOW: YouTube = MAIN channel only (Zapier once, then vidIQ, else yt_main_queue). Channels 2.0/5.0/19.0/20.0 are PAUSED; drop their catch-up list.
+(2) Own Google API route being set up: branch `yt-upload-run` has a GitHub Action (upload.py) that uploads job.json jobs with the owner's
+    own OAuth client (secrets YT_CLIENT_ID, YT_CLIENT_SECRET, YT_RT_MAIN, YT_RT_2, YT_RT_5, YT_RT_19, YT_RT_20) and writes result.json to
+    branch `yt-upload-out`. Until Google audits the project, its uploads are private — so do NOT use it for posting until owner says the
+    audit passed; then it becomes primary for all 5 channels (100 uploads/day/project).
