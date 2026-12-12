@@ -978,6 +978,17 @@
       280
      ],
      "extra": true
+    },
+    "22": {
+     "slug": "cijws-jungle-school",
+     "status": "final_ready",
+     "file": "CIJWS_Jungle_Warfare_School.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CIJWS_Jungle_Warfare_School.mp4",
+     "rating": 8.0,
+     "yt_title": "CIJW स्कूल: जहाँ 49 देशों के सैनिक जंगल युद्ध सीखते हैं #shorts",
+     "description": "दुनिया के 49 देशों के सैनिक, भारत के इस जंगल स्कूल में ट्रेनिंग ले चुके हैं — मिज़ोरम का CIJW स्कूल, वैरेंगटे। नींव 1967, वैरेंगटे में 1 मई 1970 से। मंत्र: \"गुरिल्ला से, गुरिल्ला की तरह लड़ो।\"\nक्या आप यहाँ ट्रेनिंग लेना चाहोगे? कमेंट करो।\nSources: Wikipedia (CIJWS), The Sentinel Assam (2 May 2020), Bharat Shakti (9 Jan 2026).\n#IndianArmy #CIJWS #JungleWarfare #Mizoram #SpecialForces #Shorts #GyanField",
+     "caption": "दुनिया के 49 देशों के सैनिक, भारत के इस जंगल स्कूल में ट्रेनिंग ले चुके हैं — मिज़ोरम का CIJW स्कूल, वैरेंगटे। नींव 1967, वैरेंगटे में 1 मई 1970 से। मंत्र: \"गुरिल्ला से, गुरिल्ला की तरह लड़ो।\"\nक्या आप यहाँ ट्रेनिंग लेना चाहोगे? कमेंट करो।\n#IndianArmy #CIJWS #JungleWarfare #Mizoram #SpecialForces #Shorts #GyanField",
+     "cat": "special_forces"
     }
    },
    "note": "Job A 12 Dec: anniversary slot replaced (Parliament attack already held for 13 Dec per night_plan); Navy Agniveer dropped (age/PFT facts conflicting on non-official pages). All 10 voices generated 06:50-06:58 IST; 7 had the spoken English prefix, cut.",
@@ -2209,7 +2220,7 @@
    "cat": "modern_operation"
   }
  ],
- "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK. | RPF voice OK. | 15:1x IST: Agniveervayu voice OK. CDS voice OK. BSF vs AR voice OK. | 17:3x IST: Para SF vs NSG voice OK. | 18:1x IST: Anuj Nayyar voice OK.",
+ "voice_quota_2026-12-12": "12 voices OK (06:50-07:25 IST); 13th (itbp-constable-kaise-bane) got 429 free-tier daily limit at ~07:25 IST, retry after ~13:35 IST. itbp-constable story.json + tts.txt ready. | 13:38 IST: quota back, itbp voice OK. | 14:1x IST: TA officer voice OK. | RPF voice OK. | 15:1x IST: Agniveervayu voice OK. CDS voice OK. BSF vs AR voice OK. | 17:3x IST: Para SF vs NSG voice OK. | 18:1x IST: Anuj Nayyar voice OK. | 19:2x IST: CIJWS voice OK.",
  "schedule_2026-12-13": {
   "status": "APPROVED - owner rule 2026-12-10 08:12 (auto-post, no OK). Only Change/Skip hold.",
   "day_of_videos": "2026-12-12",
@@ -2425,6 +2436,15 @@
    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Anuj_Nayyar_MVC_Kargil_1999.mp4",
    "rating": 8.0,
    "yt_title": "Capt Anuj Nayyar MVC: 9 दुश्मन, 3 बंकर | Kargil 1999 #shorts"
+  },
+  {
+   "day": "2026-12-12",
+   "n": "22",
+   "slug": "cijws-jungle-school",
+   "file": "CIJWS_Jungle_Warfare_School.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CIJWS_Jungle_Warfare_School.mp4",
+   "rating": 8.0,
+   "yt_title": "CIJW स्कूल: जहाँ 49 देशों के सैनिक जंगल युद्ध सीखते हैं #shorts"
   }
  ],
  "yt_main_queue": [
