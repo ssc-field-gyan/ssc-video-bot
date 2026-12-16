@@ -33,3 +33,4 @@
 - 2026-12-12 CIJWS Vairengte jungle warfare school (special_forces) — built, ready_queue
 - 2026-12-12 HAWS Gulmarg high altitude warfare school (special_forces) — built, ready_queue
 - 2026-12-16 SSC GD kaun si force (posted)
+- 2026-12-16 MARCOS vs Garud (built, ready_queue)

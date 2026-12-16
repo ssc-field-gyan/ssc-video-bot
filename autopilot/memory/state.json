@@ -1010,6 +1010,30 @@
    "extra_note_14h": "14:07 worker: built TA officer (#14) + RPF constable (#15). Para SF vs NSG researched but Para SF facts not verified (Wikipedia blocked for fetch) - redo with sources. Exam split for TA conflicted -> left out.",
    "extra_note_15h": "15:07 worker: built Agniveervayu (#16), CDS (I) 2027 (#17, urgent: form 22 Dec, front of ready_queue), BSF vs Assam Rifles (#18). Telegram: no new owner msgs, no inbox items. Nothing due to post (16:07 next).",
    "extra_note_18h": "18:07 run: no slot due, no new Telegram msgs/inbox items. Built #21 Anuj Nayyar (8/10). Tried Surgical strike 2016 next: web fetch of Wikipedia not permitted in this unattended run -> facts unverified, not built (do it next run if fetch works)."
+  },
+  "2026-12-16": {
+   "videos": {
+    "1": {
+     "slug": "marcos-vs-garud",
+     "status": "final_ready",
+     "file": "MARCOS_vs_Garud.mp4",
+     "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/MARCOS_vs_Garud.mp4",
+     "rating": 8.0,
+     "yt_title": "MARCOS vs Garud: नौसेना या वायुसेना के कमांडो? ट्रेनिंग, काम #shorts",
+     "description": "MARCOS vs गरुड़: मार्कोस (नौसेना, फ़रवरी 1987) समंदर, आसमान और ज़मीन तीनों जगह लड़ते हैं; शुरुआती टेस्ट में करीब 80% बाहर; ऑपरेशन कैक्टस 1988 और 26/11। गरुड़ (वायुसेना, 6 फ़रवरी 2004) एयरबेस सुरक्षा और बचाव मिशन; एयरमैन के रूप में सीधी भर्ती, 72 हफ़्ते की बेसिक ट्रेनिंग, पूरी तैयारी करीब 3 साल। कॉर्पोरल ज्योति प्रकाश निराला — अशोक चक्र (मरणोपरांत), 2017।\nSources: Wikipedia (MARCOS; Garud Commando Force).\nआप किसमें जाना चाहोगे? कमेंट करो।\n#MARCOS #Garud #IndianNavy #IndianAirForce #SpecialForces #Commando #Shorts #GyanField",
+     "caption": "MARCOS vs गरुड़: मार्कोस (नौसेना, फ़रवरी 1987) समंदर, आसमान और ज़मीन तीनों जगह लड़ते हैं; शुरुआती टेस्ट में करीब 80% बाहर; ऑपरेशन कैक्टस 1988 और 26/11। गरुड़ (वायुसेना, 6 फ़रवरी 2004) एयरबेस सुरक्षा और बचाव मिशन; एयरमैन के रूप में सीधी भर्ती, 72 हफ़्ते की बेसिक ट्रेनिंग, पूरी तैयारी करीब 3 साल। कॉर्पोरल ज्योति प्रकाश निराला — अशोक चक्र (मरणोपरांत), 2017।\nआप किसमें जाना चाहोगे? कमेंट करो।\n#MARCOS #Garud #IndianNavy #IndianAirForce #SpecialForces #Commando #Shorts #GyanField",
+     "from": "extra_topics_2026-12-12 'MARCOS vs Garud'"
+    }
+   },
+   "last_update_id": 228,
+   "tg_msg": [
+    291,
+    292,
+    293,
+    294,
+    295,
+    296
+   ]
   }
  },
  "note": "Telegram message ids <=5 already handled. Owner chat 7942459919; second account 1178537259 (@Priyanshu_singh_04) also started the bot, owner to confirm.",
@@ -2522,6 +2546,15 @@
    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Arun_Khetarpal_1971.mp4",
    "yt_title": "अरुण खेत्रपाल: 21 साल, जलता टैंक, \"नहीं सर\" | PVC 1971 #shorts",
    "note": "13 Dec anniversary passed - lowest priority"
+  },
+  {
+   "day": "2026-12-16",
+   "n": "1",
+   "slug": "marcos-vs-garud",
+   "file": "MARCOS_vs_Garud.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/MARCOS_vs_Garud.mp4",
+   "rating": 8.0,
+   "yt_title": "MARCOS vs Garud: नौसेना या वायुसेना के कमांडो? ट्रेनिंग, काम #shorts"
   }
  ],
  "yt_main_queue": [],

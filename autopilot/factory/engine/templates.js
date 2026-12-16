@@ -432,7 +432,7 @@ function bigShip(x, z, ry = 0, c = '#7d858f') { push(M(T(x, 0, z), RY(ry))); box
 function hotel(x, z, t, burn = 0) { box(x, 7, z, 12, 14, 6, '#c9a27a'); for (let r = 0; r < 6; r++) for (let c = 0; c < 5; c++) { const lit = ((r * 7 + c * 3) % 5) < 2; box(x - 4.8 + c * 2.4, 1.5 + r * 2.2, z + 3.02, 1.2, 1.1, 0.04, lit ? '#ffd27a' : '#2a2a34', { emis: lit ? 0.8 : 0, noShadow: 1 }); }
   draw(G.cone, M(T(x, 15.5, z), S(5, 3, 5)), '#a0522d'); if (burn) { fire(x - 3, 9, z + 3, t, 1.4 * burn); fire(x + 2, 12.5, z + 3, t + 1, 1.1 * burn); } }
 Object.assign(TPL, {
-  sea_lineup: { bg: ['#4f86c8', '#cfe3f5'], camf(u) { const s = ease(u); return { e: [-6 + s * 12, 4.5, 15], c: [0, 2, -2] }; },
+  sea_lineup: { bg: ['#4f86c8', '#cfe3f5'], camf(u) { const s = ease(u); return { e: [-3 + s * 6, 4.5, 15], c: [0, 2, -2] }; },
     fn(u, t, d, o) { sea('#2c6aa3'); box(0, 0.3, 0, 30, 0.6, 6, '#8a8f96'); bigShip(0, -18, Math.PI / 2, '#7d858f');
       for (let i = 0; i < 7; i++) para({ x: -8 + i * 2.7, y: 0.6, z: 0.5, ry: 0, s: 1, t: t + i, pose: 'idle', kit: 'olive', seed: 80 + i * 1.3 });
       if (o.sign) popSign(u, 0.6, 0, 4.6, 3, 5.2, 1.2, [o.sign], '#14141c', '#ffd54f', { border: '#ffd54f' }); } },
