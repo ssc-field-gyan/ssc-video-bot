@@ -824,5 +824,37 @@
     "error": null
    }
   ]
+ },
+ {
+  "batch": "b1797390350",
+  "time": 1797390373,
+  "results": [
+   {
+    "chat_id": "7942459919",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/MARCOS_vs_Garud.mp4",
+    "ok": true,
+    "message_id": 291
+   },
+   {
+    "chat_id": "1178537259",
+    "video_url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/MARCOS_vs_Garud.mp4",
+    "ok": true,
+    "message_id": 292
+   },
+   {
+    "chat_id": "7942459919",
+    "text": true,
+    "ok": true,
+    "message_id": 293,
+    "error": null
+   },
+   {
+    "chat_id": "1178537259",
+    "text": true,
+    "ok": true,
+    "message_id": 294,
+    "error": null
+   }
+  ]
  }
 ]
