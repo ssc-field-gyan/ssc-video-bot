@@ -495,7 +495,7 @@
     },
     "3": {
      "slug": "ssc-gd-force-chunein",
-     "status": "ready_scheduled",
+     "status": "posted",
      "file": "SSC_GD_Kaun_Si_Force.mp4",
      "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SSC_GD_Kaun_Si_Force.mp4",
      "yt_title": "SSC GD में कौन सी Force चुनें? CISF 14,595 vs BSF 616 पद #shorts",
@@ -1855,8 +1855,38 @@
     "1454275014443464": "1577830450830274"
    },
    "youtube": {
-    "main": "pending (yt_main_queue)",
-    "route": "Zapier throttled 19:12; vidIQ 0 left until 13:30 IST 13 Dec"
+    "main": "https://www.youtube.com/watch?v=E8lwuadJiqQ",
+    "route": "Zapier (16 Dec 08:13 catch-up)"
+   }
+  },
+  {
+   "date": "2026-12-16T08:13+05:30",
+   "what": "SSC_GD_Kaun_Si_Force (slot 08:07, 16 Dec)",
+   "gyan_field_direct": "https://www.instagram.com/reel/Dg_jktFOloE/",
+   "instagram_media_ids": {
+    "gyanfieldofficial": {
+     "reel": "17938868430145821",
+     "story": "18122357456103931"
+    },
+    "gyan.field_2.0": {
+     "reel": "18096564806287270",
+     "story": "18360379420266126"
+    },
+    "rwasscexams": {
+     "reel": "18002738162831100",
+     "story": "17902964061682628"
+    }
+   },
+   "facebook_videos": {
+    "1533055376554455": "1715776570029561",
+    "1493295573863847": "2740615923019420",
+    "1393751717164816": "1879344726400766",
+    "1454275014443464": "1511377454419568"
+   },
+   "youtube": {
+    "main": "https://www.youtube.com/watch?v=hWSGqXc5Eac",
+    "route": "Zapier",
+    "others": "paused (owner 2026-12-12 11:24)"
    }
   }
  ],
@@ -2336,18 +2366,36 @@
     "ready": true
    }
   ],
-  "note": "All 10 rated 8/10, so ranking = topic order (joining guides at 19:07/20:07/21:07 peak; 12:07 kept for the Parliament anniversary per night_plan). vidIQ YT main 3/day: 12:07, 19:07, 20:07 if Zapier YT throttles."
+  "note": "All 10 rated 8/10, so ranking = topic order (joining guides at 19:07/20:07/21:07 peak; 12:07 kept for the Parliament anniversary per night_plan). vidIQ YT main 3/day: 12:07, 19:07, 20:07 if Zapier YT throttles.",
+  "missed": "Not posted: no worker runs 13-15 Dec. Videos moved to schedule_2026-12-16 / ready_queue."
  },
  "ready_queue": [
   {
+   "day": "2026-12-11",
+   "n": "6",
+   "slug": "nda-vs-agniveer",
+   "file": "NDA_vs_Agniveer.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/NDA_vs_Agniveer.mp4",
+   "rating": "8/10",
+   "yt_title": "NDA vs Agniveer: 12वीं के बाद कौन सा रास्ता? Officer vs 4 साल #shorts"
+  },
+  {
    "day": "2026-12-12",
-   "n": "17",
-   "slug": "cds-kaise-bane",
-   "file": "CDS_I_2027_Kaise_Bane.mp4",
-   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CDS_I_2027_Kaise_Bane.mp4",
+   "n": "4",
+   "slug": "agniveer-vs-ssc-gd",
+   "file": "Agniveer_vs_SSC_GD.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Agniveer_vs_SSC_GD.mp4",
    "rating": 8.0,
-   "yt_title": "CDS 2027 नोटिस: 451 पद, ग्रेजुएट के लिए आर्मी अफ़सर #shorts",
-   "urgent": "CDS form closes 22 Dec 2026 - give it the next free slot (13/14 Dec)"
+   "yt_title": "Agniveer vs SSC GD: कौन बेहतर? उम्र, सैलरी, नौकरी #shorts"
+  },
+  {
+   "day": "2026-12-12",
+   "n": "3",
+   "slug": "cisf-constable-kaise-bane",
+   "file": "CISF_Constable_Kaise_Bane.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CISF_Constable_Kaise_Bane.mp4",
+   "rating": 8.0,
+   "yt_title": "CISF Constable कैसे बनें? सबसे ज़्यादा पद 14,595 | SSC GD #shorts"
   },
   {
    "day": "2026-12-12",
@@ -2465,16 +2513,124 @@
    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/HAWS_Gulmarg.mp4",
    "rating": 8.0,
    "yt_title": "HAWS गुलमर्ग: जहाँ बनते हैं बर्फ़ के योद्धा | Indian Army #shorts"
-  }
- ],
- "yt_main_queue": [
+  },
   {
-   "file": "NDA_Kaise_Bane_2027_v2.mp4",
-   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/NDA_Kaise_Bane_2027_v2.mp4",
-   "title": "NDA कैसे बनें? 12वीं के बाद Officer | NDA-I 2027, 394 पद #shorts",
-   "description": "NDA-I 2027: 394 पद, जन्म 1 जुलाई 2008 से 1 जुलाई 2011 के बीच, अविवाहित। आर्मी: 12वीं, नेवी/एयर फ़ोर्स: PCM। परीक्षा 11 अप्रैल 2027, आवेदन 22 दिसंबर 2026 शाम 6 बजे तक।\nSource: UPSC Notice No. 3/2027 NDA-I (02.12.2026), upsc.gov.in — paras 1, 3, 4 and Appendix I.\nआप फ़ॉर्म भरोगे? कमेंट करो।\n#NDA #NDA2027 #UPSC #IndianArmy #DefenceJobs #Shorts #GyanField",
-   "added": "2026-12-12T19:12+05:30"
+   "day": "2026-12-10",
+   "n": "3",
+   "slug": "arun-khetarpal-1971",
+   "file": "Arun_Khetarpal_1971.mp4",
+   "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Arun_Khetarpal_1971.mp4",
+   "yt_title": "अरुण खेत्रपाल: 21 साल, जलता टैंक, \"नहीं सर\" | PVC 1971 #shorts",
+   "note": "13 Dec anniversary passed - lowest priority"
   }
  ],
- "vidiq_yt_left_2026-12-12": "0 left after 17:15 IST (CISF vs CRPF); resets 13:30 IST 13 Dec"
+ "yt_main_queue": [],
+ "vidiq_yt_left_2026-12-12": "0 left after 17:15 IST (CISF vs CRPF); resets 13:30 IST 13 Dec",
+ "schedule_2026-12-16": {
+  "status": "APPROVED - owner rule 2026-12-10 08:12 (auto-post, no OK). Only Change/Skip hold.",
+  "note": "No runs 13-15 Dec (autopilot did not fire). Built 16 Dec 08:10 from backlog: missed 12/13 Dec slots + ready_queue. 12:07 = Hoshiar Singh for Vijay Diwas (16 Dec). CDS 20:07 (form closes 22 Dec).",
+  "slots": [
+   {
+    "time": "08:07",
+    "n": "3",
+    "day": "2026-12-11",
+    "slug": "ssc-gd-force-chunein",
+    "file": "SSC_GD_Kaun_Si_Force.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SSC_GD_Kaun_Si_Force.mp4",
+    "rating": null,
+    "ready": true,
+    "posted": "2026-12-16T08:13+05:30 (IG x3 reel+story + gyan.field + FB x4 + YT main hWSGqXc5Eac)"
+   },
+   {
+    "time": "09:07",
+    "n": "7",
+    "day": "2026-12-12",
+    "slug": "agniveer-4-saal-baad",
+    "file": "Agniveer_4_Saal_Baad.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Agniveer_4_Saal_Baad.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "11:07",
+    "n": "8",
+    "day": "2026-12-12",
+    "slug": "ghatak-commando",
+    "file": "Ghatak_Commando.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Ghatak_Commando.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "12:07",
+    "n": "10",
+    "day": "2026-12-11",
+    "slug": "hoshiar-singh-1971",
+    "file": "Hoshiar_Singh_Basantar_1971.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Hoshiar_Singh_Basantar_1971.mp4",
+    "rating": null,
+    "ready": true
+   },
+   {
+    "time": "13:07",
+    "n": "6",
+    "day": "2026-12-12",
+    "slug": "capf-ac-upsc",
+    "file": "CAPF_Assistant_Commandant_Kaise_Bane_v2.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CAPF_Assistant_Commandant_Kaise_Bane_v2.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "16:07",
+    "n": "9",
+    "day": "2026-12-12",
+    "slug": "spg-commando",
+    "file": "SPG_Commando_Kaise_Bante.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/SPG_Commando_Kaise_Bante.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "17:07",
+    "n": "5",
+    "day": "2026-12-12",
+    "slug": "itbp-vs-ssb",
+    "file": "ITBP_vs_SSB.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/ITBP_vs_SSB.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "19:07",
+    "n": "1",
+    "day": "2026-12-12",
+    "slug": "bsf-constable-kaise-bane",
+    "file": "BSF_Constable_Kaise_Bane.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/BSF_Constable_Kaise_Bane.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "20:07",
+    "n": "17",
+    "day": "2026-12-12",
+    "slug": "cds-kaise-bane",
+    "file": "CDS_I_2027_Kaise_Bane.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/CDS_I_2027_Kaise_Bane.mp4",
+    "rating": 8.0,
+    "ready": true
+   },
+   {
+    "time": "21:07",
+    "n": "2",
+    "day": "2026-12-12",
+    "slug": "agniveer-army-gd",
+    "file": "Agniveer_Army_GD_Kaise_Bane.mp4",
+    "url": "https://raw.githubusercontent.com/ssc-field-gyan/ssc-video-bot/post-media/Agniveer_Army_GD_Kaise_Bane.mp4",
+    "rating": 8.0,
+    "ready": true
+   }
+  ]
+ }
 }
